@@ -1,0 +1,2350 @@
+2025-05-26 15:34:15,929 - __main__ - INFO - Loading models and scalers...
+2025-05-26 15:34:15,948 - __main__ - INFO - Feature scaler loaded successfully
+2025-05-26 15:34:15,959 - __main__ - INFO - Target scaler loaded successfully
+2025-05-26 15:34:15,959 - __main__ - INFO - Feature list loaded: 40 features
+2025-05-26 15:34:16,108 - __main__ - INFO - Random Forest model loaded successfully
+2025-05-26 15:34:16,109 - __main__ - INFO - Linear Regression model loaded successfully
+2025-05-26 15:34:16,216 - __main__ - INFO - LSTM model loaded successfully
+2025-05-26 15:34:16,216 - __main__ - ERROR - Error loading historical data: [Errno 2] No such file or directory: 'processed_aqi_data.csv'
+2025-05-26 15:34:16,217 - __main__ - INFO - ==================================================
+2025-05-26 15:34:16,217 - __main__ - INFO - AQI PREDICTION SERVICE STARTING
+2025-05-26 15:34:16,217 - __main__ - INFO - ==================================================
+2025-05-26 15:34:16,218 - __main__ - INFO - Available models: ['random_forest', 'linear_regression', 'lstm']
+2025-05-26 15:34:16,218 - __main__ - INFO - Best model: lstm
+2025-05-26 15:34:16,218 - __main__ - INFO - Feature scaler loaded: True
+2025-05-26 15:34:16,218 - __main__ - INFO - Target scaler loaded: True
+2025-05-26 15:34:16,218 - __main__ - INFO - Historical data loaded: False
+2025-05-26 15:34:16,218 - __main__ - INFO - Feature columns: 40
+2025-05-26 15:34:16,218 - __main__ - INFO - ==================================================
+2025-05-26 15:34:16,229 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-05-26 15:34:16,229 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-05-26 15:34:16,230 - werkzeug - INFO -  * Restarting with stat
+2025-05-26 15:34:20,188 - __main__ - INFO - Loading models and scalers...
+2025-05-26 15:34:20,198 - __main__ - INFO - Feature scaler loaded successfully
+2025-05-26 15:34:20,199 - __main__ - INFO - Target scaler loaded successfully
+2025-05-26 15:34:20,199 - __main__ - INFO - Feature list loaded: 40 features
+2025-05-26 15:34:20,325 - __main__ - INFO - Random Forest model loaded successfully
+2025-05-26 15:34:20,326 - __main__ - INFO - Linear Regression model loaded successfully
+2025-05-26 15:34:20,436 - __main__ - INFO - LSTM model loaded successfully
+2025-05-26 15:34:20,437 - __main__ - ERROR - Error loading historical data: [Errno 2] No such file or directory: 'processed_aqi_data.csv'
+2025-05-26 15:34:20,438 - __main__ - INFO - ==================================================
+2025-05-26 15:34:20,438 - __main__ - INFO - AQI PREDICTION SERVICE STARTING
+2025-05-26 15:34:20,438 - __main__ - INFO - ==================================================
+2025-05-26 15:34:20,438 - __main__ - INFO - Available models: ['random_forest', 'linear_regression', 'lstm']
+2025-05-26 15:34:20,439 - __main__ - INFO - Best model: lstm
+2025-05-26 15:34:20,439 - __main__ - INFO - Feature scaler loaded: True
+2025-05-26 15:34:20,439 - __main__ - INFO - Target scaler loaded: True
+2025-05-26 15:34:20,439 - __main__ - INFO - Historical data loaded: False
+2025-05-26 15:34:20,439 - __main__ - INFO - Feature columns: 40
+2025-05-26 15:34:20,439 - __main__ - INFO - ==================================================
+2025-05-26 15:34:20,444 - werkzeug - WARNING -  * Debugger is active!
+2025-05-26 15:34:20,446 - werkzeug - INFO -  * Debugger PIN: 139-246-957
+2025-05-26 15:34:20,525 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 15:34:20] "GET / HTTP/1.1" 200 -
+2025-05-26 15:34:22,845 - __main__ - ERROR - Error in LSTM prediction: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- CO_lag3
+- CO_ma30
+- CO_ma7
+- DayOfWeek_sin
+- IsWeekend
+- ...
+Feature names seen at fit time, yet now missing:
+- AQI_rolling_7d
+- CO_NO2_product
+- CO_NO2_ratio
+- CO_O3_product
+- CO_O3_ratio
+- ...
+
+2025-05-26 15:34:22,846 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 15:34:22] "POST /predict HTTP/1.1" 200 -
+2025-05-26 15:34:25,751 - __main__ - ERROR - Error in LSTM prediction: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- CO_lag3
+- CO_ma30
+- CO_ma7
+- DayOfWeek_sin
+- IsWeekend
+- ...
+Feature names seen at fit time, yet now missing:
+- AQI_rolling_7d
+- CO_NO2_product
+- CO_NO2_ratio
+- CO_O3_product
+- CO_O3_ratio
+- ...
+
+2025-05-26 15:34:25,752 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 15:34:25] "POST /predict HTTP/1.1" 200 -
+2025-05-26 15:34:26,739 - __main__ - ERROR - Error in LSTM prediction: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- CO_lag3
+- CO_ma30
+- CO_ma7
+- DayOfWeek_sin
+- IsWeekend
+- ...
+Feature names seen at fit time, yet now missing:
+- AQI_rolling_7d
+- CO_NO2_product
+- CO_NO2_ratio
+- CO_O3_product
+- CO_O3_ratio
+- ...
+
+2025-05-26 15:34:26,741 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 15:34:26] "POST /predict HTTP/1.1" 200 -
+2025-05-26 15:34:27,224 - __main__ - ERROR - Error in LSTM prediction: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- CO_lag3
+- CO_ma30
+- CO_ma7
+- DayOfWeek_sin
+- IsWeekend
+- ...
+Feature names seen at fit time, yet now missing:
+- AQI_rolling_7d
+- CO_NO2_product
+- CO_NO2_ratio
+- CO_O3_product
+- CO_O3_ratio
+- ...
+
+2025-05-26 15:34:27,225 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 15:34:27] "POST /predict HTTP/1.1" 200 -
+2025-05-26 15:34:27,671 - __main__ - ERROR - Error in LSTM prediction: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- CO_lag3
+- CO_ma30
+- CO_ma7
+- DayOfWeek_sin
+- IsWeekend
+- ...
+Feature names seen at fit time, yet now missing:
+- AQI_rolling_7d
+- CO_NO2_product
+- CO_NO2_ratio
+- CO_O3_product
+- CO_O3_ratio
+- ...
+
+2025-05-26 15:34:27,672 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 15:34:27] "POST /predict HTTP/1.1" 200 -
+2025-05-26 15:34:28,072 - __main__ - ERROR - Error in LSTM prediction: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- CO_lag3
+- CO_ma30
+- CO_ma7
+- DayOfWeek_sin
+- IsWeekend
+- ...
+Feature names seen at fit time, yet now missing:
+- AQI_rolling_7d
+- CO_NO2_product
+- CO_NO2_ratio
+- CO_O3_product
+- CO_O3_ratio
+- ...
+
+2025-05-26 15:34:28,073 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 15:34:28] "POST /predict HTTP/1.1" 200 -
+2025-05-26 15:34:28,412 - __main__ - ERROR - Error in LSTM prediction: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- CO_lag3
+- CO_ma30
+- CO_ma7
+- DayOfWeek_sin
+- IsWeekend
+- ...
+Feature names seen at fit time, yet now missing:
+- AQI_rolling_7d
+- CO_NO2_product
+- CO_NO2_ratio
+- CO_O3_product
+- CO_O3_ratio
+- ...
+
+2025-05-26 15:34:28,413 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 15:34:28] "POST /predict HTTP/1.1" 200 -
+2025-05-26 15:34:28,726 - __main__ - ERROR - Error in LSTM prediction: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- CO_lag3
+- CO_ma30
+- CO_ma7
+- DayOfWeek_sin
+- IsWeekend
+- ...
+Feature names seen at fit time, yet now missing:
+- AQI_rolling_7d
+- CO_NO2_product
+- CO_NO2_ratio
+- CO_O3_product
+- CO_O3_ratio
+- ...
+
+2025-05-26 15:34:28,726 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 15:34:28] "POST /predict HTTP/1.1" 200 -
+2025-05-26 15:34:29,032 - __main__ - ERROR - Error in LSTM prediction: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- CO_lag3
+- CO_ma30
+- CO_ma7
+- DayOfWeek_sin
+- IsWeekend
+- ...
+Feature names seen at fit time, yet now missing:
+- AQI_rolling_7d
+- CO_NO2_product
+- CO_NO2_ratio
+- CO_O3_product
+- CO_O3_ratio
+- ...
+
+2025-05-26 15:34:29,033 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 15:34:29] "POST /predict HTTP/1.1" 200 -
+2025-05-26 15:34:29,273 - __main__ - ERROR - Error in LSTM prediction: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- CO_lag3
+- CO_ma30
+- CO_ma7
+- DayOfWeek_sin
+- IsWeekend
+- ...
+Feature names seen at fit time, yet now missing:
+- AQI_rolling_7d
+- CO_NO2_product
+- CO_NO2_ratio
+- CO_O3_product
+- CO_O3_ratio
+- ...
+
+2025-05-26 15:34:29,273 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 15:34:29] "POST /predict HTTP/1.1" 200 -
+2025-05-26 15:34:29,501 - __main__ - ERROR - Error in LSTM prediction: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- CO_lag3
+- CO_ma30
+- CO_ma7
+- DayOfWeek_sin
+- IsWeekend
+- ...
+Feature names seen at fit time, yet now missing:
+- AQI_rolling_7d
+- CO_NO2_product
+- CO_NO2_ratio
+- CO_O3_product
+- CO_O3_ratio
+- ...
+
+2025-05-26 15:34:29,502 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 15:34:29] "POST /predict HTTP/1.1" 200 -
+2025-05-26 15:34:29,693 - __main__ - ERROR - Error in LSTM prediction: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- CO_lag3
+- CO_ma30
+- CO_ma7
+- DayOfWeek_sin
+- IsWeekend
+- ...
+Feature names seen at fit time, yet now missing:
+- AQI_rolling_7d
+- CO_NO2_product
+- CO_NO2_ratio
+- CO_O3_product
+- CO_O3_ratio
+- ...
+
+2025-05-26 15:34:29,694 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 15:34:29] "POST /predict HTTP/1.1" 200 -
+2025-05-26 15:34:29,857 - __main__ - ERROR - Error in LSTM prediction: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- CO_lag3
+- CO_ma30
+- CO_ma7
+- DayOfWeek_sin
+- IsWeekend
+- ...
+Feature names seen at fit time, yet now missing:
+- AQI_rolling_7d
+- CO_NO2_product
+- CO_NO2_ratio
+- CO_O3_product
+- CO_O3_ratio
+- ...
+
+2025-05-26 15:34:29,858 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 15:34:29] "POST /predict HTTP/1.1" 200 -
+2025-05-26 15:34:30,045 - __main__ - ERROR - Error in LSTM prediction: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- CO_lag3
+- CO_ma30
+- CO_ma7
+- DayOfWeek_sin
+- IsWeekend
+- ...
+Feature names seen at fit time, yet now missing:
+- AQI_rolling_7d
+- CO_NO2_product
+- CO_NO2_ratio
+- CO_O3_product
+- CO_O3_ratio
+- ...
+
+2025-05-26 15:34:30,046 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 15:34:30] "POST /predict HTTP/1.1" 200 -
+2025-05-26 15:34:30,196 - __main__ - ERROR - Error in LSTM prediction: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- CO_lag3
+- CO_ma30
+- CO_ma7
+- DayOfWeek_sin
+- IsWeekend
+- ...
+Feature names seen at fit time, yet now missing:
+- AQI_rolling_7d
+- CO_NO2_product
+- CO_NO2_ratio
+- CO_O3_product
+- CO_O3_ratio
+- ...
+
+2025-05-26 15:34:30,197 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 15:34:30] "POST /predict HTTP/1.1" 200 -
+2025-05-26 15:34:30,339 - __main__ - ERROR - Error in LSTM prediction: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- CO_lag3
+- CO_ma30
+- CO_ma7
+- DayOfWeek_sin
+- IsWeekend
+- ...
+Feature names seen at fit time, yet now missing:
+- AQI_rolling_7d
+- CO_NO2_product
+- CO_NO2_ratio
+- CO_O3_product
+- CO_O3_ratio
+- ...
+
+2025-05-26 15:34:30,340 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 15:34:30] "POST /predict HTTP/1.1" 200 -
+2025-05-26 15:34:30,480 - __main__ - ERROR - Error in LSTM prediction: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- CO_lag3
+- CO_ma30
+- CO_ma7
+- DayOfWeek_sin
+- IsWeekend
+- ...
+Feature names seen at fit time, yet now missing:
+- AQI_rolling_7d
+- CO_NO2_product
+- CO_NO2_ratio
+- CO_O3_product
+- CO_O3_ratio
+- ...
+
+2025-05-26 15:34:30,481 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 15:34:30] "POST /predict HTTP/1.1" 200 -
+2025-05-26 15:34:30,644 - __main__ - ERROR - Error in LSTM prediction: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- CO_lag3
+- CO_ma30
+- CO_ma7
+- DayOfWeek_sin
+- IsWeekend
+- ...
+Feature names seen at fit time, yet now missing:
+- AQI_rolling_7d
+- CO_NO2_product
+- CO_NO2_ratio
+- CO_O3_product
+- CO_O3_ratio
+- ...
+
+2025-05-26 15:34:30,645 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 15:34:30] "POST /predict HTTP/1.1" 200 -
+2025-05-26 15:34:30,789 - __main__ - ERROR - Error in LSTM prediction: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- CO_lag3
+- CO_ma30
+- CO_ma7
+- DayOfWeek_sin
+- IsWeekend
+- ...
+Feature names seen at fit time, yet now missing:
+- AQI_rolling_7d
+- CO_NO2_product
+- CO_NO2_ratio
+- CO_O3_product
+- CO_O3_ratio
+- ...
+
+2025-05-26 15:34:30,790 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 15:34:30] "POST /predict HTTP/1.1" 200 -
+2025-05-26 15:34:30,919 - __main__ - ERROR - Error in LSTM prediction: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- CO_lag3
+- CO_ma30
+- CO_ma7
+- DayOfWeek_sin
+- IsWeekend
+- ...
+Feature names seen at fit time, yet now missing:
+- AQI_rolling_7d
+- CO_NO2_product
+- CO_NO2_ratio
+- CO_O3_product
+- CO_O3_ratio
+- ...
+
+2025-05-26 15:34:30,919 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 15:34:30] "POST /predict HTTP/1.1" 200 -
+2025-05-26 15:34:31,066 - __main__ - ERROR - Error in LSTM prediction: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- CO_lag3
+- CO_ma30
+- CO_ma7
+- DayOfWeek_sin
+- IsWeekend
+- ...
+Feature names seen at fit time, yet now missing:
+- AQI_rolling_7d
+- CO_NO2_product
+- CO_NO2_ratio
+- CO_O3_product
+- CO_O3_ratio
+- ...
+
+2025-05-26 15:34:31,067 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 15:34:31] "POST /predict HTTP/1.1" 200 -
+2025-05-26 15:34:31,207 - __main__ - ERROR - Error in LSTM prediction: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- CO_lag3
+- CO_ma30
+- CO_ma7
+- DayOfWeek_sin
+- IsWeekend
+- ...
+Feature names seen at fit time, yet now missing:
+- AQI_rolling_7d
+- CO_NO2_product
+- CO_NO2_ratio
+- CO_O3_product
+- CO_O3_ratio
+- ...
+
+2025-05-26 15:34:31,209 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 15:34:31] "POST /predict HTTP/1.1" 200 -
+2025-05-26 15:34:31,368 - __main__ - ERROR - Error in LSTM prediction: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- CO_lag3
+- CO_ma30
+- CO_ma7
+- DayOfWeek_sin
+- IsWeekend
+- ...
+Feature names seen at fit time, yet now missing:
+- AQI_rolling_7d
+- CO_NO2_product
+- CO_NO2_ratio
+- CO_O3_product
+- CO_O3_ratio
+- ...
+
+2025-05-26 15:34:31,369 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 15:34:31] "POST /predict HTTP/1.1" 200 -
+2025-05-26 15:34:31,529 - __main__ - ERROR - Error in LSTM prediction: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- CO_lag3
+- CO_ma30
+- CO_ma7
+- DayOfWeek_sin
+- IsWeekend
+- ...
+Feature names seen at fit time, yet now missing:
+- AQI_rolling_7d
+- CO_NO2_product
+- CO_NO2_ratio
+- CO_O3_product
+- CO_O3_ratio
+- ...
+
+2025-05-26 15:34:31,529 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 15:34:31] "POST /predict HTTP/1.1" 200 -
+2025-05-26 15:34:31,710 - __main__ - ERROR - Error in LSTM prediction: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- CO_lag3
+- CO_ma30
+- CO_ma7
+- DayOfWeek_sin
+- IsWeekend
+- ...
+Feature names seen at fit time, yet now missing:
+- AQI_rolling_7d
+- CO_NO2_product
+- CO_NO2_ratio
+- CO_O3_product
+- CO_O3_ratio
+- ...
+
+2025-05-26 15:34:31,711 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 15:34:31] "POST /predict HTTP/1.1" 200 -
+2025-05-26 15:34:31,888 - __main__ - ERROR - Error in LSTM prediction: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- CO_lag3
+- CO_ma30
+- CO_ma7
+- DayOfWeek_sin
+- IsWeekend
+- ...
+Feature names seen at fit time, yet now missing:
+- AQI_rolling_7d
+- CO_NO2_product
+- CO_NO2_ratio
+- CO_O3_product
+- CO_O3_ratio
+- ...
+
+2025-05-26 15:34:31,889 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 15:34:31] "POST /predict HTTP/1.1" 200 -
+2025-05-26 15:34:32,102 - __main__ - ERROR - Error in LSTM prediction: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- CO_lag3
+- CO_ma30
+- CO_ma7
+- DayOfWeek_sin
+- IsWeekend
+- ...
+Feature names seen at fit time, yet now missing:
+- AQI_rolling_7d
+- CO_NO2_product
+- CO_NO2_ratio
+- CO_O3_product
+- CO_O3_ratio
+- ...
+
+2025-05-26 15:34:32,103 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 15:34:32] "POST /predict HTTP/1.1" 200 -
+2025-05-26 15:34:32,345 - __main__ - ERROR - Error in LSTM prediction: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- CO_lag3
+- CO_ma30
+- CO_ma7
+- DayOfWeek_sin
+- IsWeekend
+- ...
+Feature names seen at fit time, yet now missing:
+- AQI_rolling_7d
+- CO_NO2_product
+- CO_NO2_ratio
+- CO_O3_product
+- CO_O3_ratio
+- ...
+
+2025-05-26 15:34:32,345 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 15:34:32] "POST /predict HTTP/1.1" 200 -
+2025-05-26 15:34:32,576 - __main__ - ERROR - Error in LSTM prediction: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- CO_lag3
+- CO_ma30
+- CO_ma7
+- DayOfWeek_sin
+- IsWeekend
+- ...
+Feature names seen at fit time, yet now missing:
+- AQI_rolling_7d
+- CO_NO2_product
+- CO_NO2_ratio
+- CO_O3_product
+- CO_O3_ratio
+- ...
+
+2025-05-26 15:34:32,577 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 15:34:32] "POST /predict HTTP/1.1" 200 -
+2025-05-26 15:34:32,739 - __main__ - ERROR - Error in LSTM prediction: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- CO_lag3
+- CO_ma30
+- CO_ma7
+- DayOfWeek_sin
+- IsWeekend
+- ...
+Feature names seen at fit time, yet now missing:
+- AQI_rolling_7d
+- CO_NO2_product
+- CO_NO2_ratio
+- CO_O3_product
+- CO_O3_ratio
+- ...
+
+2025-05-26 15:34:32,740 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 15:34:32] "POST /predict HTTP/1.1" 200 -
+2025-05-26 15:34:32,933 - __main__ - ERROR - Error in LSTM prediction: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- CO_lag3
+- CO_ma30
+- CO_ma7
+- DayOfWeek_sin
+- IsWeekend
+- ...
+Feature names seen at fit time, yet now missing:
+- AQI_rolling_7d
+- CO_NO2_product
+- CO_NO2_ratio
+- CO_O3_product
+- CO_O3_ratio
+- ...
+
+2025-05-26 15:34:32,934 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 15:34:32] "POST /predict HTTP/1.1" 200 -
+2025-05-26 15:34:33,120 - __main__ - ERROR - Error in LSTM prediction: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- CO_lag3
+- CO_ma30
+- CO_ma7
+- DayOfWeek_sin
+- IsWeekend
+- ...
+Feature names seen at fit time, yet now missing:
+- AQI_rolling_7d
+- CO_NO2_product
+- CO_NO2_ratio
+- CO_O3_product
+- CO_O3_ratio
+- ...
+
+2025-05-26 15:34:33,121 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 15:34:33] "POST /predict HTTP/1.1" 200 -
+2025-05-26 15:34:33,365 - __main__ - ERROR - Error in LSTM prediction: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- CO_lag3
+- CO_ma30
+- CO_ma7
+- DayOfWeek_sin
+- IsWeekend
+- ...
+Feature names seen at fit time, yet now missing:
+- AQI_rolling_7d
+- CO_NO2_product
+- CO_NO2_ratio
+- CO_O3_product
+- CO_O3_ratio
+- ...
+
+2025-05-26 15:34:33,366 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 15:34:33] "POST /predict HTTP/1.1" 200 -
+2025-05-26 15:34:33,536 - __main__ - ERROR - Error in LSTM prediction: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- CO_lag3
+- CO_ma30
+- CO_ma7
+- DayOfWeek_sin
+- IsWeekend
+- ...
+Feature names seen at fit time, yet now missing:
+- AQI_rolling_7d
+- CO_NO2_product
+- CO_NO2_ratio
+- CO_O3_product
+- CO_O3_ratio
+- ...
+
+2025-05-26 15:34:33,537 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 15:34:33] "POST /predict HTTP/1.1" 200 -
+2025-05-26 15:39:34,603 - __main__ - INFO - Loading models and scalers...
+2025-05-26 15:39:34,614 - __main__ - INFO - Feature scaler loaded successfully
+2025-05-26 15:39:34,615 - __main__ - INFO - Target scaler loaded successfully
+2025-05-26 15:39:34,615 - __main__ - ERROR - Failed to load feature list: [Errno 2] No such file or directory: 'models/feature_list.pkl'
+2025-05-26 15:39:34,740 - __main__ - INFO - Random Forest model loaded successfully
+2025-05-26 15:39:34,740 - __main__ - WARNING - Failed to load Linear Regression model: [Errno 2] No such file or directory: 'models/linear_regression_model.pkl'
+2025-05-26 15:39:34,741 - __main__ - WARNING - Failed to load LSTM model: File not found: filepath=models/lstm_model.keras. Please ensure the file is an accessible `.keras` zip file.
+2025-05-26 15:39:34,747 - __main__ - INFO - Loaded historical data ending at 2025-05-22 00:00:00
+2025-05-26 15:39:34,759 - __main__ - INFO - Seasonal patterns extracted successfully
+2025-05-26 15:39:34,759 - __main__ - INFO - ==================================================
+2025-05-26 15:39:34,760 - __main__ - INFO - AQI PREDICTION SERVICE STARTING
+2025-05-26 15:39:34,760 - __main__ - INFO - ==================================================
+2025-05-26 15:39:34,760 - __main__ - INFO - Available models: ['random_forest']
+2025-05-26 15:39:34,760 - __main__ - INFO - Best model: random_forest
+2025-05-26 15:39:34,760 - __main__ - INFO - Feature scaler loaded: True
+2025-05-26 15:39:34,760 - __main__ - INFO - Target scaler loaded: True
+2025-05-26 15:39:34,760 - __main__ - INFO - Historical data loaded: True
+2025-05-26 15:39:34,760 - __main__ - INFO - Feature columns: 0
+2025-05-26 15:39:34,760 - __main__ - INFO - ==================================================
+2025-05-26 15:39:34,771 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-05-26 15:39:34,771 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-05-26 15:39:34,772 - werkzeug - INFO -  * Restarting with stat
+2025-05-26 15:39:38,480 - __main__ - INFO - Loading models and scalers...
+2025-05-26 15:39:38,491 - __main__ - INFO - Feature scaler loaded successfully
+2025-05-26 15:39:38,491 - __main__ - INFO - Target scaler loaded successfully
+2025-05-26 15:39:38,491 - __main__ - ERROR - Failed to load feature list: [Errno 2] No such file or directory: 'models/feature_list.pkl'
+2025-05-26 15:39:38,606 - __main__ - INFO - Random Forest model loaded successfully
+2025-05-26 15:39:38,606 - __main__ - WARNING - Failed to load Linear Regression model: [Errno 2] No such file or directory: 'models/linear_regression_model.pkl'
+2025-05-26 15:39:38,606 - __main__ - WARNING - Failed to load LSTM model: File not found: filepath=models/lstm_model.keras. Please ensure the file is an accessible `.keras` zip file.
+2025-05-26 15:39:38,612 - __main__ - INFO - Loaded historical data ending at 2025-05-22 00:00:00
+2025-05-26 15:39:38,625 - __main__ - INFO - Seasonal patterns extracted successfully
+2025-05-26 15:39:38,626 - __main__ - INFO - ==================================================
+2025-05-26 15:39:38,626 - __main__ - INFO - AQI PREDICTION SERVICE STARTING
+2025-05-26 15:39:38,627 - __main__ - INFO - ==================================================
+2025-05-26 15:39:38,627 - __main__ - INFO - Available models: ['random_forest']
+2025-05-26 15:39:38,627 - __main__ - INFO - Best model: random_forest
+2025-05-26 15:39:38,627 - __main__ - INFO - Feature scaler loaded: True
+2025-05-26 15:39:38,627 - __main__ - INFO - Target scaler loaded: True
+2025-05-26 15:39:38,627 - __main__ - INFO - Historical data loaded: True
+2025-05-26 15:39:38,627 - __main__ - INFO - Feature columns: 0
+2025-05-26 15:39:38,627 - __main__ - INFO - ==================================================
+2025-05-26 15:39:38,632 - werkzeug - WARNING -  * Debugger is active!
+2025-05-26 15:39:38,635 - werkzeug - INFO -  * Debugger PIN: 139-246-957
+2025-05-26 15:39:42,571 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 15:39:42] "GET / HTTP/1.1" 200 -
+2025-05-26 15:39:46,215 - __main__ - ERROR - Error in traditional model prediction: at least one array or dtype is required
+2025-05-26 15:39:46,215 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 15:39:46] "POST /predict HTTP/1.1" 200 -
+2025-05-26 15:39:48,733 - __main__ - ERROR - Error in traditional model prediction: at least one array or dtype is required
+2025-05-26 15:39:48,734 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 15:39:48] "POST /predict HTTP/1.1" 200 -
+2025-05-26 15:39:49,204 - __main__ - ERROR - Error in traditional model prediction: at least one array or dtype is required
+2025-05-26 15:39:49,205 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 15:39:49] "POST /predict HTTP/1.1" 200 -
+2025-05-26 15:39:49,567 - __main__ - ERROR - Error in traditional model prediction: at least one array or dtype is required
+2025-05-26 15:39:49,568 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 15:39:49] "POST /predict HTTP/1.1" 200 -
+2025-05-26 15:39:49,825 - __main__ - ERROR - Error in traditional model prediction: at least one array or dtype is required
+2025-05-26 15:39:49,827 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 15:39:49] "POST /predict HTTP/1.1" 200 -
+2025-05-26 15:39:50,016 - __main__ - ERROR - Error in traditional model prediction: at least one array or dtype is required
+2025-05-26 15:39:50,017 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 15:39:50] "POST /predict HTTP/1.1" 200 -
+2025-05-26 15:39:50,179 - __main__ - ERROR - Error in traditional model prediction: at least one array or dtype is required
+2025-05-26 15:39:50,180 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 15:39:50] "POST /predict HTTP/1.1" 200 -
+2025-05-26 15:39:50,366 - __main__ - ERROR - Error in traditional model prediction: at least one array or dtype is required
+2025-05-26 15:39:50,367 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 15:39:50] "POST /predict HTTP/1.1" 200 -
+2025-05-26 15:39:50,546 - __main__ - ERROR - Error in traditional model prediction: at least one array or dtype is required
+2025-05-26 15:39:50,546 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 15:39:50] "POST /predict HTTP/1.1" 200 -
+2025-05-26 15:39:50,751 - __main__ - ERROR - Error in traditional model prediction: at least one array or dtype is required
+2025-05-26 15:39:50,752 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 15:39:50] "POST /predict HTTP/1.1" 200 -
+2025-05-26 15:39:50,974 - __main__ - ERROR - Error in traditional model prediction: at least one array or dtype is required
+2025-05-26 15:39:50,975 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 15:39:50] "POST /predict HTTP/1.1" 200 -
+2025-05-26 15:39:51,170 - __main__ - ERROR - Error in traditional model prediction: at least one array or dtype is required
+2025-05-26 15:39:51,170 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 15:39:51] "POST /predict HTTP/1.1" 200 -
+2025-05-26 15:39:51,377 - __main__ - ERROR - Error in traditional model prediction: at least one array or dtype is required
+2025-05-26 15:39:51,378 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 15:39:51] "POST /predict HTTP/1.1" 200 -
+2025-05-26 15:39:51,576 - __main__ - ERROR - Error in traditional model prediction: at least one array or dtype is required
+2025-05-26 15:39:51,577 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 15:39:51] "POST /predict HTTP/1.1" 200 -
+2025-05-26 15:39:51,765 - __main__ - ERROR - Error in traditional model prediction: at least one array or dtype is required
+2025-05-26 15:39:51,766 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 15:39:51] "POST /predict HTTP/1.1" 200 -
+2025-05-26 15:42:07,945 - __main__ - ERROR - Error in traditional model prediction: at least one array or dtype is required
+2025-05-26 15:42:07,946 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 15:42:07] "POST /predict HTTP/1.1" 200 -
+2025-05-26 15:42:08,411 - __main__ - ERROR - Error in traditional model prediction: at least one array or dtype is required
+2025-05-26 15:42:08,412 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 15:42:08] "POST /predict HTTP/1.1" 200 -
+2025-05-26 15:42:08,820 - __main__ - ERROR - Error in traditional model prediction: at least one array or dtype is required
+2025-05-26 15:42:08,821 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 15:42:08] "POST /predict HTTP/1.1" 200 -
+2025-05-26 15:42:09,179 - __main__ - ERROR - Error in traditional model prediction: at least one array or dtype is required
+2025-05-26 15:42:09,180 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 15:42:09] "POST /predict HTTP/1.1" 200 -
+2025-05-26 15:42:09,664 - __main__ - ERROR - Error in traditional model prediction: at least one array or dtype is required
+2025-05-26 15:42:09,664 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 15:42:09] "POST /predict HTTP/1.1" 200 -
+2025-05-26 15:42:10,080 - __main__ - ERROR - Error in traditional model prediction: at least one array or dtype is required
+2025-05-26 15:42:10,081 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 15:42:10] "POST /predict HTTP/1.1" 200 -
+2025-05-26 15:42:33,101 - __main__ - ERROR - Error in traditional model prediction: at least one array or dtype is required
+2025-05-26 15:42:33,101 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 15:42:33] "POST /predict HTTP/1.1" 200 -
+2025-05-26 15:42:34,056 - __main__ - ERROR - Error in traditional model prediction: at least one array or dtype is required
+2025-05-26 15:42:34,057 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 15:42:34] "POST /predict HTTP/1.1" 200 -
+2025-05-26 15:42:40,972 - __main__ - ERROR - Error in traditional model prediction: at least one array or dtype is required
+2025-05-26 15:42:40,972 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 15:42:40] "POST /predict HTTP/1.1" 200 -
+2025-05-26 15:42:41,480 - __main__ - ERROR - Error in traditional model prediction: at least one array or dtype is required
+2025-05-26 15:42:41,480 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 15:42:41] "POST /predict HTTP/1.1" 200 -
+2025-05-26 15:42:41,893 - __main__ - ERROR - Error in traditional model prediction: at least one array or dtype is required
+2025-05-26 15:42:41,893 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 15:42:41] "POST /predict HTTP/1.1" 200 -
+2025-05-26 15:42:46,536 - __main__ - ERROR - Error in traditional model prediction: at least one array or dtype is required
+2025-05-26 15:42:46,536 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 15:42:46] "POST /predict HTTP/1.1" 200 -
+2025-05-26 15:42:46,917 - __main__ - ERROR - Error in traditional model prediction: at least one array or dtype is required
+2025-05-26 15:42:46,917 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 15:42:46] "POST /predict HTTP/1.1" 200 -
+2025-05-26 15:42:47,348 - __main__ - ERROR - Error in traditional model prediction: at least one array or dtype is required
+2025-05-26 15:42:47,348 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 15:42:47] "POST /predict HTTP/1.1" 200 -
+2025-05-26 15:42:47,729 - __main__ - ERROR - Error in traditional model prediction: at least one array or dtype is required
+2025-05-26 15:42:47,729 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 15:42:47] "POST /predict HTTP/1.1" 200 -
+2025-05-26 15:42:48,105 - __main__ - ERROR - Error in traditional model prediction: at least one array or dtype is required
+2025-05-26 15:42:48,105 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 15:42:48] "POST /predict HTTP/1.1" 200 -
+2025-05-26 15:42:48,449 - __main__ - ERROR - Error in traditional model prediction: at least one array or dtype is required
+2025-05-26 15:42:48,449 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 15:42:48] "POST /predict HTTP/1.1" 200 -
+2025-05-26 15:42:48,909 - __main__ - ERROR - Error in traditional model prediction: at least one array or dtype is required
+2025-05-26 15:42:48,909 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 15:42:48] "POST /predict HTTP/1.1" 200 -
+2025-05-26 15:43:56,355 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 15:43:56] "GET / HTTP/1.1" 200 -
+2025-05-26 15:45:32,261 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 15:45:32] "GET / HTTP/1.1" 200 -
+2025-05-26 15:45:54,697 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 15:45:54] "GET / HTTP/1.1" 200 -
+2025-05-26 15:58:54,235 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 15:58:54] "GET / HTTP/1.1" 200 -
+2025-05-26 16:03:17,849 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:03:17] "GET / HTTP/1.1" 200 -
+2025-05-26 16:05:43,603 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:05:43] "GET / HTTP/1.1" 200 -
+2025-05-26 16:05:43,704 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:05:43] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-26 16:05:45,930 - __main__ - ERROR - Error in traditional model prediction: at least one array or dtype is required
+2025-05-26 16:05:45,931 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:05:45] "POST /predict HTTP/1.1" 200 -
+2025-05-26 16:06:38,330 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:06:38] "GET / HTTP/1.1" 200 -
+2025-05-26 16:10:13,459 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:10:13] "GET / HTTP/1.1" 200 -
+2025-05-26 16:10:15,412 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:10:15] "[33mGET /${imgSrc} HTTP/1.1[0m" 404 -
+2025-05-26 16:14:59,272 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:14:59] "GET / HTTP/1.1" 200 -
+2025-05-26 16:15:00,661 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:15:00] "[33mGET /${imgSrc} HTTP/1.1[0m" 404 -
+2025-05-26 16:15:05,811 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:15:05] "GET / HTTP/1.1" 200 -
+2025-05-26 16:15:07,116 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:15:07] "[33mGET /${imgSrc} HTTP/1.1[0m" 404 -
+2025-05-26 16:15:44,502 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:15:44] "GET / HTTP/1.1" 200 -
+2025-05-26 16:15:46,789 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:15:46] "[33mGET /${imgSrc} HTTP/1.1[0m" 404 -
+2025-05-26 16:15:47,903 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:15:47] "[33mGET /${imgSrc} HTTP/1.1[0m" 404 -
+2025-05-26 16:15:48,247 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:15:48] "[33mGET /${imgSrc} HTTP/1.1[0m" 404 -
+2025-05-26 16:15:48,664 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:15:48] "[33mGET /${imgSrc} HTTP/1.1[0m" 404 -
+2025-05-26 16:15:48,976 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:15:48] "[33mGET /${imgSrc} HTTP/1.1[0m" 404 -
+2025-05-26 16:15:49,303 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:15:49] "[33mGET /${imgSrc} HTTP/1.1[0m" 404 -
+2025-05-26 16:15:49,464 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:15:49] "[33mGET /${imgSrc} HTTP/1.1[0m" 404 -
+2025-05-26 16:15:49,600 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:15:49] "[33mGET /${imgSrc} HTTP/1.1[0m" 404 -
+2025-05-26 16:15:49,888 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:15:49] "[33mGET /${imgSrc} HTTP/1.1[0m" 404 -
+2025-05-26 16:15:50,216 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:15:50] "[33mGET /${imgSrc} HTTP/1.1[0m" 404 -
+2025-05-26 16:15:50,359 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:15:50] "[33mGET /${imgSrc} HTTP/1.1[0m" 404 -
+2025-05-26 16:15:50,520 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:15:50] "[33mGET /${imgSrc} HTTP/1.1[0m" 404 -
+2025-05-26 16:15:50,648 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:15:50] "[33mGET /${imgSrc} HTTP/1.1[0m" 404 -
+2025-05-26 16:15:50,815 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:15:50] "[33mGET /${imgSrc} HTTP/1.1[0m" 404 -
+2025-05-26 16:15:50,976 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:15:50] "[33mGET /${imgSrc} HTTP/1.1[0m" 404 -
+2025-05-26 16:15:51,271 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:15:51] "[33mGET /${imgSrc} HTTP/1.1[0m" 404 -
+2025-05-26 16:15:51,424 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:15:51] "[33mGET /${imgSrc} HTTP/1.1[0m" 404 -
+2025-05-26 16:15:52,149 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:15:52] "[33mGET /${imgSrc} HTTP/1.1[0m" 404 -
+2025-05-26 16:15:52,278 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:15:52] "[33mGET /${imgSrc} HTTP/1.1[0m" 404 -
+2025-05-26 16:17:14,577 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:17:14] "GET / HTTP/1.1" 200 -
+2025-05-26 16:17:19,735 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:17:19] "[33mGET /${imgSrc} HTTP/1.1[0m" 404 -
+2025-05-26 16:17:49,861 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:17:49] "GET / HTTP/1.1" 200 -
+2025-05-26 16:17:51,879 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:17:51] "[33mGET /${imgSrc} HTTP/1.1[0m" 404 -
+2025-05-26 16:18:24,865 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:18:24] "GET / HTTP/1.1" 200 -
+2025-05-26 16:18:26,079 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:18:26] "[33mGET /${imgSrc} HTTP/1.1[0m" 404 -
+2025-05-26 16:18:30,305 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:18:30] "[33mGET /${imgSrc} HTTP/1.1[0m" 404 -
+2025-05-26 16:18:30,562 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:18:30] "[33mGET /${imgSrc} HTTP/1.1[0m" 404 -
+2025-05-26 16:18:31,033 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:18:31] "[33mGET /${imgSrc} HTTP/1.1[0m" 404 -
+2025-05-26 16:18:31,410 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:18:31] "[33mGET /${imgSrc} HTTP/1.1[0m" 404 -
+2025-05-26 16:18:31,689 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:18:31] "[33mGET /${imgSrc} HTTP/1.1[0m" 404 -
+2025-05-26 16:18:31,961 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:18:31] "[33mGET /${imgSrc} HTTP/1.1[0m" 404 -
+2025-05-26 16:18:32,553 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:18:32] "[33mGET /${imgSrc} HTTP/1.1[0m" 404 -
+2025-05-26 16:18:33,048 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:18:33] "[33mGET /${imgSrc} HTTP/1.1[0m" 404 -
+2025-05-26 16:18:33,458 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:18:33] "[33mGET /${imgSrc} HTTP/1.1[0m" 404 -
+2025-05-26 16:18:33,690 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:18:33] "[33mGET /${imgSrc} HTTP/1.1[0m" 404 -
+2025-05-26 16:18:37,105 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:18:37] "[33mGET /${imgSrc} HTTP/1.1[0m" 404 -
+2025-05-26 16:18:37,561 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:18:37] "[33mGET /${imgSrc} HTTP/1.1[0m" 404 -
+2025-05-26 16:21:13,463 - __main__ - INFO - Loading models and scalers...
+2025-05-26 16:21:13,521 - __main__ - INFO - Feature scaler loaded successfully
+2025-05-26 16:21:13,522 - __main__ - INFO - Target scaler loaded successfully
+2025-05-26 16:21:13,522 - __main__ - ERROR - Failed to load feature list: [Errno 2] No such file or directory: 'models/feature_list.pkl'
+2025-05-26 16:21:14,355 - __main__ - INFO - Random Forest model loaded successfully
+2025-05-26 16:21:14,355 - __main__ - WARNING - Failed to load Linear Regression model: [Errno 2] No such file or directory: 'models/linear_regression_model.pkl'
+2025-05-26 16:21:14,356 - __main__ - WARNING - Failed to load LSTM model: File not found: filepath=models/lstm_model.keras. Please ensure the file is an accessible `.keras` zip file.
+2025-05-26 16:21:14,361 - __main__ - INFO - Loaded historical data ending at 2025-05-22 00:00:00
+2025-05-26 16:21:14,373 - __main__ - INFO - Seasonal patterns extracted successfully
+2025-05-26 16:21:14,374 - __main__ - INFO - ==================================================
+2025-05-26 16:21:14,374 - __main__ - INFO - AQI PREDICTION SERVICE STARTING
+2025-05-26 16:21:14,374 - __main__ - INFO - ==================================================
+2025-05-26 16:21:14,374 - __main__ - INFO - Available models: ['random_forest']
+2025-05-26 16:21:14,375 - __main__ - INFO - Best model: random_forest
+2025-05-26 16:21:14,375 - __main__ - INFO - Feature scaler loaded: True
+2025-05-26 16:21:14,375 - __main__ - INFO - Target scaler loaded: True
+2025-05-26 16:21:14,375 - __main__ - INFO - Historical data loaded: True
+2025-05-26 16:21:14,375 - __main__ - INFO - Feature columns: 0
+2025-05-26 16:21:14,375 - __main__ - INFO - ==================================================
+2025-05-26 16:21:14,387 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-05-26 16:21:14,387 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-05-26 16:21:14,389 - werkzeug - INFO -  * Restarting with stat
+2025-05-26 16:21:18,124 - __main__ - INFO - Loading models and scalers...
+2025-05-26 16:21:18,134 - __main__ - INFO - Feature scaler loaded successfully
+2025-05-26 16:21:18,135 - __main__ - INFO - Target scaler loaded successfully
+2025-05-26 16:21:18,135 - __main__ - ERROR - Failed to load feature list: [Errno 2] No such file or directory: 'models/feature_list.pkl'
+2025-05-26 16:21:18,255 - __main__ - INFO - Random Forest model loaded successfully
+2025-05-26 16:21:18,256 - __main__ - WARNING - Failed to load Linear Regression model: [Errno 2] No such file or directory: 'models/linear_regression_model.pkl'
+2025-05-26 16:21:18,256 - __main__ - WARNING - Failed to load LSTM model: File not found: filepath=models/lstm_model.keras. Please ensure the file is an accessible `.keras` zip file.
+2025-05-26 16:21:18,262 - __main__ - INFO - Loaded historical data ending at 2025-05-22 00:00:00
+2025-05-26 16:21:18,274 - __main__ - INFO - Seasonal patterns extracted successfully
+2025-05-26 16:21:18,275 - __main__ - INFO - ==================================================
+2025-05-26 16:21:18,275 - __main__ - INFO - AQI PREDICTION SERVICE STARTING
+2025-05-26 16:21:18,275 - __main__ - INFO - ==================================================
+2025-05-26 16:21:18,276 - __main__ - INFO - Available models: ['random_forest']
+2025-05-26 16:21:18,276 - __main__ - INFO - Best model: random_forest
+2025-05-26 16:21:18,276 - __main__ - INFO - Feature scaler loaded: True
+2025-05-26 16:21:18,276 - __main__ - INFO - Target scaler loaded: True
+2025-05-26 16:21:18,276 - __main__ - INFO - Historical data loaded: True
+2025-05-26 16:21:18,276 - __main__ - INFO - Feature columns: 0
+2025-05-26 16:21:18,276 - __main__ - INFO - ==================================================
+2025-05-26 16:21:18,280 - werkzeug - WARNING -  * Debugger is active!
+2025-05-26 16:21:18,283 - werkzeug - INFO -  * Debugger PIN: 139-246-957
+2025-05-26 16:21:48,591 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:21:48] "GET / HTTP/1.1" 200 -
+2025-05-26 16:21:48,671 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:21:48] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-26 16:21:55,592 - __main__ - ERROR - Error in traditional model prediction: at least one array or dtype is required
+2025-05-26 16:21:55,594 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:21:55] "POST /predict HTTP/1.1" 200 -
+2025-05-26 16:21:57,826 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:21:57] "[33mGET /${imgSrc} HTTP/1.1[0m" 404 -
+2025-05-26 16:23:28,227 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:23:28] "GET / HTTP/1.1" 200 -
+2025-05-26 16:23:31,263 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:23:31] "[33mGET /${imgSrc} HTTP/1.1[0m" 404 -
+2025-05-26 16:23:49,117 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:23:49] "GET / HTTP/1.1" 200 -
+2025-05-26 16:23:50,289 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:23:50] "[33mGET /${imgSrc} HTTP/1.1[0m" 404 -
+2025-05-26 16:27:58,632 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:27:58] "GET / HTTP/1.1" 200 -
+2025-05-26 16:27:59,793 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:27:59] "[33mGET /${imgSrc} HTTP/1.1[0m" 404 -
+2025-05-26 16:28:32,274 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:28:32] "[33mGET /${imgSrc} HTTP/1.1[0m" 404 -
+2025-05-26 16:28:33,715 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:28:33] "[33mGET /${imgSrc} HTTP/1.1[0m" 404 -
+2025-05-26 16:28:34,372 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:28:34] "[33mGET /${imgSrc} HTTP/1.1[0m" 404 -
+2025-05-26 16:28:35,107 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:28:35] "[33mGET /${imgSrc} HTTP/1.1[0m" 404 -
+2025-05-26 16:28:36,410 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:28:36] "[33mGET /${imgSrc} HTTP/1.1[0m" 404 -
+2025-05-26 16:28:36,979 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:28:36] "[33mGET /${imgSrc} HTTP/1.1[0m" 404 -
+2025-05-26 16:28:38,723 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:28:38] "[33mGET /${imgSrc} HTTP/1.1[0m" 404 -
+2025-05-26 16:29:05,419 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:29:05] "GET / HTTP/1.1" 200 -
+2025-05-26 16:29:06,264 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:29:06] "[33mGET /${imgSrc} HTTP/1.1[0m" 404 -
+2025-05-26 16:29:12,808 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:29:12] "GET / HTTP/1.1" 200 -
+2025-05-26 16:29:14,305 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:29:14] "[33mGET /${imgSrc} HTTP/1.1[0m" 404 -
+2025-05-26 16:29:16,203 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:29:16] "[33mGET /${imgSrc} HTTP/1.1[0m" 404 -
+2025-05-26 16:29:16,955 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:29:16] "[33mGET /${imgSrc} HTTP/1.1[0m" 404 -
+2025-05-26 16:29:17,538 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:29:17] "[33mGET /${imgSrc} HTTP/1.1[0m" 404 -
+2025-05-26 16:29:18,083 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:29:18] "[33mGET /${imgSrc} HTTP/1.1[0m" 404 -
+2025-05-26 16:29:18,483 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:29:18] "[33mGET /${imgSrc} HTTP/1.1[0m" 404 -
+2025-05-26 16:29:19,020 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:29:19] "[33mGET /${imgSrc} HTTP/1.1[0m" 404 -
+2025-05-26 16:29:40,798 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:29:40] "[33mGET /images/asthma.png HTTP/1.1[0m" 404 -
+2025-05-26 16:29:40,829 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:29:40] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-26 16:30:45,825 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:30:45] "[33mGET /images/asthma.png HTTP/1.1[0m" 404 -
+2025-05-26 16:30:46,236 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:30:46] "[33mGET /images/asthma.png HTTP/1.1[0m" 404 -
+2025-05-26 16:30:46,387 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:30:46] "[33mGET /images/asthma.png HTTP/1.1[0m" 404 -
+2025-05-26 16:30:46,541 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:30:46] "[33mGET /images/asthma.png HTTP/1.1[0m" 404 -
+2025-05-26 16:30:46,696 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:30:46] "[33mGET /images/asthma.png HTTP/1.1[0m" 404 -
+2025-05-26 16:30:46,943 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:30:46] "[33mGET /images/asthma.png HTTP/1.1[0m" 404 -
+2025-05-26 16:30:47,051 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:30:47] "[33mGET /images/asthma.png HTTP/1.1[0m" 404 -
+2025-05-26 16:31:13,187 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:31:13] "[33mGET /images/asthma.png HTTP/1.1[0m" 404 -
+2025-05-26 16:31:13,899 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:31:13] "[33mGET /images/asthma.png HTTP/1.1[0m" 404 -
+2025-05-26 16:31:14,211 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:31:14] "[33mGET /images/asthma.png HTTP/1.1[0m" 404 -
+2025-05-26 16:31:14,335 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:31:14] "[33mGET /images/asthma.png HTTP/1.1[0m" 404 -
+2025-05-26 16:31:14,584 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:31:14] "[33mGET /images/asthma.png HTTP/1.1[0m" 404 -
+2025-05-26 16:31:14,709 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:31:14] "[33mGET /images/asthma.png HTTP/1.1[0m" 404 -
+2025-05-26 16:31:17,198 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:31:17] "GET / HTTP/1.1" 200 -
+2025-05-26 16:31:18,001 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:31:18] "[33mGET /${imgSrc} HTTP/1.1[0m" 404 -
+2025-05-26 16:31:19,242 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:31:19] "[33mGET /${imgSrc} HTTP/1.1[0m" 404 -
+2025-05-26 16:31:19,635 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:31:19] "[33mGET /${imgSrc} HTTP/1.1[0m" 404 -
+2025-05-26 16:31:19,779 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:31:19] "[33mGET /${imgSrc} HTTP/1.1[0m" 404 -
+2025-05-26 16:31:23,679 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:31:23] "GET / HTTP/1.1" 200 -
+2025-05-26 16:31:23,793 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:31:23] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-26 16:31:25,123 - __main__ - ERROR - Error in traditional model prediction: at least one array or dtype is required
+2025-05-26 16:31:25,124 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:31:25] "POST /predict HTTP/1.1" 200 -
+2025-05-26 16:31:27,363 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:31:27] "[33mGET /${imgSrc} HTTP/1.1[0m" 404 -
+2025-05-26 16:32:39,155 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:32:39] "GET / HTTP/1.1" 200 -
+2025-05-26 16:32:39,960 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:32:39] "[33mGET /${imgSrc} HTTP/1.1[0m" 404 -
+2025-05-26 16:32:40,997 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:32:40] "[33mGET /${imgSrc} HTTP/1.1[0m" 404 -
+2025-05-26 16:32:41,435 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:32:41] "[33mGET /${imgSrc} HTTP/1.1[0m" 404 -
+2025-05-26 16:32:41,890 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:32:41] "[33mGET /${imgSrc} HTTP/1.1[0m" 404 -
+2025-05-26 16:32:42,513 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:32:42] "[33mGET /${imgSrc} HTTP/1.1[0m" 404 -
+2025-05-26 16:32:42,859 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:32:42] "[33mGET /${imgSrc} HTTP/1.1[0m" 404 -
+2025-05-26 16:32:43,482 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:32:43] "[33mGET /${imgSrc} HTTP/1.1[0m" 404 -
+2025-05-26 16:32:45,038 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:32:45] "GET / HTTP/1.1" 200 -
+2025-05-26 16:32:45,564 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:32:45] "GET / HTTP/1.1" 200 -
+2025-05-26 16:32:46,465 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:32:46] "[33mGET /${imgSrc} HTTP/1.1[0m" 404 -
+2025-05-26 16:33:19,728 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:33:19] "GET /static/images/asthma.png HTTP/1.1" 200 -
+2025-05-26 16:33:19,755 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:33:19] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-26 16:33:27,468 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:33:27] "GET / HTTP/1.1" 200 -
+2025-05-26 16:33:28,513 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:33:28] "[33mGET /${imgSrc} HTTP/1.1[0m" 404 -
+2025-05-26 16:33:29,786 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:33:29] "[33mGET /${imgSrc} HTTP/1.1[0m" 404 -
+2025-05-26 16:33:30,210 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:33:30] "[33mGET /${imgSrc} HTTP/1.1[0m" 404 -
+2025-05-26 16:33:30,585 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:33:30] "[33mGET /${imgSrc} HTTP/1.1[0m" 404 -
+2025-05-26 16:33:31,146 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:33:31] "[33mGET /${imgSrc} HTTP/1.1[0m" 404 -
+2025-05-26 16:33:34,247 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:33:34] "GET /static/images/asthma.png HTTP/1.1" 200 -
+2025-05-26 16:33:34,272 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:33:34] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-26 16:33:37,537 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:33:37] "[33mGET /${imgSrc} HTTP/1.1[0m" 404 -
+2025-05-26 16:33:37,801 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:33:37] "[33mGET /${imgSrc} HTTP/1.1[0m" 404 -
+2025-05-26 16:33:37,954 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:33:37] "[33mGET /${imgSrc} HTTP/1.1[0m" 404 -
+2025-05-26 16:33:38,090 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:33:38] "[33mGET /${imgSrc} HTTP/1.1[0m" 404 -
+2025-05-26 16:33:38,210 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:33:38] "[33mGET /${imgSrc} HTTP/1.1[0m" 404 -
+2025-05-26 16:33:38,483 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:33:38] "[33mGET /${imgSrc} HTTP/1.1[0m" 404 -
+2025-05-26 16:33:38,692 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:33:38] "[33mGET /${imgSrc} HTTP/1.1[0m" 404 -
+2025-05-26 16:33:38,851 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:33:38] "[33mGET /${imgSrc} HTTP/1.1[0m" 404 -
+2025-05-26 16:39:29,447 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:39:29] "GET / HTTP/1.1" 200 -
+2025-05-26 16:39:30,595 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:39:30] "GET /static/images/asthma.png HTTP/1.1" 200 -
+2025-05-26 16:39:37,352 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:39:37] "GET /static/images/heart.png HTTP/1.1" 200 -
+2025-05-26 16:39:38,011 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:39:38] "[33mGET /static/images/allergy.png HTTP/1.1[0m" 404 -
+2025-05-26 16:39:40,634 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:39:40] "GET /static/images/sinus.png HTTP/1.1" 200 -
+2025-05-26 16:39:41,189 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:39:41] "GET /static/images/coldflu.png HTTP/1.1" 200 -
+2025-05-26 16:39:41,644 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:39:41] "GET /static/images/copd.png HTTP/1.1" 200 -
+2025-05-26 16:39:42,123 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:39:42] "[33mGET /static/images/allergy.png HTTP/1.1[0m" 404 -
+2025-05-26 16:39:47,405 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:39:47] "GET / HTTP/1.1" 200 -
+2025-05-26 16:39:48,681 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:39:48] "[33mGET /static/images/allergy.png HTTP/1.1[0m" 404 -
+2025-05-26 16:40:17,284 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:40:17] "GET / HTTP/1.1" 200 -
+2025-05-26 16:40:18,434 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:40:18] "[36mGET /static/images/asthma.png HTTP/1.1[0m" 304 -
+2025-05-26 16:40:19,595 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:40:19] "GET /static/images/allergies.png HTTP/1.1" 200 -
+2025-05-26 16:40:23,188 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:40:23] "[36mGET /static/images/heart.png HTTP/1.1[0m" 304 -
+2025-05-26 16:40:24,549 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:40:24] "[36mGET /static/images/sinus.png HTTP/1.1[0m" 304 -
+2025-05-26 16:40:24,925 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:40:24] "[36mGET /static/images/coldflu.png HTTP/1.1[0m" 304 -
+2025-05-26 16:40:25,580 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:40:25] "[36mGET /static/images/copd.png HTTP/1.1[0m" 304 -
+2025-05-26 16:44:46,268 - __main__ - ERROR - Error in traditional model prediction: at least one array or dtype is required
+2025-05-26 16:44:46,269 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:44:46] "POST /predict HTTP/1.1" 200 -
+2025-05-26 16:45:28,429 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:45:28] "[36mGET /static/images/heart.png HTTP/1.1[0m" 304 -
+2025-05-26 16:45:28,725 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:45:28] "[36mGET /static/images/allergies.png HTTP/1.1[0m" 304 -
+2025-05-26 16:45:28,989 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:45:28] "[36mGET /static/images/sinus.png HTTP/1.1[0m" 304 -
+2025-05-26 16:45:29,260 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:45:29] "[36mGET /static/images/coldflu.png HTTP/1.1[0m" 304 -
+2025-05-26 16:45:29,507 - werkzeug - INFO - 127.0.0.1 - - [26/May/2025 16:45:29] "[36mGET /static/images/copd.png HTTP/1.1[0m" 304 -
+2025-05-26 16:45:40,831 - werkzeug - INFO -  * Detected change in 'c:\\Users\\cbp16\\Desktop\\AQI PROJECT\\process_data_original.py', reloading
+2025-05-26 16:45:41,332 - werkzeug - INFO -  * Restarting with stat
+2025-05-27 10:14:09,434 - __main__ - INFO - Loading models and scalers...
+2025-05-27 10:14:09,434 - __main__ - ERROR - Failed to load feature scaler: No module named 'sklearn'
+2025-05-27 10:14:09,448 - __main__ - ERROR - Failed to load target scaler: No module named 'sklearn'
+2025-05-27 10:14:09,448 - __main__ - ERROR - Failed to load feature list: [Errno 2] No such file or directory: 'models/feature_list.pkl'
+2025-05-27 10:14:09,448 - __main__ - WARNING - Failed to load Random Forest model: No module named 'sklearn'
+2025-05-27 10:14:09,448 - __main__ - WARNING - Failed to load Linear Regression model: [Errno 2] No such file or directory: 'models/linear_regression_model.pkl'
+2025-05-27 10:14:09,448 - __main__ - WARNING - TensorFlow not available - LSTM model cannot be loaded
+2025-05-27 10:14:09,471 - __main__ - INFO - Loaded historical data ending at 2025-05-22 00:00:00
+2025-05-27 10:14:09,482 - __main__ - INFO - Seasonal patterns extracted successfully
+2025-05-27 10:14:09,482 - __main__ - INFO - ==================================================
+2025-05-27 10:14:09,482 - __main__ - INFO - AQI PREDICTION SERVICE STARTING
+2025-05-27 10:14:09,482 - __main__ - INFO - ==================================================
+2025-05-27 10:14:09,482 - __main__ - INFO - Available models: []
+2025-05-27 10:14:09,482 - __main__ - INFO - Best model: None
+2025-05-27 10:14:09,486 - __main__ - INFO - Feature scaler loaded: False
+2025-05-27 10:14:09,486 - __main__ - INFO - Target scaler loaded: False
+2025-05-27 10:14:09,486 - __main__ - INFO - Historical data loaded: True
+2025-05-27 10:14:09,486 - __main__ - INFO - Feature columns: 0
+2025-05-27 10:14:09,486 - __main__ - INFO - ==================================================
+2025-05-27 10:14:09,533 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-05-27 10:14:09,533 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-05-27 10:14:09,533 - werkzeug - INFO -  * Restarting with stat
+2025-05-27 10:14:09,871 - __main__ - INFO - Loading models and scalers...
+2025-05-27 10:14:09,871 - __main__ - ERROR - Failed to load feature scaler: No module named 'sklearn'
+2025-05-27 10:14:09,871 - __main__ - ERROR - Failed to load target scaler: No module named 'sklearn'
+2025-05-27 10:14:09,871 - __main__ - ERROR - Failed to load feature list: [Errno 2] No such file or directory: 'models/feature_list.pkl'
+2025-05-27 10:14:09,871 - __main__ - WARNING - Failed to load Random Forest model: No module named 'sklearn'
+2025-05-27 10:14:09,871 - __main__ - WARNING - Failed to load Linear Regression model: [Errno 2] No such file or directory: 'models/linear_regression_model.pkl'
+2025-05-27 10:14:09,871 - __main__ - WARNING - TensorFlow not available - LSTM model cannot be loaded
+2025-05-27 10:14:09,887 - __main__ - INFO - Loaded historical data ending at 2025-05-22 00:00:00
+2025-05-27 10:14:09,898 - __main__ - INFO - Seasonal patterns extracted successfully
+2025-05-27 10:14:09,905 - __main__ - INFO - ==================================================
+2025-05-27 10:14:09,905 - __main__ - INFO - AQI PREDICTION SERVICE STARTING
+2025-05-27 10:14:09,905 - __main__ - INFO - ==================================================
+2025-05-27 10:14:09,905 - __main__ - INFO - Available models: []
+2025-05-27 10:14:09,905 - __main__ - INFO - Best model: None
+2025-05-27 10:14:09,905 - __main__ - INFO - Feature scaler loaded: False
+2025-05-27 10:14:09,905 - __main__ - INFO - Target scaler loaded: False
+2025-05-27 10:14:09,905 - __main__ - INFO - Historical data loaded: True
+2025-05-27 10:14:09,905 - __main__ - INFO - Feature columns: 0
+2025-05-27 10:14:09,905 - __main__ - INFO - ==================================================
+2025-05-27 10:14:09,910 - werkzeug - WARNING -  * Debugger is active!
+2025-05-27 10:14:09,913 - werkzeug - INFO -  * Debugger PIN: 818-085-990
+2025-05-27 10:14:16,159 - werkzeug - INFO - 127.0.0.1 - - [27/May/2025 10:14:16] "GET / HTTP/1.1" 200 -
+2025-05-27 10:14:16,314 - werkzeug - INFO - 127.0.0.1 - - [27/May/2025 10:14:16] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-27 10:14:33,784 - werkzeug - INFO - 127.0.0.1 - - [27/May/2025 10:14:33] "POST /predict HTTP/1.1" 200 -
+2025-05-27 10:15:08,114 - __main__ - INFO - Loading models and scalers...
+2025-05-27 10:15:08,114 - __main__ - ERROR - Failed to load feature scaler: No module named 'sklearn'
+2025-05-27 10:15:08,114 - __main__ - ERROR - Failed to load target scaler: No module named 'sklearn'
+2025-05-27 10:15:08,114 - __main__ - ERROR - Failed to load feature list: [Errno 2] No such file or directory: 'models/feature_list.pkl'
+2025-05-27 10:15:08,114 - __main__ - WARNING - Failed to load Random Forest model: No module named 'sklearn'
+2025-05-27 10:15:08,114 - __main__ - WARNING - Failed to load Linear Regression model: [Errno 2] No such file or directory: 'models/linear_regression_model.pkl'
+2025-05-27 10:15:08,114 - __main__ - WARNING - TensorFlow not available - LSTM model cannot be loaded
+2025-05-27 10:15:08,114 - __main__ - INFO - Loaded historical data ending at 2025-05-22 00:00:00
+2025-05-27 10:15:08,131 - __main__ - INFO - Seasonal patterns extracted successfully
+2025-05-27 10:15:08,131 - __main__ - INFO - ==================================================
+2025-05-27 10:15:08,131 - __main__ - INFO - AQI PREDICTION SERVICE STARTING
+2025-05-27 10:15:08,131 - __main__ - INFO - ==================================================
+2025-05-27 10:15:08,131 - __main__ - INFO - Available models: []
+2025-05-27 10:15:08,131 - __main__ - INFO - Best model: None
+2025-05-27 10:15:08,131 - __main__ - INFO - Feature scaler loaded: False
+2025-05-27 10:15:08,131 - __main__ - INFO - Target scaler loaded: False
+2025-05-27 10:15:08,131 - __main__ - INFO - Historical data loaded: True
+2025-05-27 10:15:08,131 - __main__ - INFO - Feature columns: 0
+2025-05-27 10:15:08,131 - __main__ - INFO - ==================================================
+2025-05-27 10:15:08,150 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-05-27 10:15:08,150 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-05-27 10:15:08,151 - werkzeug - INFO -  * Restarting with stat
+2025-05-27 10:15:08,481 - __main__ - INFO - Loading models and scalers...
+2025-05-27 10:15:08,481 - __main__ - ERROR - Failed to load feature scaler: No module named 'sklearn'
+2025-05-27 10:15:08,481 - __main__ - ERROR - Failed to load target scaler: No module named 'sklearn'
+2025-05-27 10:15:08,481 - __main__ - ERROR - Failed to load feature list: [Errno 2] No such file or directory: 'models/feature_list.pkl'
+2025-05-27 10:15:08,481 - __main__ - WARNING - Failed to load Random Forest model: No module named 'sklearn'
+2025-05-27 10:15:08,481 - __main__ - WARNING - Failed to load Linear Regression model: [Errno 2] No such file or directory: 'models/linear_regression_model.pkl'
+2025-05-27 10:15:08,481 - __main__ - WARNING - TensorFlow not available - LSTM model cannot be loaded
+2025-05-27 10:15:08,498 - __main__ - INFO - Loaded historical data ending at 2025-05-22 00:00:00
+2025-05-27 10:15:08,507 - __main__ - INFO - Seasonal patterns extracted successfully
+2025-05-27 10:15:08,507 - __main__ - INFO - ==================================================
+2025-05-27 10:15:08,507 - __main__ - INFO - AQI PREDICTION SERVICE STARTING
+2025-05-27 10:15:08,507 - __main__ - INFO - ==================================================
+2025-05-27 10:15:08,507 - __main__ - INFO - Available models: []
+2025-05-27 10:15:08,507 - __main__ - INFO - Best model: None
+2025-05-27 10:15:08,507 - __main__ - INFO - Feature scaler loaded: False
+2025-05-27 10:15:08,507 - __main__ - INFO - Target scaler loaded: False
+2025-05-27 10:15:08,507 - __main__ - INFO - Historical data loaded: True
+2025-05-27 10:15:08,507 - __main__ - INFO - Feature columns: 0
+2025-05-27 10:15:08,507 - __main__ - INFO - ==================================================
+2025-05-27 10:15:08,517 - werkzeug - WARNING -  * Debugger is active!
+2025-05-27 10:15:08,523 - werkzeug - INFO -  * Debugger PIN: 818-085-990
+2025-05-27 10:20:16,133 - __main__ - INFO - Loading models and scalers...
+2025-05-27 10:20:16,481 - __main__ - INFO - Feature scaler loaded successfully
+2025-05-27 10:20:16,488 - __main__ - INFO - Target scaler loaded successfully
+2025-05-27 10:20:16,489 - __main__ - ERROR - Failed to load feature list: [Errno 2] No such file or directory: 'models/feature_list.pkl'
+2025-05-27 10:20:16,568 - __main__ - INFO - Random Forest model loaded successfully
+2025-05-27 10:20:16,568 - __main__ - WARNING - Failed to load Linear Regression model: [Errno 2] No such file or directory: 'models/linear_regression_model.pkl'
+2025-05-27 10:20:16,568 - __main__ - WARNING - TensorFlow not available - LSTM model cannot be loaded
+2025-05-27 10:20:16,573 - __main__ - INFO - Loaded historical data ending at 2025-05-22 00:00:00
+2025-05-27 10:20:16,585 - __main__ - INFO - Seasonal patterns extracted successfully
+2025-05-27 10:20:16,585 - __main__ - INFO - ==================================================
+2025-05-27 10:20:16,585 - __main__ - INFO - AQI PREDICTION SERVICE STARTING
+2025-05-27 10:20:16,586 - __main__ - INFO - ==================================================
+2025-05-27 10:20:16,586 - __main__ - INFO - Available models: ['random_forest']
+2025-05-27 10:20:16,587 - __main__ - INFO - Best model: random_forest
+2025-05-27 10:20:16,587 - __main__ - INFO - Feature scaler loaded: True
+2025-05-27 10:20:16,587 - __main__ - INFO - Target scaler loaded: True
+2025-05-27 10:20:16,587 - __main__ - INFO - Historical data loaded: True
+2025-05-27 10:20:16,587 - __main__ - INFO - Feature columns: 0
+2025-05-27 10:20:16,587 - __main__ - INFO - ==================================================
+2025-05-27 10:20:16,597 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-05-27 10:20:16,597 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-05-27 10:20:16,597 - werkzeug - INFO -  * Restarting with stat
+2025-05-27 10:20:16,948 - __main__ - INFO - Loading models and scalers...
+2025-05-27 10:20:17,281 - __main__ - INFO - Feature scaler loaded successfully
+2025-05-27 10:20:17,281 - __main__ - INFO - Target scaler loaded successfully
+2025-05-27 10:20:17,281 - __main__ - ERROR - Failed to load feature list: [Errno 2] No such file or directory: 'models/feature_list.pkl'
+2025-05-27 10:20:17,365 - __main__ - INFO - Random Forest model loaded successfully
+2025-05-27 10:20:17,365 - __main__ - WARNING - Failed to load Linear Regression model: [Errno 2] No such file or directory: 'models/linear_regression_model.pkl'
+2025-05-27 10:20:17,365 - __main__ - WARNING - TensorFlow not available - LSTM model cannot be loaded
+2025-05-27 10:20:17,365 - __main__ - INFO - Loaded historical data ending at 2025-05-22 00:00:00
+2025-05-27 10:20:17,383 - __main__ - INFO - Seasonal patterns extracted successfully
+2025-05-27 10:20:17,383 - __main__ - INFO - ==================================================
+2025-05-27 10:20:17,388 - __main__ - INFO - AQI PREDICTION SERVICE STARTING
+2025-05-27 10:20:17,388 - __main__ - INFO - ==================================================
+2025-05-27 10:20:17,388 - __main__ - INFO - Available models: ['random_forest']
+2025-05-27 10:20:17,388 - __main__ - INFO - Best model: random_forest
+2025-05-27 10:20:17,388 - __main__ - INFO - Feature scaler loaded: True
+2025-05-27 10:20:17,388 - __main__ - INFO - Target scaler loaded: True
+2025-05-27 10:20:17,388 - __main__ - INFO - Historical data loaded: True
+2025-05-27 10:20:17,389 - __main__ - INFO - Feature columns: 0
+2025-05-27 10:20:17,389 - __main__ - INFO - ==================================================
+2025-05-27 10:20:17,394 - werkzeug - WARNING -  * Debugger is active!
+2025-05-27 10:20:17,394 - werkzeug - INFO -  * Debugger PIN: 818-085-990
+2025-05-27 10:20:20,099 - werkzeug - INFO - 127.0.0.1 - - [27/May/2025 10:20:20] "GET / HTTP/1.1" 200 -
+2025-05-27 10:20:23,831 - __main__ - ERROR - Error in traditional model prediction: at least one array or dtype is required
+2025-05-27 10:20:23,831 - werkzeug - INFO - 127.0.0.1 - - [27/May/2025 10:20:23] "POST /predict HTTP/1.1" 200 -
+2025-05-27 10:20:26,750 - __main__ - ERROR - Error in traditional model prediction: at least one array or dtype is required
+2025-05-27 10:20:26,750 - werkzeug - INFO - 127.0.0.1 - - [27/May/2025 10:20:26] "POST /predict HTTP/1.1" 200 -
+2025-05-27 10:20:27,682 - __main__ - ERROR - Error in traditional model prediction: at least one array or dtype is required
+2025-05-27 10:20:27,682 - werkzeug - INFO - 127.0.0.1 - - [27/May/2025 10:20:27] "POST /predict HTTP/1.1" 200 -
+2025-05-27 10:20:28,164 - __main__ - ERROR - Error in traditional model prediction: at least one array or dtype is required
+2025-05-27 10:20:28,164 - werkzeug - INFO - 127.0.0.1 - - [27/May/2025 10:20:28] "POST /predict HTTP/1.1" 200 -
+2025-05-27 10:20:28,357 - __main__ - ERROR - Error in traditional model prediction: at least one array or dtype is required
+2025-05-27 10:20:28,358 - werkzeug - INFO - 127.0.0.1 - - [27/May/2025 10:20:28] "POST /predict HTTP/1.1" 200 -
+2025-05-27 10:20:28,718 - __main__ - ERROR - Error in traditional model prediction: at least one array or dtype is required
+2025-05-27 10:20:28,718 - werkzeug - INFO - 127.0.0.1 - - [27/May/2025 10:20:28] "POST /predict HTTP/1.1" 200 -
+2025-05-27 10:20:29,264 - __main__ - ERROR - Error in traditional model prediction: at least one array or dtype is required
+2025-05-27 10:20:29,264 - werkzeug - INFO - 127.0.0.1 - - [27/May/2025 10:20:29] "POST /predict HTTP/1.1" 200 -
+2025-05-27 10:20:29,436 - __main__ - ERROR - Error in traditional model prediction: at least one array or dtype is required
+2025-05-27 10:20:29,436 - werkzeug - INFO - 127.0.0.1 - - [27/May/2025 10:20:29] "POST /predict HTTP/1.1" 200 -
+2025-05-27 10:20:33,332 - werkzeug - INFO - 127.0.0.1 - - [27/May/2025 10:20:33] "GET /static/images/asthma.png HTTP/1.1" 200 -
+2025-05-27 10:20:34,548 - werkzeug - INFO - 127.0.0.1 - - [27/May/2025 10:20:34] "GET /static/images/heart.png HTTP/1.1" 200 -
+2025-05-27 10:20:35,033 - werkzeug - INFO - 127.0.0.1 - - [27/May/2025 10:20:35] "GET /static/images/allergies.png HTTP/1.1" 200 -
+2025-05-27 10:20:35,715 - werkzeug - INFO - 127.0.0.1 - - [27/May/2025 10:20:35] "GET /static/images/sinus.png HTTP/1.1" 200 -
+2025-05-27 10:20:36,115 - werkzeug - INFO - 127.0.0.1 - - [27/May/2025 10:20:36] "GET /static/images/coldflu.png HTTP/1.1" 200 -
+2025-05-27 10:20:36,416 - werkzeug - INFO - 127.0.0.1 - - [27/May/2025 10:20:36] "GET /static/images/copd.png HTTP/1.1" 200 -
+2025-05-27 10:24:04,682 - __main__ - INFO - Loading models and scalers...
+2025-05-27 10:24:05,048 - __main__ - INFO - Feature scaler loaded successfully
+2025-05-27 10:24:05,048 - __main__ - INFO - Target scaler loaded successfully
+2025-05-27 10:24:05,048 - __main__ - ERROR - Failed to load feature list: [Errno 2] No such file or directory: 'models/feature_list.pkl'
+2025-05-27 10:24:05,132 - __main__ - INFO - Random Forest model loaded successfully
+2025-05-27 10:24:05,132 - __main__ - WARNING - Failed to load Linear Regression model: [Errno 2] No such file or directory: 'models/linear_regression_model.pkl'
+2025-05-27 10:24:05,132 - __main__ - WARNING - TensorFlow not available - LSTM model cannot be loaded
+2025-05-27 10:24:05,132 - __main__ - INFO - Loaded historical data ending at 2025-05-22 00:00:00
+2025-05-27 10:24:05,149 - __main__ - INFO - Seasonal patterns extracted successfully
+2025-05-27 10:24:05,149 - __main__ - INFO - ==================================================
+2025-05-27 10:24:05,149 - __main__ - INFO - AQI PREDICTION SERVICE STARTING
+2025-05-27 10:24:05,149 - __main__ - INFO - ==================================================
+2025-05-27 10:24:05,149 - __main__ - INFO - Available models: ['random_forest']
+2025-05-27 10:24:05,149 - __main__ - INFO - Best model: random_forest
+2025-05-27 10:24:05,149 - __main__ - INFO - Feature scaler loaded: True
+2025-05-27 10:24:05,149 - __main__ - INFO - Target scaler loaded: True
+2025-05-27 10:24:05,149 - __main__ - INFO - Historical data loaded: True
+2025-05-27 10:24:05,149 - __main__ - INFO - Feature columns: 0
+2025-05-27 10:24:05,149 - __main__ - INFO - ==================================================
+2025-05-27 10:24:05,160 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-05-27 10:24:05,160 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-05-27 10:24:05,162 - werkzeug - INFO -  * Restarting with stat
+2025-05-27 10:24:05,510 - __main__ - INFO - Loading models and scalers...
+2025-05-27 10:24:05,866 - __main__ - INFO - Feature scaler loaded successfully
+2025-05-27 10:24:05,866 - __main__ - INFO - Target scaler loaded successfully
+2025-05-27 10:24:05,866 - __main__ - ERROR - Failed to load feature list: [Errno 2] No such file or directory: 'models/feature_list.pkl'
+2025-05-27 10:24:05,932 - __main__ - INFO - Random Forest model loaded successfully
+2025-05-27 10:24:05,932 - __main__ - WARNING - Failed to load Linear Regression model: [Errno 2] No such file or directory: 'models/linear_regression_model.pkl'
+2025-05-27 10:24:05,932 - __main__ - WARNING - TensorFlow not available - LSTM model cannot be loaded
+2025-05-27 10:24:05,947 - __main__ - INFO - Loaded historical data ending at 2025-05-22 00:00:00
+2025-05-27 10:24:05,953 - __main__ - INFO - Seasonal patterns extracted successfully
+2025-05-27 10:24:05,953 - __main__ - INFO - ==================================================
+2025-05-27 10:24:05,961 - __main__ - INFO - AQI PREDICTION SERVICE STARTING
+2025-05-27 10:24:05,961 - __main__ - INFO - ==================================================
+2025-05-27 10:24:05,961 - __main__ - INFO - Available models: ['random_forest']
+2025-05-27 10:24:05,961 - __main__ - INFO - Best model: random_forest
+2025-05-27 10:24:05,961 - __main__ - INFO - Feature scaler loaded: True
+2025-05-27 10:24:05,961 - __main__ - INFO - Target scaler loaded: True
+2025-05-27 10:24:05,961 - __main__ - INFO - Historical data loaded: True
+2025-05-27 10:24:05,961 - __main__ - INFO - Feature columns: 0
+2025-05-27 10:24:05,962 - __main__ - INFO - ==================================================
+2025-05-27 10:24:05,966 - werkzeug - WARNING -  * Debugger is active!
+2025-05-27 10:24:05,968 - werkzeug - INFO -  * Debugger PIN: 818-085-990
+2025-05-27 10:24:08,459 - werkzeug - INFO - 127.0.0.1 - - [27/May/2025 10:24:08] "GET / HTTP/1.1" 200 -
+2025-05-27 10:24:08,520 - werkzeug - INFO - 127.0.0.1 - - [27/May/2025 10:24:08] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-27 10:24:14,038 - werkzeug - INFO - 127.0.0.1 - - [27/May/2025 10:24:14] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-05-27 10:25:01,281 - __main__ - ERROR - Error in traditional model prediction: at least one array or dtype is required
+2025-05-27 10:25:01,282 - werkzeug - INFO - 127.0.0.1 - - [27/May/2025 10:25:01] "POST /predict HTTP/1.1" 200 -
+2025-05-27 10:25:02,215 - __main__ - ERROR - Error in traditional model prediction: at least one array or dtype is required
+2025-05-27 10:25:02,216 - werkzeug - INFO - 127.0.0.1 - - [27/May/2025 10:25:02] "POST /predict HTTP/1.1" 200 -
+2025-05-27 10:25:21,021 - werkzeug - INFO - 127.0.0.1 - - [27/May/2025 10:25:21] "[36mGET /static/images/asthma.png HTTP/1.1[0m" 304 -
+2025-05-27 10:27:04,256 - werkzeug - INFO - 127.0.0.1 - - [27/May/2025 10:27:04] "GET / HTTP/1.1" 200 -
+2025-05-27 10:27:05,650 - werkzeug - INFO - 127.0.0.1 - - [27/May/2025 10:27:05] "[36mGET /static/images/asthma.png HTTP/1.1[0m" 304 -
+2025-05-27 10:27:15,898 - werkzeug - INFO - 127.0.0.1 - - [27/May/2025 10:27:15] "GET / HTTP/1.1" 200 -
+2025-05-27 10:27:17,165 - werkzeug - INFO - 127.0.0.1 - - [27/May/2025 10:27:17] "[36mGET /static/images/asthma.png HTTP/1.1[0m" 304 -
+2025-05-27 10:27:48,203 - werkzeug - INFO - 127.0.0.1 - - [27/May/2025 10:27:48] "GET / HTTP/1.1" 200 -
+2025-05-27 10:27:49,699 - werkzeug - INFO - 127.0.0.1 - - [27/May/2025 10:27:49] "[36mGET /static/images/asthma.png HTTP/1.1[0m" 304 -
+2025-05-27 10:28:04,333 - werkzeug - INFO - 127.0.0.1 - - [27/May/2025 10:28:04] "GET / HTTP/1.1" 200 -
+2025-05-27 10:28:38,930 - werkzeug - INFO - 127.0.0.1 - - [27/May/2025 10:28:38] "GET / HTTP/1.1" 200 -
+2025-05-27 10:28:41,086 - werkzeug - INFO - 127.0.0.1 - - [27/May/2025 10:28:41] "[36mGET /static/images/asthma.png HTTP/1.1[0m" 304 -
+2025-05-27 10:28:43,183 - werkzeug - INFO - 127.0.0.1 - - [27/May/2025 10:28:43] "[36mGET /static/images/heart.png HTTP/1.1[0m" 304 -
+2025-05-27 10:28:43,583 - werkzeug - INFO - 127.0.0.1 - - [27/May/2025 10:28:43] "[36mGET /static/images/allergies.png HTTP/1.1[0m" 304 -
+2025-05-27 10:28:43,932 - werkzeug - INFO - 127.0.0.1 - - [27/May/2025 10:28:43] "[36mGET /static/images/sinus.png HTTP/1.1[0m" 304 -
+2025-05-27 10:28:44,233 - werkzeug - INFO - 127.0.0.1 - - [27/May/2025 10:28:44] "[36mGET /static/images/coldflu.png HTTP/1.1[0m" 304 -
+2025-05-27 10:28:44,914 - werkzeug - INFO - 127.0.0.1 - - [27/May/2025 10:28:44] "[36mGET /static/images/copd.png HTTP/1.1[0m" 304 -
+2025-05-27 10:29:00,298 - __main__ - ERROR - Error in traditional model prediction: at least one array or dtype is required
+2025-05-27 10:29:00,298 - werkzeug - INFO - 127.0.0.1 - - [27/May/2025 10:29:00] "POST /predict HTTP/1.1" 200 -
+2025-05-27 10:29:18,781 - __main__ - ERROR - Error in traditional model prediction: at least one array or dtype is required
+2025-05-27 10:29:18,781 - werkzeug - INFO - 127.0.0.1 - - [27/May/2025 10:29:18] "POST /predict HTTP/1.1" 200 -
+2025-05-27 10:29:24,633 - __main__ - ERROR - Error in traditional model prediction: at least one array or dtype is required
+2025-05-27 10:29:24,634 - werkzeug - INFO - 127.0.0.1 - - [27/May/2025 10:29:24] "POST /predict HTTP/1.1" 200 -
+2025-05-27 10:29:26,449 - __main__ - ERROR - Error in traditional model prediction: at least one array or dtype is required
+2025-05-27 10:29:26,449 - werkzeug - INFO - 127.0.0.1 - - [27/May/2025 10:29:26] "POST /predict HTTP/1.1" 200 -
+2025-05-27 10:29:38,222 - werkzeug - INFO - 127.0.0.1 - - [27/May/2025 10:29:38] "[36mGET /static/images/heart.png HTTP/1.1[0m" 304 -
+2025-05-27 10:29:39,078 - werkzeug - INFO - 127.0.0.1 - - [27/May/2025 10:29:39] "[36mGET /static/images/allergies.png HTTP/1.1[0m" 304 -
+2025-05-27 10:29:39,484 - werkzeug - INFO - 127.0.0.1 - - [27/May/2025 10:29:39] "[36mGET /static/images/sinus.png HTTP/1.1[0m" 304 -
+2025-05-27 10:29:40,032 - werkzeug - INFO - 127.0.0.1 - - [27/May/2025 10:29:40] "[36mGET /static/images/coldflu.png HTTP/1.1[0m" 304 -
+2025-05-27 10:29:40,417 - werkzeug - INFO - 127.0.0.1 - - [27/May/2025 10:29:40] "[36mGET /static/images/copd.png HTTP/1.1[0m" 304 -
+2025-05-27 10:30:27,798 - werkzeug - INFO - 127.0.0.1 - - [27/May/2025 10:30:27] "GET / HTTP/1.1" 200 -
+2025-05-27 10:30:29,165 - werkzeug - INFO - 127.0.0.1 - - [27/May/2025 10:30:29] "[36mGET /static/images/asthma.png HTTP/1.1[0m" 304 -
+2025-05-27 10:31:15,862 - werkzeug - INFO - 127.0.0.1 - - [27/May/2025 10:31:15] "[36mGET /static/images/heart.png HTTP/1.1[0m" 304 -
+2025-05-27 10:31:16,670 - werkzeug - INFO - 127.0.0.1 - - [27/May/2025 10:31:16] "[36mGET /static/images/allergies.png HTTP/1.1[0m" 304 -
+2025-05-27 10:31:17,358 - werkzeug - INFO - 127.0.0.1 - - [27/May/2025 10:31:17] "[36mGET /static/images/sinus.png HTTP/1.1[0m" 304 -
+2025-05-27 10:31:18,549 - werkzeug - INFO - 127.0.0.1 - - [27/May/2025 10:31:18] "[36mGET /static/images/coldflu.png HTTP/1.1[0m" 304 -
+2025-05-27 10:31:19,415 - werkzeug - INFO - 127.0.0.1 - - [27/May/2025 10:31:19] "[36mGET /static/images/copd.png HTTP/1.1[0m" 304 -
+2025-05-28 10:20:19,518 - __main__ - INFO - Loading models and scalers...
+2025-05-28 10:20:19,551 - __main__ - INFO - Feature scaler loaded successfully
+2025-05-28 10:20:19,560 - __main__ - INFO - Target scaler loaded successfully
+2025-05-28 10:20:19,561 - __main__ - ERROR - Failed to load feature list: [Errno 2] No such file or directory: 'models/feature_list.pkl'
+2025-05-28 10:20:19,760 - __main__ - INFO - Random Forest model loaded successfully
+2025-05-28 10:20:19,760 - __main__ - WARNING - Failed to load Linear Regression model: [Errno 2] No such file or directory: 'models/linear_regression_model.pkl'
+2025-05-28 10:20:19,760 - __main__ - WARNING - Failed to load LSTM model: File not found: filepath=models/lstm_model.keras. Please ensure the file is an accessible `.keras` zip file.
+2025-05-28 10:20:19,760 - __main__ - INFO - Loaded historical data ending at 2025-05-22 00:00:00
+2025-05-28 10:20:19,791 - __main__ - INFO - Seasonal patterns extracted successfully
+2025-05-28 10:20:19,792 - __main__ - INFO - ==================================================
+2025-05-28 10:20:19,793 - __main__ - INFO - AQI PREDICTION SERVICE STARTING
+2025-05-28 10:20:19,793 - __main__ - INFO - ==================================================
+2025-05-28 10:20:19,793 - __main__ - INFO - Available models: ['random_forest']
+2025-05-28 10:20:19,793 - __main__ - INFO - Best model: random_forest
+2025-05-28 10:20:19,793 - __main__ - INFO - Feature scaler loaded: True
+2025-05-28 10:20:19,793 - __main__ - INFO - Target scaler loaded: True
+2025-05-28 10:20:19,793 - __main__ - INFO - Historical data loaded: True
+2025-05-28 10:20:19,794 - __main__ - INFO - Feature columns: 0
+2025-05-28 10:20:19,794 - __main__ - INFO - ==================================================
+2025-05-28 10:20:19,834 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-05-28 10:20:19,835 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-05-28 10:20:19,845 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-05-28 10:20:25,343 - __main__ - INFO - Loading models and scalers...
+2025-05-28 10:20:25,365 - __main__ - INFO - Feature scaler loaded successfully
+2025-05-28 10:20:25,365 - __main__ - INFO - Target scaler loaded successfully
+2025-05-28 10:20:25,365 - __main__ - ERROR - Failed to load feature list: [Errno 2] No such file or directory: 'models/feature_list.pkl'
+2025-05-28 10:20:25,546 - __main__ - INFO - Random Forest model loaded successfully
+2025-05-28 10:20:25,547 - __main__ - WARNING - Failed to load Linear Regression model: [Errno 2] No such file or directory: 'models/linear_regression_model.pkl'
+2025-05-28 10:20:25,547 - __main__ - WARNING - Failed to load LSTM model: File not found: filepath=models/lstm_model.keras. Please ensure the file is an accessible `.keras` zip file.
+2025-05-28 10:20:25,558 - __main__ - INFO - Loaded historical data ending at 2025-05-22 00:00:00
+2025-05-28 10:20:25,577 - __main__ - INFO - Seasonal patterns extracted successfully
+2025-05-28 10:20:25,578 - __main__ - INFO - ==================================================
+2025-05-28 10:20:25,578 - __main__ - INFO - AQI PREDICTION SERVICE STARTING
+2025-05-28 10:20:25,579 - __main__ - INFO - ==================================================
+2025-05-28 10:20:25,579 - __main__ - INFO - Available models: ['random_forest']
+2025-05-28 10:20:25,579 - __main__ - INFO - Best model: random_forest
+2025-05-28 10:20:25,580 - __main__ - INFO - Feature scaler loaded: True
+2025-05-28 10:20:25,580 - __main__ - INFO - Target scaler loaded: True
+2025-05-28 10:20:25,580 - __main__ - INFO - Historical data loaded: True
+2025-05-28 10:20:25,581 - __main__ - INFO - Feature columns: 0
+2025-05-28 10:20:25,581 - __main__ - INFO - ==================================================
+2025-05-28 10:20:25,595 - werkzeug - WARNING -  * Debugger is active!
+2025-05-28 10:20:25,598 - werkzeug - INFO -  * Debugger PIN: 562-593-502
+2025-05-28 10:20:28,865 - werkzeug - INFO - 127.0.0.1 - - [28/May/2025 10:20:28] "GET / HTTP/1.1" 200 -
+2025-05-28 10:20:29,057 - werkzeug - INFO - 127.0.0.1 - - [28/May/2025 10:20:29] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-28 10:20:31,171 - __main__ - ERROR - Error in traditional model prediction: at least one array or dtype is required
+2025-05-28 10:20:31,171 - werkzeug - INFO -  * Detected change in 'C:\\Users\\THAMEEM\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\sklearn\\utils\\validation.py', reloading
+2025-05-28 10:20:31,171 - werkzeug - INFO - 127.0.0.1 - - [28/May/2025 10:20:31] "POST /predict HTTP/1.1" 200 -
+2025-05-28 10:20:32,638 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-05-28 10:20:38,640 - __main__ - INFO - Loading models and scalers...
+2025-05-28 10:20:38,660 - __main__ - INFO - Feature scaler loaded successfully
+2025-05-28 10:20:38,660 - __main__ - INFO - Target scaler loaded successfully
+2025-05-28 10:20:38,660 - __main__ - ERROR - Failed to load feature list: [Errno 2] No such file or directory: 'models/feature_list.pkl'
+2025-05-28 10:20:38,881 - __main__ - INFO - Random Forest model loaded successfully
+2025-05-28 10:20:38,881 - __main__ - WARNING - Failed to load Linear Regression model: [Errno 2] No such file or directory: 'models/linear_regression_model.pkl'
+2025-05-28 10:20:38,881 - __main__ - WARNING - Failed to load LSTM model: File not found: filepath=models/lstm_model.keras. Please ensure the file is an accessible `.keras` zip file.
+2025-05-28 10:20:38,891 - __main__ - INFO - Loaded historical data ending at 2025-05-22 00:00:00
+2025-05-28 10:20:38,923 - __main__ - INFO - Seasonal patterns extracted successfully
+2025-05-28 10:20:38,927 - __main__ - INFO - ==================================================
+2025-05-28 10:20:38,927 - __main__ - INFO - AQI PREDICTION SERVICE STARTING
+2025-05-28 10:20:38,927 - __main__ - INFO - ==================================================
+2025-05-28 10:20:38,927 - __main__ - INFO - Available models: ['random_forest']
+2025-05-28 10:20:38,927 - __main__ - INFO - Best model: random_forest
+2025-05-28 10:20:38,927 - __main__ - INFO - Feature scaler loaded: True
+2025-05-28 10:20:38,927 - __main__ - INFO - Target scaler loaded: True
+2025-05-28 10:20:38,927 - __main__ - INFO - Historical data loaded: True
+2025-05-28 10:20:38,927 - __main__ - INFO - Feature columns: 0
+2025-05-28 10:20:38,927 - __main__ - INFO - ==================================================
+2025-05-28 10:20:38,941 - werkzeug - WARNING -  * Debugger is active!
+2025-05-28 10:20:38,941 - werkzeug - INFO -  * Debugger PIN: 562-593-502
+2025-05-28 10:20:39,022 - werkzeug - INFO - 127.0.0.1 - - [28/May/2025 10:20:39] "GET /static/images/asthma.png HTTP/1.1" 200 -
+2025-05-28 10:21:30,332 - werkzeug - INFO - 127.0.0.1 - - [28/May/2025 10:21:30] "GET / HTTP/1.1" 200 -
+2025-05-28 10:21:32,161 - werkzeug - INFO - 127.0.0.1 - - [28/May/2025 10:21:32] "[36mGET /static/images/asthma.png HTTP/1.1[0m" 304 -
+2025-05-28 10:21:45,198 - werkzeug - INFO - 127.0.0.1 - - [28/May/2025 10:21:45] "GET / HTTP/1.1" 200 -
+2025-05-28 10:21:47,115 - werkzeug - INFO - 127.0.0.1 - - [28/May/2025 10:21:47] "[36mGET /static/images/asthma.png HTTP/1.1[0m" 304 -
+2025-05-28 10:22:39,377 - werkzeug - INFO - 127.0.0.1 - - [28/May/2025 10:22:39] "GET / HTTP/1.1" 200 -
+2025-05-28 10:22:41,301 - werkzeug - INFO - 127.0.0.1 - - [28/May/2025 10:22:41] "[36mGET /static/images/asthma.png HTTP/1.1[0m" 304 -
+2025-05-28 10:22:58,217 - werkzeug - INFO - 127.0.0.1 - - [28/May/2025 10:22:58] "GET / HTTP/1.1" 200 -
+2025-05-28 10:22:59,628 - werkzeug - INFO - 127.0.0.1 - - [28/May/2025 10:22:59] "GET /static/images/heart.png HTTP/1.1" 200 -
+2025-05-28 10:23:05,464 - werkzeug - INFO - 127.0.0.1 - - [28/May/2025 10:23:05] "GET / HTTP/1.1" 200 -
+2025-05-28 10:23:07,013 - werkzeug - INFO - 127.0.0.1 - - [28/May/2025 10:23:07] "GET /static/images/allergies.png HTTP/1.1" 200 -
+2025-05-28 10:23:22,483 - werkzeug - INFO - 127.0.0.1 - - [28/May/2025 10:23:22] "GET / HTTP/1.1" 200 -
+2025-05-28 10:23:24,330 - werkzeug - INFO - 127.0.0.1 - - [28/May/2025 10:23:24] "[36mGET /static/images/heart.png HTTP/1.1[0m" 304 -
+2025-05-28 10:24:14,274 - __main__ - INFO - Loading models and scalers...
+2025-05-28 10:24:14,307 - __main__ - INFO - Feature scaler loaded successfully
+2025-05-28 10:24:14,307 - __main__ - INFO - Target scaler loaded successfully
+2025-05-28 10:24:14,307 - __main__ - ERROR - Failed to load feature list: [Errno 2] No such file or directory: 'models/feature_list.pkl'
+2025-05-28 10:24:14,660 - __main__ - INFO - Random Forest model loaded successfully
+2025-05-28 10:24:14,660 - __main__ - WARNING - Failed to load Linear Regression model: [Errno 2] No such file or directory: 'models/linear_regression_model.pkl'
+2025-05-28 10:24:14,661 - __main__ - WARNING - Failed to load LSTM model: File not found: filepath=models/lstm_model.keras. Please ensure the file is an accessible `.keras` zip file.
+2025-05-28 10:24:14,674 - __main__ - INFO - Loaded historical data ending at 2025-05-22 00:00:00
+2025-05-28 10:24:14,710 - __main__ - INFO - Seasonal patterns extracted successfully
+2025-05-28 10:24:14,721 - __main__ - INFO - ==================================================
+2025-05-28 10:24:14,721 - __main__ - INFO - AQI PREDICTION SERVICE STARTING
+2025-05-28 10:24:14,721 - __main__ - INFO - ==================================================
+2025-05-28 10:24:14,721 - __main__ - INFO - Available models: ['random_forest']
+2025-05-28 10:24:14,721 - __main__ - INFO - Best model: random_forest
+2025-05-28 10:24:14,721 - __main__ - INFO - Feature scaler loaded: True
+2025-05-28 10:24:14,721 - __main__ - INFO - Target scaler loaded: True
+2025-05-28 10:24:14,721 - __main__ - INFO - Historical data loaded: True
+2025-05-28 10:24:14,721 - __main__ - INFO - Feature columns: 0
+2025-05-28 10:24:14,721 - __main__ - INFO - ==================================================
+2025-05-28 10:24:14,754 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-05-28 10:24:14,754 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-05-28 10:24:14,775 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-05-28 10:24:24,370 - __main__ - INFO - Loading models and scalers...
+2025-05-28 10:24:24,402 - __main__ - INFO - Feature scaler loaded successfully
+2025-05-28 10:24:24,402 - __main__ - INFO - Target scaler loaded successfully
+2025-05-28 10:24:24,402 - __main__ - ERROR - Failed to load feature list: [Errno 2] No such file or directory: 'models/feature_list.pkl'
+2025-05-28 10:24:24,722 - __main__ - INFO - Random Forest model loaded successfully
+2025-05-28 10:24:24,722 - __main__ - WARNING - Failed to load Linear Regression model: [Errno 2] No such file or directory: 'models/linear_regression_model.pkl'
+2025-05-28 10:24:24,722 - __main__ - WARNING - Failed to load LSTM model: File not found: filepath=models/lstm_model.keras. Please ensure the file is an accessible `.keras` zip file.
+2025-05-28 10:24:24,741 - __main__ - INFO - Loaded historical data ending at 2025-05-22 00:00:00
+2025-05-28 10:24:24,780 - __main__ - INFO - Seasonal patterns extracted successfully
+2025-05-28 10:24:24,781 - __main__ - INFO - ==================================================
+2025-05-28 10:24:24,782 - __main__ - INFO - AQI PREDICTION SERVICE STARTING
+2025-05-28 10:24:24,782 - __main__ - INFO - ==================================================
+2025-05-28 10:24:24,782 - __main__ - INFO - Available models: ['random_forest']
+2025-05-28 10:24:24,782 - __main__ - INFO - Best model: random_forest
+2025-05-28 10:24:24,783 - __main__ - INFO - Feature scaler loaded: True
+2025-05-28 10:24:24,783 - __main__ - INFO - Target scaler loaded: True
+2025-05-28 10:24:24,783 - __main__ - INFO - Historical data loaded: True
+2025-05-28 10:24:24,783 - __main__ - INFO - Feature columns: 0
+2025-05-28 10:24:24,783 - __main__ - INFO - ==================================================
+2025-05-28 10:24:24,802 - werkzeug - WARNING -  * Debugger is active!
+2025-05-28 10:24:24,810 - werkzeug - INFO -  * Debugger PIN: 562-593-502
+2025-05-28 10:24:24,929 - werkzeug - INFO - 127.0.0.1 - - [28/May/2025 10:24:24] "GET / HTTP/1.1" 200 -
+2025-05-28 10:24:24,929 - werkzeug - INFO - 127.0.0.1 - - [28/May/2025 10:24:24] "GET / HTTP/1.1" 200 -
+2025-05-28 10:24:25,084 - werkzeug - INFO - 127.0.0.1 - - [28/May/2025 10:24:25] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-28 10:24:30,041 - werkzeug - INFO - 127.0.0.1 - - [28/May/2025 10:24:30] "[36mGET /static/images/asthma.png HTTP/1.1[0m" 304 -
+2025-05-28 10:25:02,708 - werkzeug - INFO - 127.0.0.1 - - [28/May/2025 10:25:02] "GET / HTTP/1.1" 200 -
+2025-05-28 10:25:04,304 - werkzeug - INFO - 127.0.0.1 - - [28/May/2025 10:25:04] "[36mGET /static/images/heart.png HTTP/1.1[0m" 304 -
+2025-05-28 10:25:49,942 - werkzeug - INFO - 127.0.0.1 - - [28/May/2025 10:25:49] "GET / HTTP/1.1" 200 -
+2025-05-28 10:25:51,395 - werkzeug - INFO - 127.0.0.1 - - [28/May/2025 10:25:51] "[36mGET /static/images/asthma.png HTTP/1.1[0m" 304 -
+2025-05-28 10:25:59,696 - werkzeug - INFO - 127.0.0.1 - - [28/May/2025 10:25:59] "GET / HTTP/1.1" 200 -
+2025-05-28 10:26:00,899 - werkzeug - INFO - 127.0.0.1 - - [28/May/2025 10:26:00] "[36mGET /static/images/heart.png HTTP/1.1[0m" 304 -
+2025-05-28 10:26:15,321 - werkzeug - INFO - 127.0.0.1 - - [28/May/2025 10:26:15] "GET / HTTP/1.1" 200 -
+2025-05-28 10:26:16,657 - werkzeug - INFO - 127.0.0.1 - - [28/May/2025 10:26:16] "[36mGET /static/images/heart.png HTTP/1.1[0m" 304 -
+2025-05-28 10:26:39,353 - werkzeug - INFO - 127.0.0.1 - - [28/May/2025 10:26:39] "GET / HTTP/1.1" 200 -
+2025-05-28 10:26:40,757 - werkzeug - INFO - 127.0.0.1 - - [28/May/2025 10:26:40] "[36mGET /static/images/asthma.png HTTP/1.1[0m" 304 -
+2025-05-28 10:26:55,136 - werkzeug - INFO - 127.0.0.1 - - [28/May/2025 10:26:55] "GET / HTTP/1.1" 200 -
+2025-05-28 10:27:07,997 - werkzeug - INFO - 127.0.0.1 - - [28/May/2025 10:27:07] "GET / HTTP/1.1" 200 -
+2025-05-28 10:27:10,222 - werkzeug - INFO - 127.0.0.1 - - [28/May/2025 10:27:10] "[36mGET /static/images/asthma.png HTTP/1.1[0m" 304 -
+2025-05-28 10:27:24,889 - werkzeug - INFO - 127.0.0.1 - - [28/May/2025 10:27:24] "GET / HTTP/1.1" 200 -
+2025-05-28 10:27:26,331 - werkzeug - INFO - 127.0.0.1 - - [28/May/2025 10:27:26] "[36mGET /static/images/heart.png HTTP/1.1[0m" 304 -
+2025-05-28 10:27:35,133 - werkzeug - INFO - 127.0.0.1 - - [28/May/2025 10:27:35] "GET / HTTP/1.1" 200 -
+2025-05-28 10:27:36,614 - werkzeug - INFO - 127.0.0.1 - - [28/May/2025 10:27:36] "[36mGET /static/images/heart.png HTTP/1.1[0m" 304 -
+2025-05-28 10:27:44,193 - werkzeug - INFO - 127.0.0.1 - - [28/May/2025 10:27:44] "GET / HTTP/1.1" 200 -
+2025-05-28 10:27:45,595 - werkzeug - INFO - 127.0.0.1 - - [28/May/2025 10:27:45] "[36mGET /static/images/heart.png HTTP/1.1[0m" 304 -
+2025-05-28 10:29:11,899 - werkzeug - INFO - 127.0.0.1 - - [28/May/2025 10:29:11] "GET / HTTP/1.1" 200 -
+2025-05-28 10:29:13,335 - werkzeug - INFO - 127.0.0.1 - - [28/May/2025 10:29:13] "[36mGET /static/images/heart.png HTTP/1.1[0m" 304 -
+2025-05-28 10:29:23,045 - werkzeug - INFO - 127.0.0.1 - - [28/May/2025 10:29:23] "GET / HTTP/1.1" 200 -
+2025-05-28 10:29:24,283 - werkzeug - INFO - 127.0.0.1 - - [28/May/2025 10:29:24] "[36mGET /static/images/heart.png HTTP/1.1[0m" 304 -
+2025-05-28 10:29:33,190 - werkzeug - INFO - 127.0.0.1 - - [28/May/2025 10:29:33] "GET / HTTP/1.1" 200 -
+2025-05-28 10:29:56,081 - werkzeug - INFO - 127.0.0.1 - - [28/May/2025 10:29:56] "GET / HTTP/1.1" 200 -
+2025-05-28 10:29:58,088 - werkzeug - INFO - 127.0.0.1 - - [28/May/2025 10:29:58] "[36mGET /static/images/heart.png HTTP/1.1[0m" 304 -
+2025-05-28 10:30:07,024 - werkzeug - INFO - 127.0.0.1 - - [28/May/2025 10:30:07] "GET / HTTP/1.1" 200 -
+2025-05-28 10:30:16,576 - werkzeug - INFO - 127.0.0.1 - - [28/May/2025 10:30:16] "GET / HTTP/1.1" 200 -
+2025-05-28 10:30:22,912 - werkzeug - INFO - 127.0.0.1 - - [28/May/2025 10:30:22] "GET / HTTP/1.1" 200 -
+2025-05-28 10:31:05,643 - werkzeug - INFO - 127.0.0.1 - - [28/May/2025 10:31:05] "GET / HTTP/1.1" 200 -
+2025-05-28 10:31:10,310 - werkzeug - INFO - 127.0.0.1 - - [28/May/2025 10:31:10] "[36mGET /static/images/asthma.png HTTP/1.1[0m" 304 -
+2025-05-28 10:31:26,695 - werkzeug - INFO -  * Detected change in 'C:\\Users\\THAMEEM\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\scipy\\_lib\\_util.py', reloading
+2025-05-28 10:31:26,908 - werkzeug - INFO -  * Detected change in 'C:\\Users\\THAMEEM\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\scipy\\stats\\_kde.py', reloading
+2025-05-28 10:31:28,623 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-05-28 10:31:37,284 - __main__ - INFO - Loading models and scalers...
+2025-05-28 10:31:37,322 - __main__ - INFO - Feature scaler loaded successfully
+2025-05-28 10:31:37,332 - __main__ - INFO - Target scaler loaded successfully
+2025-05-28 10:31:37,332 - __main__ - ERROR - Failed to load feature list: [Errno 2] No such file or directory: 'models/feature_list.pkl'
+2025-05-28 10:31:37,619 - __main__ - INFO - Random Forest model loaded successfully
+2025-05-28 10:31:37,619 - __main__ - WARNING - Failed to load Linear Regression model: [Errno 2] No such file or directory: 'models/linear_regression_model.pkl'
+2025-05-28 10:31:37,626 - __main__ - WARNING - Failed to load LSTM model: File not found: filepath=models/lstm_model.keras. Please ensure the file is an accessible `.keras` zip file.
+2025-05-28 10:31:37,635 - __main__ - INFO - Loaded historical data ending at 2025-05-22 00:00:00
+2025-05-28 10:31:37,668 - __main__ - INFO - Seasonal patterns extracted successfully
+2025-05-28 10:31:37,676 - __main__ - INFO - ==================================================
+2025-05-28 10:31:37,676 - __main__ - INFO - AQI PREDICTION SERVICE STARTING
+2025-05-28 10:31:37,676 - __main__ - INFO - ==================================================
+2025-05-28 10:31:37,677 - __main__ - INFO - Available models: ['random_forest']
+2025-05-28 10:31:37,677 - __main__ - INFO - Best model: random_forest
+2025-05-28 10:31:37,677 - __main__ - INFO - Feature scaler loaded: True
+2025-05-28 10:31:37,677 - __main__ - INFO - Target scaler loaded: True
+2025-05-28 10:31:37,677 - __main__ - INFO - Historical data loaded: True
+2025-05-28 10:31:37,677 - __main__ - INFO - Feature columns: 0
+2025-05-28 10:31:37,677 - __main__ - INFO - ==================================================
+2025-05-28 10:31:37,696 - werkzeug - WARNING -  * Debugger is active!
+2025-05-28 10:31:37,696 - werkzeug - INFO -  * Debugger PIN: 562-593-502
+2025-05-28 10:32:26,969 - __main__ - ERROR - Error in traditional model prediction: at least one array or dtype is required
+2025-05-28 10:32:26,969 - werkzeug - INFO - 127.0.0.1 - - [28/May/2025 10:32:26] "POST /predict HTTP/1.1" 200 -
+2025-05-28 10:32:29,885 - __main__ - ERROR - Error in traditional model prediction: at least one array or dtype is required
+2025-05-28 10:32:29,885 - werkzeug - INFO - 127.0.0.1 - - [28/May/2025 10:32:29] "POST /predict HTTP/1.1" 200 -
+2025-05-28 10:32:30,828 - __main__ - ERROR - Error in traditional model prediction: at least one array or dtype is required
+2025-05-28 10:32:30,835 - werkzeug - INFO - 127.0.0.1 - - [28/May/2025 10:32:30] "POST /predict HTTP/1.1" 200 -
+2025-05-28 10:32:31,517 - __main__ - ERROR - Error in traditional model prediction: at least one array or dtype is required
+2025-05-28 10:32:31,517 - werkzeug - INFO - 127.0.0.1 - - [28/May/2025 10:32:31] "POST /predict HTTP/1.1" 200 -
+2025-05-28 10:32:32,150 - __main__ - ERROR - Error in traditional model prediction: at least one array or dtype is required
+2025-05-28 10:32:32,150 - werkzeug - INFO - 127.0.0.1 - - [28/May/2025 10:32:32] "POST /predict HTTP/1.1" 200 -
+2025-05-28 10:32:32,642 - __main__ - ERROR - Error in traditional model prediction: at least one array or dtype is required
+2025-05-28 10:32:32,642 - werkzeug - INFO - 127.0.0.1 - - [28/May/2025 10:32:32] "POST /predict HTTP/1.1" 200 -
+2025-05-28 10:32:32,823 - __main__ - ERROR - Error in traditional model prediction: at least one array or dtype is required
+2025-05-28 10:32:32,823 - werkzeug - INFO - 127.0.0.1 - - [28/May/2025 10:32:32] "POST /predict HTTP/1.1" 200 -
+2025-05-28 10:32:32,983 - __main__ - ERROR - Error in traditional model prediction: at least one array or dtype is required
+2025-05-28 10:32:32,997 - werkzeug - INFO - 127.0.0.1 - - [28/May/2025 10:32:32] "POST /predict HTTP/1.1" 200 -
+2025-05-28 10:32:33,146 - __main__ - ERROR - Error in traditional model prediction: at least one array or dtype is required
+2025-05-28 10:32:33,146 - werkzeug - INFO - 127.0.0.1 - - [28/May/2025 10:32:33] "POST /predict HTTP/1.1" 200 -
+2025-05-28 10:32:33,332 - __main__ - ERROR - Error in traditional model prediction: at least one array or dtype is required
+2025-05-28 10:32:33,332 - werkzeug - INFO - 127.0.0.1 - - [28/May/2025 10:32:33] "POST /predict HTTP/1.1" 200 -
+2025-05-28 10:32:33,562 - __main__ - ERROR - Error in traditional model prediction: at least one array or dtype is required
+2025-05-28 10:32:33,563 - werkzeug - INFO - 127.0.0.1 - - [28/May/2025 10:32:33] "POST /predict HTTP/1.1" 200 -
+2025-05-28 10:38:12,980 - __main__ - ERROR - Error in traditional model prediction: at least one array or dtype is required
+2025-05-28 10:38:12,996 - werkzeug - INFO - 127.0.0.1 - - [28/May/2025 10:38:12] "POST /predict HTTP/1.1" 200 -
+2025-05-28 11:37:29,231 - werkzeug - INFO -  * Detected change in 'C:\\Users\\THAMEEM\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\tensorflow\\_api\\v2\\random\\__init__.py', reloading
+2025-05-28 11:37:29,231 - werkzeug - INFO -  * Detected change in 'C:\\Users\\THAMEEM\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\tensorflow\\python\\framework\\random_seed.py', reloading
+2025-05-28 11:37:29,262 - werkzeug - INFO -  * Detected change in 'C:\\Users\\THAMEEM\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\tensorflow\\python\\util\\tf_export.py', reloading
+2025-05-28 11:37:31,277 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-05-28 11:37:41,479 - __main__ - INFO - Loading models and scalers...
+2025-05-28 11:37:41,511 - __main__ - INFO - Feature scaler loaded successfully
+2025-05-28 11:37:41,511 - __main__ - INFO - Target scaler loaded successfully
+2025-05-28 11:37:41,511 - __main__ - ERROR - Failed to load feature list: [Errno 2] No such file or directory: 'models/feature_list.pkl'
+2025-05-28 11:37:41,825 - __main__ - INFO - Random Forest model loaded successfully
+2025-05-28 11:37:41,825 - __main__ - WARNING - Failed to load Linear Regression model: [Errno 2] No such file or directory: 'models/linear_regression_model.pkl'
+2025-05-28 11:37:41,825 - __main__ - WARNING - Failed to load LSTM model: File not found: filepath=models/lstm_model.keras. Please ensure the file is an accessible `.keras` zip file.
+2025-05-28 11:37:41,841 - __main__ - INFO - Loaded historical data ending at 2025-05-22 00:00:00
+2025-05-28 11:37:41,888 - __main__ - INFO - Seasonal patterns extracted successfully
+2025-05-28 11:37:41,888 - __main__ - INFO - ==================================================
+2025-05-28 11:37:41,888 - __main__ - INFO - AQI PREDICTION SERVICE STARTING
+2025-05-28 11:37:41,888 - __main__ - INFO - ==================================================
+2025-05-28 11:37:41,888 - __main__ - INFO - Available models: ['random_forest']
+2025-05-28 11:37:41,888 - __main__ - INFO - Best model: random_forest
+2025-05-28 11:37:41,888 - __main__ - INFO - Feature scaler loaded: True
+2025-05-28 11:37:41,888 - __main__ - INFO - Target scaler loaded: True
+2025-05-28 11:37:41,888 - __main__ - INFO - Historical data loaded: True
+2025-05-28 11:37:41,888 - __main__ - INFO - Feature columns: 0
+2025-05-28 11:37:41,888 - __main__ - INFO - ==================================================
+2025-05-28 11:37:41,913 - werkzeug - WARNING -  * Debugger is active!
+2025-05-28 11:37:41,922 - werkzeug - INFO -  * Debugger PIN: 562-593-502
+2025-05-28 12:12:54,473 - __main__ - ERROR - Error in traditional model prediction: at least one array or dtype is required
+2025-05-28 12:12:54,473 - werkzeug - INFO -  * Detected change in 'C:\\Users\\THAMEEM\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\sklearn\\utils\\validation.py', reloading
+2025-05-28 12:12:54,483 - werkzeug - INFO - 127.0.0.1 - - [28/May/2025 12:12:54] "POST /predict HTTP/1.1" 200 -
+2025-05-28 12:12:55,899 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-05-28 12:13:05,506 - __main__ - INFO - Loading models and scalers...
+2025-05-28 12:13:05,528 - __main__ - INFO - Feature scaler loaded successfully
+2025-05-28 12:13:05,528 - __main__ - INFO - Target scaler loaded successfully
+2025-05-28 12:13:05,528 - __main__ - ERROR - Failed to load feature list: [Errno 2] No such file or directory: 'models/feature_list.pkl'
+2025-05-28 12:13:05,820 - __main__ - INFO - Random Forest model loaded successfully
+2025-05-28 12:13:05,820 - __main__ - WARNING - Failed to load Linear Regression model: [Errno 2] No such file or directory: 'models/linear_regression_model.pkl'
+2025-05-28 12:13:05,820 - __main__ - WARNING - Failed to load LSTM model: File not found: filepath=models/lstm_model.keras. Please ensure the file is an accessible `.keras` zip file.
+2025-05-28 12:13:05,829 - __main__ - INFO - Loaded historical data ending at 2025-05-22 00:00:00
+2025-05-28 12:13:05,867 - __main__ - INFO - Seasonal patterns extracted successfully
+2025-05-28 12:13:05,867 - __main__ - INFO - ==================================================
+2025-05-28 12:13:05,867 - __main__ - INFO - AQI PREDICTION SERVICE STARTING
+2025-05-28 12:13:05,867 - __main__ - INFO - ==================================================
+2025-05-28 12:13:05,867 - __main__ - INFO - Available models: ['random_forest']
+2025-05-28 12:13:05,867 - __main__ - INFO - Best model: random_forest
+2025-05-28 12:13:05,867 - __main__ - INFO - Feature scaler loaded: True
+2025-05-28 12:13:05,867 - __main__ - INFO - Target scaler loaded: True
+2025-05-28 12:13:05,867 - __main__ - INFO - Historical data loaded: True
+2025-05-28 12:13:05,867 - __main__ - INFO - Feature columns: 0
+2025-05-28 12:13:05,867 - __main__ - INFO - ==================================================
+2025-05-28 12:13:05,883 - werkzeug - WARNING -  * Debugger is active!
+2025-05-28 12:13:05,883 - werkzeug - INFO -  * Debugger PIN: 562-593-502
+2025-05-28 12:13:19,894 - werkzeug - INFO - 127.0.0.1 - - [28/May/2025 12:13:19] "[36mGET /static/images/heart.png HTTP/1.1[0m" 304 -
+2025-05-28 12:13:21,627 - werkzeug - INFO - 127.0.0.1 - - [28/May/2025 12:13:21] "[36mGET /static/images/allergies.png HTTP/1.1[0m" 304 -
+2025-05-28 12:13:22,615 - werkzeug - INFO - 127.0.0.1 - - [28/May/2025 12:13:22] "GET /static/images/sinus.png HTTP/1.1" 200 -
+2025-05-28 12:13:23,418 - werkzeug - INFO - 127.0.0.1 - - [28/May/2025 12:13:23] "GET /static/images/coldflu.png HTTP/1.1" 200 -
+2025-05-28 12:13:25,015 - werkzeug - INFO - 127.0.0.1 - - [28/May/2025 12:13:25] "GET /static/images/copd.png HTTP/1.1" 200 -
+2025-05-28 12:13:45,818 - werkzeug - INFO -  * Detected change in 'C:\\Users\\THAMEEM\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\numpy\\_typing\\__init__.py', reloading
+2025-05-28 12:13:45,850 - werkzeug - INFO -  * Detected change in 'C:\\Users\\THAMEEM\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\numpy\\_typing\\_array_like.py', reloading
+2025-05-28 12:13:45,867 - werkzeug - INFO -  * Detected change in 'C:\\Users\\THAMEEM\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\numpy\\_typing\\_nested_sequence.py', reloading
+2025-05-28 12:13:45,872 - werkzeug - INFO -  * Detected change in 'C:\\Users\\THAMEEM\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\numpy\\_utils\\__init__.py', reloading
+2025-05-28 12:13:45,993 - werkzeug - INFO -  * Detected change in 'C:\\Users\\THAMEEM\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\numpy\\typing\\__init__.py', reloading
+2025-05-28 12:13:46,008 - werkzeug - INFO -  * Detected change in 'C:\\Users\\THAMEEM\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\numpy\\_typing\\_nbit.py', reloading
+2025-05-28 12:13:47,533 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-05-28 12:13:56,836 - __main__ - INFO - Loading models and scalers...
+2025-05-28 12:13:56,875 - __main__ - INFO - Feature scaler loaded successfully
+2025-05-28 12:13:56,884 - __main__ - INFO - Target scaler loaded successfully
+2025-05-28 12:13:56,884 - __main__ - ERROR - Failed to load feature list: [Errno 2] No such file or directory: 'models/feature_list.pkl'
+2025-05-28 12:13:57,188 - __main__ - INFO - Random Forest model loaded successfully
+2025-05-28 12:13:57,192 - __main__ - WARNING - Failed to load Linear Regression model: [Errno 2] No such file or directory: 'models/linear_regression_model.pkl'
+2025-05-28 12:13:57,192 - __main__ - WARNING - Failed to load LSTM model: File not found: filepath=models/lstm_model.keras. Please ensure the file is an accessible `.keras` zip file.
+2025-05-28 12:13:57,207 - __main__ - INFO - Loaded historical data ending at 2025-05-22 00:00:00
+2025-05-28 12:13:57,242 - __main__ - INFO - Seasonal patterns extracted successfully
+2025-05-28 12:13:57,242 - __main__ - INFO - ==================================================
+2025-05-28 12:13:57,243 - __main__ - INFO - AQI PREDICTION SERVICE STARTING
+2025-05-28 12:13:57,244 - __main__ - INFO - ==================================================
+2025-05-28 12:13:57,244 - __main__ - INFO - Available models: ['random_forest']
+2025-05-28 12:13:57,244 - __main__ - INFO - Best model: random_forest
+2025-05-28 12:13:57,244 - __main__ - INFO - Feature scaler loaded: True
+2025-05-28 12:13:57,244 - __main__ - INFO - Target scaler loaded: True
+2025-05-28 12:13:57,244 - __main__ - INFO - Historical data loaded: True
+2025-05-28 12:13:57,244 - __main__ - INFO - Feature columns: 0
+2025-05-28 12:13:57,244 - __main__ - INFO - ==================================================
+2025-05-28 12:13:57,263 - werkzeug - WARNING -  * Debugger is active!
+2025-05-28 12:13:57,268 - werkzeug - INFO -  * Debugger PIN: 562-593-502
+2025-06-04 10:29:58,680 - __main__ - INFO - Loading models and scalers...
+2025-06-04 10:29:58,804 - __main__ - INFO - Feature scaler loaded successfully
+2025-06-04 10:29:58,806 - __main__ - INFO - Target scaler loaded successfully
+2025-06-04 10:29:58,806 - __main__ - ERROR - Failed to load feature list: [Errno 2] No such file or directory: 'models/feature_list.pkl'
+2025-06-04 10:30:00,974 - __main__ - INFO - Random Forest model loaded successfully
+2025-06-04 10:30:00,975 - __main__ - WARNING - Failed to load Linear Regression model: [Errno 2] No such file or directory: 'models/linear_regression_model.pkl'
+2025-06-04 10:30:00,975 - __main__ - WARNING - Failed to load LSTM model: File not found: filepath=models/lstm_model.keras. Please ensure the file is an accessible `.keras` zip file.
+2025-06-04 10:30:00,990 - __main__ - INFO - Loaded historical data ending at 2025-05-22 00:00:00
+2025-06-04 10:30:01,053 - __main__ - INFO - Seasonal patterns extracted successfully
+2025-06-04 10:30:01,054 - __main__ - INFO - ==================================================
+2025-06-04 10:30:01,054 - __main__ - INFO - AQI PREDICTION SERVICE STARTING
+2025-06-04 10:30:01,054 - __main__ - INFO - ==================================================
+2025-06-04 10:30:01,055 - __main__ - INFO - Available models: ['random_forest']
+2025-06-04 10:30:01,055 - __main__ - INFO - Best model: random_forest
+2025-06-04 10:30:01,056 - __main__ - INFO - Feature scaler loaded: True
+2025-06-04 10:30:01,057 - __main__ - INFO - Target scaler loaded: True
+2025-06-04 10:30:01,057 - __main__ - INFO - Historical data loaded: True
+2025-06-04 10:30:01,058 - __main__ - INFO - Feature columns: 0
+2025-06-04 10:30:01,058 - __main__ - INFO - ==================================================
+2025-06-04 10:30:01,126 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-06-04 10:30:01,126 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-06-04 10:30:01,147 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-06-04 10:30:09,228 - __main__ - INFO - Loading models and scalers...
+2025-06-04 10:30:09,254 - __main__ - INFO - Feature scaler loaded successfully
+2025-06-04 10:30:09,254 - __main__ - INFO - Target scaler loaded successfully
+2025-06-04 10:30:09,255 - __main__ - ERROR - Failed to load feature list: [Errno 2] No such file or directory: 'models/feature_list.pkl'
+2025-06-04 10:30:09,521 - __main__ - INFO - Random Forest model loaded successfully
+2025-06-04 10:30:09,521 - __main__ - WARNING - Failed to load Linear Regression model: [Errno 2] No such file or directory: 'models/linear_regression_model.pkl'
+2025-06-04 10:30:09,521 - __main__ - WARNING - Failed to load LSTM model: File not found: filepath=models/lstm_model.keras. Please ensure the file is an accessible `.keras` zip file.
+2025-06-04 10:30:09,543 - __main__ - INFO - Loaded historical data ending at 2025-05-22 00:00:00
+2025-06-04 10:30:09,581 - __main__ - INFO - Seasonal patterns extracted successfully
+2025-06-04 10:30:09,582 - __main__ - INFO - ==================================================
+2025-06-04 10:30:09,583 - __main__ - INFO - AQI PREDICTION SERVICE STARTING
+2025-06-04 10:30:09,583 - __main__ - INFO - ==================================================
+2025-06-04 10:30:09,584 - __main__ - INFO - Available models: ['random_forest']
+2025-06-04 10:30:09,584 - __main__ - INFO - Best model: random_forest
+2025-06-04 10:30:09,584 - __main__ - INFO - Feature scaler loaded: True
+2025-06-04 10:30:09,584 - __main__ - INFO - Target scaler loaded: True
+2025-06-04 10:30:09,585 - __main__ - INFO - Historical data loaded: True
+2025-06-04 10:30:09,585 - __main__ - INFO - Feature columns: 0
+2025-06-04 10:30:09,585 - __main__ - INFO - ==================================================
+2025-06-04 10:30:09,606 - werkzeug - WARNING -  * Debugger is active!
+2025-06-04 10:30:09,613 - werkzeug - INFO -  * Debugger PIN: 562-593-502
+2025-06-04 10:31:40,809 - werkzeug - INFO -  * Detected change in 'C:\\Users\\THAMEEM\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\tensorflow\\_api\\v2\\random\\__init__.py', reloading
+2025-06-04 10:31:40,850 - werkzeug - INFO -  * Detected change in 'C:\\Users\\THAMEEM\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\tensorflow\\python\\framework\\random_seed.py', reloading
+2025-06-04 10:31:40,919 - werkzeug - INFO -  * Detected change in 'C:\\Users\\THAMEEM\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\tensorflow\\python\\util\\tf_export.py', reloading
+2025-06-04 10:35:24,160 - __main__ - INFO - Loading models and scalers...
+2025-06-04 10:35:24,177 - __main__ - INFO - Feature scaler loaded successfully
+2025-06-04 10:35:24,179 - __main__ - INFO - Target scaler loaded successfully
+2025-06-04 10:35:24,179 - __main__ - ERROR - Failed to load feature list: [Errno 2] No such file or directory: 'models/feature_list.pkl'
+2025-06-04 10:35:24,382 - __main__ - INFO - Random Forest model loaded successfully
+2025-06-04 10:35:24,382 - __main__ - WARNING - Failed to load Linear Regression model: [Errno 2] No such file or directory: 'models/linear_regression_model.pkl'
+2025-06-04 10:35:24,384 - __main__ - WARNING - Failed to load LSTM model: File not found: filepath=models/lstm_model.keras. Please ensure the file is an accessible `.keras` zip file.
+2025-06-04 10:35:24,385 - __main__ - INFO - Loaded historical data ending at 2025-05-22 00:00:00
+2025-06-04 10:35:24,409 - __main__ - INFO - Seasonal patterns extracted successfully
+2025-06-04 10:35:24,409 - __main__ - INFO - ==================================================
+2025-06-04 10:35:24,418 - __main__ - INFO - AQI PREDICTION SERVICE STARTING
+2025-06-04 10:35:24,418 - __main__ - INFO - ==================================================
+2025-06-04 10:35:24,418 - __main__ - INFO - Available models: ['random_forest']
+2025-06-04 10:35:24,418 - __main__ - INFO - Best model: random_forest
+2025-06-04 10:35:24,418 - __main__ - INFO - Feature scaler loaded: True
+2025-06-04 10:35:24,419 - __main__ - INFO - Target scaler loaded: True
+2025-06-04 10:35:24,419 - __main__ - INFO - Historical data loaded: True
+2025-06-04 10:35:24,419 - __main__ - INFO - Feature columns: 0
+2025-06-04 10:35:24,419 - __main__ - INFO - ==================================================
+2025-06-04 10:35:24,442 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-06-04 10:35:24,442 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-06-04 10:35:24,451 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-06-04 10:35:30,355 - __main__ - INFO - Loading models and scalers...
+2025-06-04 10:35:30,368 - __main__ - INFO - Feature scaler loaded successfully
+2025-06-04 10:35:30,368 - __main__ - INFO - Target scaler loaded successfully
+2025-06-04 10:35:30,368 - __main__ - ERROR - Failed to load feature list: [Errno 2] No such file or directory: 'models/feature_list.pkl'
+2025-06-04 10:35:30,555 - __main__ - INFO - Random Forest model loaded successfully
+2025-06-04 10:35:30,555 - __main__ - WARNING - Failed to load Linear Regression model: [Errno 2] No such file or directory: 'models/linear_regression_model.pkl'
+2025-06-04 10:35:30,555 - __main__ - WARNING - Failed to load LSTM model: File not found: filepath=models/lstm_model.keras. Please ensure the file is an accessible `.keras` zip file.
+2025-06-04 10:35:30,581 - __main__ - INFO - Loaded historical data ending at 2025-05-22 00:00:00
+2025-06-04 10:35:30,603 - __main__ - INFO - Seasonal patterns extracted successfully
+2025-06-04 10:35:30,605 - __main__ - INFO - ==================================================
+2025-06-04 10:35:30,605 - __main__ - INFO - AQI PREDICTION SERVICE STARTING
+2025-06-04 10:35:30,605 - __main__ - INFO - ==================================================
+2025-06-04 10:35:30,606 - __main__ - INFO - Available models: ['random_forest']
+2025-06-04 10:35:30,606 - __main__ - INFO - Best model: random_forest
+2025-06-04 10:35:30,606 - __main__ - INFO - Feature scaler loaded: True
+2025-06-04 10:35:30,606 - __main__ - INFO - Target scaler loaded: True
+2025-06-04 10:35:30,606 - __main__ - INFO - Historical data loaded: True
+2025-06-04 10:35:30,606 - __main__ - INFO - Feature columns: 0
+2025-06-04 10:35:30,606 - __main__ - INFO - ==================================================
+2025-06-04 10:35:30,620 - werkzeug - WARNING -  * Debugger is active!
+2025-06-04 10:35:30,623 - werkzeug - INFO -  * Debugger PIN: 562-593-502
+2025-06-04 10:39:56,188 - __main__ - INFO - Loading models and scalers...
+2025-06-04 10:39:56,203 - __main__ - INFO - Feature scaler loaded successfully
+2025-06-04 10:39:56,203 - __main__ - INFO - Target scaler loaded successfully
+2025-06-04 10:39:56,209 - __main__ - ERROR - Failed to load feature list: [Errno 2] No such file or directory: 'models/feature_list.pkl'
+2025-06-04 10:39:56,410 - __main__ - INFO - Random Forest model loaded successfully
+2025-06-04 10:39:56,410 - __main__ - WARNING - Failed to load Linear Regression model: [Errno 2] No such file or directory: 'models/linear_regression_model.pkl'
+2025-06-04 10:39:56,410 - __main__ - WARNING - Failed to load LSTM model: File not found: filepath=models/lstm_model.keras. Please ensure the file is an accessible `.keras` zip file.
+2025-06-04 10:39:56,418 - __main__ - INFO - Loaded historical data ending at 2025-05-22 00:00:00
+2025-06-04 10:39:56,442 - __main__ - INFO - Seasonal patterns extracted successfully
+2025-06-04 10:39:56,443 - __main__ - INFO - ==================================================
+2025-06-04 10:39:56,443 - __main__ - INFO - AQI PREDICTION SERVICE STARTING
+2025-06-04 10:39:56,443 - __main__ - INFO - ==================================================
+2025-06-04 10:39:56,443 - __main__ - INFO - Available models: ['random_forest']
+2025-06-04 10:39:56,443 - __main__ - INFO - Best model: random_forest
+2025-06-04 10:39:56,443 - __main__ - INFO - Feature scaler loaded: True
+2025-06-04 10:39:56,443 - __main__ - INFO - Target scaler loaded: True
+2025-06-04 10:39:56,443 - __main__ - INFO - Historical data loaded: True
+2025-06-04 10:39:56,444 - __main__ - INFO - Feature columns: 0
+2025-06-04 10:39:56,444 - __main__ - INFO - ==================================================
+2025-06-04 10:39:56,469 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-06-04 10:39:56,469 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-06-04 10:39:56,481 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-06-04 10:40:04,008 - __main__ - INFO - Loading models and scalers...
+2025-06-04 10:40:04,032 - __main__ - INFO - Feature scaler loaded successfully
+2025-06-04 10:40:04,033 - __main__ - INFO - Target scaler loaded successfully
+2025-06-04 10:40:04,033 - __main__ - ERROR - Failed to load feature list: [Errno 2] No such file or directory: 'models/feature_list.pkl'
+2025-06-04 10:40:04,311 - __main__ - INFO - Random Forest model loaded successfully
+2025-06-04 10:40:04,311 - __main__ - WARNING - Failed to load Linear Regression model: [Errno 2] No such file or directory: 'models/linear_regression_model.pkl'
+2025-06-04 10:40:04,311 - __main__ - WARNING - Failed to load LSTM model: File not found: filepath=models/lstm_model.keras. Please ensure the file is an accessible `.keras` zip file.
+2025-06-04 10:40:04,327 - __main__ - INFO - Loaded historical data ending at 2025-05-22 00:00:00
+2025-06-04 10:40:04,375 - __main__ - INFO - Seasonal patterns extracted successfully
+2025-06-04 10:40:04,375 - __main__ - INFO - ==================================================
+2025-06-04 10:40:04,375 - __main__ - INFO - AQI PREDICTION SERVICE STARTING
+2025-06-04 10:40:04,375 - __main__ - INFO - ==================================================
+2025-06-04 10:40:04,375 - __main__ - INFO - Available models: ['random_forest']
+2025-06-04 10:40:04,375 - __main__ - INFO - Best model: random_forest
+2025-06-04 10:40:04,375 - __main__ - INFO - Feature scaler loaded: True
+2025-06-04 10:40:04,375 - __main__ - INFO - Target scaler loaded: True
+2025-06-04 10:40:04,375 - __main__ - INFO - Historical data loaded: True
+2025-06-04 10:40:04,375 - __main__ - INFO - Feature columns: 0
+2025-06-04 10:40:04,375 - __main__ - INFO - ==================================================
+2025-06-04 10:40:04,386 - werkzeug - WARNING -  * Debugger is active!
+2025-06-04 10:40:04,404 - werkzeug - INFO -  * Debugger PIN: 562-593-502
+2025-06-04 10:40:04,533 - werkzeug - INFO - 127.0.0.1 - - [04/Jun/2025 10:40:04] "GET / HTTP/1.1" 200 -
+2025-06-04 10:40:04,565 - werkzeug - INFO - 127.0.0.1 - - [04/Jun/2025 10:40:04] "GET / HTTP/1.1" 200 -
+2025-06-04 10:40:04,733 - werkzeug - INFO - 127.0.0.1 - - [04/Jun/2025 10:40:04] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-06-04 10:40:04,737 - werkzeug - INFO - 127.0.0.1 - - [04/Jun/2025 10:40:04] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-06-04 10:40:08,358 - __main__ - ERROR - Error in traditional model prediction: at least one array or dtype is required
+2025-06-04 10:40:08,371 - werkzeug - INFO - 127.0.0.1 - - [04/Jun/2025 10:40:08] "POST /predict HTTP/1.1" 200 -
+2025-06-04 10:40:08,371 - werkzeug - INFO -  * Detected change in 'C:\\Users\\THAMEEM\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\sklearn\\utils\\validation.py', reloading
+2025-06-04 10:40:09,573 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-06-04 10:40:16,483 - __main__ - INFO - Loading models and scalers...
+2025-06-04 10:40:16,500 - __main__ - INFO - Feature scaler loaded successfully
+2025-06-04 10:40:16,500 - __main__ - INFO - Target scaler loaded successfully
+2025-06-04 10:40:16,500 - __main__ - ERROR - Failed to load feature list: [Errno 2] No such file or directory: 'models/feature_list.pkl'
+2025-06-04 10:40:16,713 - __main__ - INFO - Random Forest model loaded successfully
+2025-06-04 10:40:16,713 - __main__ - WARNING - Failed to load Linear Regression model: [Errno 2] No such file or directory: 'models/linear_regression_model.pkl'
+2025-06-04 10:40:16,713 - __main__ - WARNING - Failed to load LSTM model: File not found: filepath=models/lstm_model.keras. Please ensure the file is an accessible `.keras` zip file.
+2025-06-04 10:40:16,723 - __main__ - INFO - Loaded historical data ending at 2025-05-22 00:00:00
+2025-06-04 10:40:16,746 - __main__ - INFO - Seasonal patterns extracted successfully
+2025-06-04 10:40:16,746 - __main__ - INFO - ==================================================
+2025-06-04 10:40:16,746 - __main__ - INFO - AQI PREDICTION SERVICE STARTING
+2025-06-04 10:40:16,746 - __main__ - INFO - ==================================================
+2025-06-04 10:40:16,746 - __main__ - INFO - Available models: ['random_forest']
+2025-06-04 10:40:16,746 - __main__ - INFO - Best model: random_forest
+2025-06-04 10:40:16,746 - __main__ - INFO - Feature scaler loaded: True
+2025-06-04 10:40:16,746 - __main__ - INFO - Target scaler loaded: True
+2025-06-04 10:40:16,746 - __main__ - INFO - Historical data loaded: True
+2025-06-04 10:40:16,746 - __main__ - INFO - Feature columns: 0
+2025-06-04 10:40:16,746 - __main__ - INFO - ==================================================
+2025-06-04 10:40:16,764 - werkzeug - WARNING -  * Debugger is active!
+2025-06-04 10:40:16,764 - werkzeug - INFO -  * Debugger PIN: 562-593-502
+2025-06-04 10:40:16,811 - __main__ - ERROR - Error in traditional model prediction: at least one array or dtype is required
+2025-06-04 10:40:16,813 - werkzeug - INFO - 127.0.0.1 - - [04/Jun/2025 10:40:16] "POST /predict HTTP/1.1" 200 -
+2025-06-04 10:40:19,647 - __main__ - ERROR - Error in traditional model prediction: at least one array or dtype is required
+2025-06-04 10:40:19,649 - werkzeug - INFO - 127.0.0.1 - - [04/Jun/2025 10:40:19] "POST /predict HTTP/1.1" 200 -
+2025-06-04 10:46:52,689 - __main__ - ERROR - Error in traditional model prediction: at least one array or dtype is required
+2025-06-04 10:46:52,695 - werkzeug - INFO - 127.0.0.1 - - [04/Jun/2025 10:46:52] "POST /predict HTTP/1.1" 200 -
+2025-06-04 10:47:04,515 - __main__ - ERROR - Error in traditional model prediction: at least one array or dtype is required
+2025-06-04 10:47:04,516 - werkzeug - INFO - 127.0.0.1 - - [04/Jun/2025 10:47:04] "POST /predict HTTP/1.1" 200 -
+2025-06-26 09:49:27,196 - __main__ - INFO - Loading models and scalers...
+2025-06-26 09:49:27,338 - __main__ - INFO - Feature scaler loaded successfully
+2025-06-26 09:49:27,338 - __main__ - INFO - Target scaler loaded successfully
+2025-06-26 09:49:27,338 - __main__ - ERROR - Failed to load feature list: [Errno 2] No such file or directory: 'models/feature_list.pkl'
+2025-06-26 09:49:29,053 - __main__ - INFO - Random Forest model loaded successfully
+2025-06-26 09:49:29,053 - __main__ - WARNING - Failed to load Linear Regression model: [Errno 2] No such file or directory: 'models/linear_regression_model.pkl'
+2025-06-26 09:49:29,053 - __main__ - WARNING - Failed to load LSTM model: File not found: filepath=models/lstm_model.keras. Please ensure the file is an accessible `.keras` zip file.
+2025-06-26 09:49:29,065 - __main__ - INFO - Loaded historical data ending at 2025-05-22 00:00:00
+2025-06-26 09:49:29,125 - __main__ - INFO - Seasonal patterns extracted successfully
+2025-06-26 09:49:29,125 - __main__ - INFO - ==================================================
+2025-06-26 09:49:29,125 - __main__ - INFO - AQI PREDICTION SERVICE STARTING
+2025-06-26 09:49:29,125 - __main__ - INFO - ==================================================
+2025-06-26 09:49:29,125 - __main__ - INFO - Available models: ['random_forest']
+2025-06-26 09:49:29,125 - __main__ - INFO - Best model: random_forest
+2025-06-26 09:49:29,125 - __main__ - INFO - Feature scaler loaded: True
+2025-06-26 09:49:29,125 - __main__ - INFO - Target scaler loaded: True
+2025-06-26 09:49:29,125 - __main__ - INFO - Historical data loaded: True
+2025-06-26 09:49:29,125 - __main__ - INFO - Feature columns: 0
+2025-06-26 09:49:29,125 - __main__ - INFO - ==================================================
+2025-06-26 09:49:29,234 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-06-26 09:49:29,234 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-06-26 09:49:29,313 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-06-26 09:49:41,058 - __main__ - INFO - Loading models and scalers...
+2025-06-26 09:49:41,086 - __main__ - INFO - Feature scaler loaded successfully
+2025-06-26 09:49:41,086 - __main__ - INFO - Target scaler loaded successfully
+2025-06-26 09:49:41,088 - __main__ - ERROR - Failed to load feature list: [Errno 2] No such file or directory: 'models/feature_list.pkl'
+2025-06-26 09:49:41,364 - __main__ - INFO - Random Forest model loaded successfully
+2025-06-26 09:49:41,364 - __main__ - WARNING - Failed to load Linear Regression model: [Errno 2] No such file or directory: 'models/linear_regression_model.pkl'
+2025-06-26 09:49:41,367 - __main__ - WARNING - Failed to load LSTM model: File not found: filepath=models/lstm_model.keras. Please ensure the file is an accessible `.keras` zip file.
+2025-06-26 09:49:41,386 - __main__ - INFO - Loaded historical data ending at 2025-05-22 00:00:00
+2025-06-26 09:49:41,437 - __main__ - INFO - Seasonal patterns extracted successfully
+2025-06-26 09:49:41,437 - __main__ - INFO - ==================================================
+2025-06-26 09:49:41,437 - __main__ - INFO - AQI PREDICTION SERVICE STARTING
+2025-06-26 09:49:41,437 - __main__ - INFO - ==================================================
+2025-06-26 09:49:41,437 - __main__ - INFO - Available models: ['random_forest']
+2025-06-26 09:49:41,441 - __main__ - INFO - Best model: random_forest
+2025-06-26 09:49:41,441 - __main__ - INFO - Feature scaler loaded: True
+2025-06-26 09:49:41,442 - __main__ - INFO - Target scaler loaded: True
+2025-06-26 09:49:41,442 - __main__ - INFO - Historical data loaded: True
+2025-06-26 09:49:41,442 - __main__ - INFO - Feature columns: 0
+2025-06-26 09:49:41,443 - __main__ - INFO - ==================================================
+2025-06-26 09:49:41,462 - werkzeug - WARNING -  * Debugger is active!
+2025-06-26 09:49:41,467 - werkzeug - INFO -  * Debugger PIN: 864-504-772
+2025-06-26 09:49:41,657 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 09:49:41] "GET / HTTP/1.1" 200 -
+2025-06-26 09:49:41,762 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 09:49:41] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-06-26 09:49:56,029 - __main__ - ERROR - Error in traditional model prediction: at least one array or dtype is required
+2025-06-26 09:49:56,029 - werkzeug - INFO -  * Detected change in 'c:\\Users\\THAMEEM\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\sklearn\\utils\\validation.py', reloading
+2025-06-26 09:49:56,029 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 09:49:56] "POST /predict HTTP/1.1" 200 -
+2025-06-26 09:53:46,471 - __main__ - INFO - Loading models and scalers...
+2025-06-26 09:53:46,477 - __main__ - INFO - Feature scaler loaded successfully
+2025-06-26 09:53:46,477 - __main__ - INFO - Target scaler loaded successfully
+2025-06-26 09:53:46,477 - __main__ - ERROR - Failed to load feature list: [Errno 2] No such file or directory: 'models/feature_list.pkl'
+2025-06-26 09:53:46,636 - __main__ - INFO - Random Forest model loaded successfully
+2025-06-26 09:53:46,636 - __main__ - WARNING - Failed to load Linear Regression model: [Errno 2] No such file or directory: 'models/linear_regression_model.pkl'
+2025-06-26 09:53:46,652 - __main__ - WARNING - Failed to load LSTM model: File not found: filepath=models/lstm_model.keras. Please ensure the file is an accessible `.keras` zip file.
+2025-06-26 09:53:46,653 - __main__ - INFO - Loaded historical data ending at 2025-05-22 00:00:00
+2025-06-26 09:53:46,682 - __main__ - INFO - Seasonal patterns extracted successfully
+2025-06-26 09:53:46,682 - __main__ - INFO - ==================================================
+2025-06-26 09:53:46,688 - __main__ - INFO - AQI PREDICTION SERVICE STARTING
+2025-06-26 09:53:46,688 - __main__ - INFO - ==================================================
+2025-06-26 09:53:46,688 - __main__ - INFO - Available models: ['random_forest']
+2025-06-26 09:53:46,688 - __main__ - INFO - Best model: random_forest
+2025-06-26 09:53:46,688 - __main__ - INFO - Feature scaler loaded: True
+2025-06-26 09:53:46,688 - __main__ - INFO - Target scaler loaded: True
+2025-06-26 09:53:46,688 - __main__ - INFO - Historical data loaded: True
+2025-06-26 09:53:46,688 - __main__ - INFO - Feature columns: 0
+2025-06-26 09:53:46,688 - __main__ - INFO - ==================================================
+2025-06-26 09:53:46,711 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-06-26 09:53:46,711 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-06-26 09:53:46,721 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-06-26 09:53:52,092 - __main__ - INFO - Loading models and scalers...
+2025-06-26 09:53:52,098 - __main__ - INFO - Feature scaler loaded successfully
+2025-06-26 09:53:52,106 - __main__ - INFO - Target scaler loaded successfully
+2025-06-26 09:53:52,106 - __main__ - ERROR - Failed to load feature list: [Errno 2] No such file or directory: 'models/feature_list.pkl'
+2025-06-26 09:53:52,269 - __main__ - INFO - Random Forest model loaded successfully
+2025-06-26 09:53:52,270 - __main__ - WARNING - Failed to load Linear Regression model: [Errno 2] No such file or directory: 'models/linear_regression_model.pkl'
+2025-06-26 09:53:52,270 - __main__ - WARNING - Failed to load LSTM model: File not found: filepath=models/lstm_model.keras. Please ensure the file is an accessible `.keras` zip file.
+2025-06-26 09:53:52,271 - __main__ - INFO - Loaded historical data ending at 2025-05-22 00:00:00
+2025-06-26 09:53:52,292 - __main__ - INFO - Seasonal patterns extracted successfully
+2025-06-26 09:53:52,305 - __main__ - INFO - ==================================================
+2025-06-26 09:53:52,305 - __main__ - INFO - AQI PREDICTION SERVICE STARTING
+2025-06-26 09:53:52,305 - __main__ - INFO - ==================================================
+2025-06-26 09:53:52,305 - __main__ - INFO - Available models: ['random_forest']
+2025-06-26 09:53:52,306 - __main__ - INFO - Best model: random_forest
+2025-06-26 09:53:52,306 - __main__ - INFO - Feature scaler loaded: True
+2025-06-26 09:53:52,306 - __main__ - INFO - Target scaler loaded: True
+2025-06-26 09:53:52,306 - __main__ - INFO - Historical data loaded: True
+2025-06-26 09:53:52,306 - __main__ - INFO - Feature columns: 0
+2025-06-26 09:53:52,306 - __main__ - INFO - ==================================================
+2025-06-26 09:53:52,308 - werkzeug - WARNING -  * Debugger is active!
+2025-06-26 09:53:52,333 - werkzeug - INFO -  * Debugger PIN: 495-110-166
+2025-06-26 09:58:18,316 - __main__ - INFO - Loading models and scalers...
+2025-06-26 09:58:18,337 - __main__ - INFO - Feature scaler loaded successfully
+2025-06-26 09:58:18,341 - __main__ - INFO - Target scaler loaded successfully
+2025-06-26 09:58:18,341 - __main__ - ERROR - Failed to load feature list: [Errno 2] No such file or directory: 'models/feature_list.pkl'
+2025-06-26 09:58:18,510 - __main__ - INFO - Random Forest model loaded successfully
+2025-06-26 09:58:18,511 - __main__ - WARNING - Failed to load Linear Regression model: [Errno 2] No such file or directory: 'models/linear_regression_model.pkl'
+2025-06-26 09:58:18,535 - __main__ - WARNING - Failed to load LSTM model: File not found: filepath=models/lstm_model.keras. Please ensure the file is an accessible `.keras` zip file.
+2025-06-26 09:58:18,541 - __main__ - INFO - Loaded historical data ending at 2025-05-22 00:00:00
+2025-06-26 09:58:18,570 - __main__ - INFO - Seasonal patterns extracted successfully
+2025-06-26 09:58:18,571 - __main__ - INFO - ==================================================
+2025-06-26 09:58:18,571 - __main__ - INFO - AQI PREDICTION SERVICE STARTING
+2025-06-26 09:58:18,571 - __main__ - INFO - ==================================================
+2025-06-26 09:58:18,571 - __main__ - INFO - Available models: ['random_forest']
+2025-06-26 09:58:18,571 - __main__ - INFO - Best model: random_forest
+2025-06-26 09:58:18,571 - __main__ - INFO - Feature scaler loaded: True
+2025-06-26 09:58:18,571 - __main__ - INFO - Target scaler loaded: True
+2025-06-26 09:58:18,571 - __main__ - INFO - Historical data loaded: True
+2025-06-26 09:58:18,571 - __main__ - INFO - Feature columns: 0
+2025-06-26 09:58:18,571 - __main__ - INFO - ==================================================
+2025-06-26 09:58:18,642 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-06-26 09:58:18,642 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-06-26 09:58:18,698 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-06-26 09:58:23,969 - __main__ - INFO - Loading models and scalers...
+2025-06-26 09:58:23,983 - __main__ - INFO - Feature scaler loaded successfully
+2025-06-26 09:58:23,983 - __main__ - INFO - Target scaler loaded successfully
+2025-06-26 09:58:23,985 - __main__ - ERROR - Failed to load feature list: [Errno 2] No such file or directory: 'models/feature_list.pkl'
+2025-06-26 09:58:24,144 - __main__ - INFO - Random Forest model loaded successfully
+2025-06-26 09:58:24,145 - __main__ - WARNING - Failed to load Linear Regression model: [Errno 2] No such file or directory: 'models/linear_regression_model.pkl'
+2025-06-26 09:58:24,145 - __main__ - WARNING - Failed to load LSTM model: File not found: filepath=models/lstm_model.keras. Please ensure the file is an accessible `.keras` zip file.
+2025-06-26 09:58:24,155 - __main__ - INFO - Loaded historical data ending at 2025-05-22 00:00:00
+2025-06-26 09:58:24,191 - __main__ - INFO - Seasonal patterns extracted successfully
+2025-06-26 09:58:24,191 - __main__ - INFO - ==================================================
+2025-06-26 09:58:24,191 - __main__ - INFO - AQI PREDICTION SERVICE STARTING
+2025-06-26 09:58:24,194 - __main__ - INFO - ==================================================
+2025-06-26 09:58:24,194 - __main__ - INFO - Available models: ['random_forest']
+2025-06-26 09:58:24,194 - __main__ - INFO - Best model: random_forest
+2025-06-26 09:58:24,194 - __main__ - INFO - Feature scaler loaded: True
+2025-06-26 09:58:24,194 - __main__ - INFO - Target scaler loaded: True
+2025-06-26 09:58:24,194 - __main__ - INFO - Historical data loaded: True
+2025-06-26 09:58:24,194 - __main__ - INFO - Feature columns: 0
+2025-06-26 09:58:24,194 - __main__ - INFO - ==================================================
+2025-06-26 09:58:24,207 - werkzeug - WARNING -  * Debugger is active!
+2025-06-26 09:58:24,212 - werkzeug - INFO -  * Debugger PIN: 495-110-166
+2025-06-26 09:59:08,289 - werkzeug - INFO -  * Detected change in 'C:\\Users\\THAMEEM\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\logging\\__init__.py', reloading
+2025-06-26 09:59:10,274 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-06-26 09:59:16,101 - __main__ - INFO - Loading models and scalers...
+2025-06-26 09:59:16,115 - __main__ - INFO - Feature scaler loaded successfully
+2025-06-26 09:59:16,115 - __main__ - INFO - Target scaler loaded successfully
+2025-06-26 09:59:16,115 - __main__ - ERROR - Failed to load feature list: [Errno 2] No such file or directory: 'models/feature_list.pkl'
+2025-06-26 09:59:16,293 - __main__ - INFO - Random Forest model loaded successfully
+2025-06-26 09:59:16,293 - __main__ - WARNING - Failed to load Linear Regression model: [Errno 2] No such file or directory: 'models/linear_regression_model.pkl'
+2025-06-26 09:59:16,293 - __main__ - WARNING - Failed to load LSTM model: File not found: filepath=models/lstm_model.keras. Please ensure the file is an accessible `.keras` zip file.
+2025-06-26 09:59:16,298 - __main__ - INFO - Loaded historical data ending at 2025-05-22 00:00:00
+2025-06-26 09:59:16,317 - __main__ - INFO - Seasonal patterns extracted successfully
+2025-06-26 09:59:16,329 - __main__ - INFO - ==================================================
+2025-06-26 09:59:16,329 - __main__ - INFO - AQI PREDICTION SERVICE STARTING
+2025-06-26 09:59:16,329 - __main__ - INFO - ==================================================
+2025-06-26 09:59:16,329 - __main__ - INFO - Available models: ['random_forest']
+2025-06-26 09:59:16,331 - __main__ - INFO - Best model: random_forest
+2025-06-26 09:59:16,331 - __main__ - INFO - Feature scaler loaded: True
+2025-06-26 09:59:16,331 - __main__ - INFO - Target scaler loaded: True
+2025-06-26 09:59:16,331 - __main__ - INFO - Historical data loaded: True
+2025-06-26 09:59:16,331 - __main__ - INFO - Feature columns: 0
+2025-06-26 09:59:16,331 - __main__ - INFO - ==================================================
+2025-06-26 09:59:16,337 - werkzeug - WARNING -  * Debugger is active!
+2025-06-26 09:59:16,345 - werkzeug - INFO -  * Debugger PIN: 495-110-166
+2025-06-26 10:06:40,427 - __main__ - INFO - Loading models and scalers...
+2025-06-26 10:06:40,427 - __main__ - INFO - Feature scaler loaded successfully
+2025-06-26 10:06:40,427 - __main__ - INFO - Target scaler loaded successfully
+2025-06-26 10:06:40,441 - __main__ - ERROR - Failed to load feature list: [Errno 2] No such file or directory: 'models/feature_list.pkl'
+2025-06-26 10:06:40,594 - __main__ - INFO - Random Forest model loaded successfully
+2025-06-26 10:06:40,594 - __main__ - WARNING - Failed to load Linear Regression model: [Errno 2] No such file or directory: 'models/linear_regression_model.pkl'
+2025-06-26 10:06:40,984 - __main__ - INFO - LSTM model loaded successfully
+2025-06-26 10:06:40,998 - __main__ - INFO - Loaded historical data ending at 2025-05-22 00:00:00
+2025-06-26 10:06:41,023 - __main__ - INFO - Seasonal patterns extracted successfully
+2025-06-26 10:06:41,023 - __main__ - INFO - ==================================================
+2025-06-26 10:06:41,023 - __main__ - INFO - AQI PREDICTION SERVICE STARTING
+2025-06-26 10:06:41,023 - __main__ - INFO - ==================================================
+2025-06-26 10:06:41,023 - __main__ - INFO - Available models: ['random_forest', 'lstm']
+2025-06-26 10:06:41,023 - __main__ - INFO - Best model: lstm
+2025-06-26 10:06:41,023 - __main__ - INFO - Feature scaler loaded: True
+2025-06-26 10:06:41,023 - __main__ - INFO - Target scaler loaded: True
+2025-06-26 10:06:41,023 - __main__ - INFO - Historical data loaded: True
+2025-06-26 10:06:41,023 - __main__ - INFO - Feature columns: 0
+2025-06-26 10:06:41,023 - __main__ - INFO - ==================================================
+2025-06-26 10:06:41,052 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-06-26 10:06:41,059 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-06-26 10:06:41,068 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-06-26 10:06:46,318 - __main__ - INFO - Loading models and scalers...
+2025-06-26 10:06:46,335 - __main__ - INFO - Feature scaler loaded successfully
+2025-06-26 10:06:46,338 - __main__ - INFO - Target scaler loaded successfully
+2025-06-26 10:06:46,346 - __main__ - ERROR - Failed to load feature list: [Errno 2] No such file or directory: 'models/feature_list.pkl'
+2025-06-26 10:06:46,510 - __main__ - INFO - Random Forest model loaded successfully
+2025-06-26 10:06:46,510 - __main__ - WARNING - Failed to load Linear Regression model: [Errno 2] No such file or directory: 'models/linear_regression_model.pkl'
+2025-06-26 10:06:46,787 - __main__ - INFO - LSTM model loaded successfully
+2025-06-26 10:06:46,792 - __main__ - INFO - Loaded historical data ending at 2025-05-22 00:00:00
+2025-06-26 10:06:46,810 - __main__ - INFO - Seasonal patterns extracted successfully
+2025-06-26 10:06:46,823 - __main__ - INFO - ==================================================
+2025-06-26 10:06:46,823 - __main__ - INFO - AQI PREDICTION SERVICE STARTING
+2025-06-26 10:06:46,823 - __main__ - INFO - ==================================================
+2025-06-26 10:06:46,823 - __main__ - INFO - Available models: ['random_forest', 'lstm']
+2025-06-26 10:06:46,823 - __main__ - INFO - Best model: lstm
+2025-06-26 10:06:46,824 - __main__ - INFO - Feature scaler loaded: True
+2025-06-26 10:06:46,824 - __main__ - INFO - Target scaler loaded: True
+2025-06-26 10:06:46,824 - __main__ - INFO - Historical data loaded: True
+2025-06-26 10:06:46,824 - __main__ - INFO - Feature columns: 0
+2025-06-26 10:06:46,824 - __main__ - INFO - ==================================================
+2025-06-26 10:06:46,836 - werkzeug - WARNING -  * Debugger is active!
+2025-06-26 10:06:46,838 - werkzeug - INFO -  * Debugger PIN: 495-110-166
+2025-06-26 10:14:08,064 - werkzeug - INFO -  * Detected change in 'c:\\Users\\THAMEEM\\Desktop\\AQI PROJECT\\app.py', reloading
+2025-06-26 10:14:08,072 - werkzeug - INFO -  * Detected change in 'c:\\Users\\THAMEEM\\Desktop\\AQI PROJECT\\app.py', reloading
+2025-06-26 10:14:10,949 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-06-26 10:14:23,166 - __main__ - INFO - Loading models and scalers...
+2025-06-26 10:14:23,183 - __main__ - INFO - Feature scaler loaded successfully
+2025-06-26 10:14:23,183 - __main__ - INFO - Target scaler loaded successfully
+2025-06-26 10:14:23,183 - __main__ - ERROR - Failed to load feature list: [Errno 2] No such file or directory: 'models/feature_list.pkl'
+2025-06-26 10:14:23,335 - __main__ - INFO - Random Forest model loaded successfully
+2025-06-26 10:14:23,352 - __main__ - INFO - Gradient Boosting model loaded successfully
+2025-06-26 10:14:23,375 - __main__ - INFO - Extra Trees model loaded successfully
+2025-06-26 10:14:23,526 - __main__ - INFO - Xgboost model loaded successfully
+2025-06-26 10:14:23,531 - __main__ - INFO - Hist Gradient Boosting model loaded successfully
+2025-06-26 10:14:23,531 - __main__ - WARNING - Failed to load linear regression model: [Errno 2] No such file or directory: 'models/linear_regression_model.pkl'
+2025-06-26 10:14:23,531 - __main__ - WARNING - Failed to load Linear Regression model: [Errno 2] No such file or directory: 'models/linear_regression_model.pkl'
+2025-06-26 10:14:23,809 - __main__ - INFO - LSTM model loaded successfully
+2025-06-26 10:14:23,825 - __main__ - INFO - Loaded historical data ending at 2025-05-22 00:00:00
+2025-06-26 10:14:23,848 - __main__ - INFO - Seasonal patterns extracted successfully
+2025-06-26 10:14:23,848 - __main__ - INFO - ==================================================
+2025-06-26 10:14:23,850 - __main__ - INFO - AQI PREDICTION SERVICE STARTING
+2025-06-26 10:14:23,850 - __main__ - INFO - ==================================================
+2025-06-26 10:14:23,850 - __main__ - INFO - Available models: ['random_forest', 'gradient_boosting', 'extra_trees', 'xgboost', 'hist_gradient_boosting', 'lstm']
+2025-06-26 10:14:23,850 - __main__ - INFO - Best model: lstm
+2025-06-26 10:14:23,850 - __main__ - INFO - Feature scaler loaded: True
+2025-06-26 10:14:23,850 - __main__ - INFO - Target scaler loaded: True
+2025-06-26 10:14:23,850 - __main__ - INFO - Historical data loaded: True
+2025-06-26 10:14:23,850 - __main__ - INFO - Feature columns: 0
+2025-06-26 10:14:23,850 - __main__ - INFO - ==================================================
+2025-06-26 10:14:23,874 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-06-26 10:14:23,875 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-06-26 10:14:23,880 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-06-26 10:14:29,352 - __main__ - INFO - Loading models and scalers...
+2025-06-26 10:14:29,369 - __main__ - INFO - Feature scaler loaded successfully
+2025-06-26 10:14:29,369 - __main__ - INFO - Target scaler loaded successfully
+2025-06-26 10:14:29,369 - __main__ - ERROR - Failed to load feature list: [Errno 2] No such file or directory: 'models/feature_list.pkl'
+2025-06-26 10:14:29,569 - __main__ - INFO - Random Forest model loaded successfully
+2025-06-26 10:14:29,579 - __main__ - INFO - Gradient Boosting model loaded successfully
+2025-06-26 10:14:29,629 - __main__ - INFO - Extra Trees model loaded successfully
+2025-06-26 10:14:29,874 - __main__ - INFO - Xgboost model loaded successfully
+2025-06-26 10:14:29,886 - __main__ - INFO - Hist Gradient Boosting model loaded successfully
+2025-06-26 10:14:29,887 - __main__ - WARNING - Failed to load linear regression model: [Errno 2] No such file or directory: 'models/linear_regression_model.pkl'
+2025-06-26 10:14:29,887 - __main__ - WARNING - Failed to load Linear Regression model: [Errno 2] No such file or directory: 'models/linear_regression_model.pkl'
+2025-06-26 10:14:30,191 - __main__ - INFO - LSTM model loaded successfully
+2025-06-26 10:14:30,201 - __main__ - INFO - Loaded historical data ending at 2025-05-22 00:00:00
+2025-06-26 10:14:30,224 - __main__ - INFO - Seasonal patterns extracted successfully
+2025-06-26 10:14:30,227 - __main__ - INFO - ==================================================
+2025-06-26 10:14:30,227 - __main__ - INFO - AQI PREDICTION SERVICE STARTING
+2025-06-26 10:14:30,227 - __main__ - INFO - ==================================================
+2025-06-26 10:14:30,227 - __main__ - INFO - Available models: ['random_forest', 'gradient_boosting', 'extra_trees', 'xgboost', 'hist_gradient_boosting', 'lstm']
+2025-06-26 10:14:30,227 - __main__ - INFO - Best model: lstm
+2025-06-26 10:14:30,228 - __main__ - INFO - Feature scaler loaded: True
+2025-06-26 10:14:30,228 - __main__ - INFO - Target scaler loaded: True
+2025-06-26 10:14:30,228 - __main__ - INFO - Historical data loaded: True
+2025-06-26 10:14:30,228 - __main__ - INFO - Feature columns: 0
+2025-06-26 10:14:30,228 - __main__ - INFO - ==================================================
+2025-06-26 10:14:30,240 - werkzeug - WARNING -  * Debugger is active!
+2025-06-26 10:14:30,241 - werkzeug - INFO -  * Debugger PIN: 495-110-166
+2025-06-26 10:16:05,633 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 10:16:05] "GET / HTTP/1.1" 200 -
+2025-06-26 10:16:06,278 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 10:16:06] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-06-26 10:16:11,387 - __main__ - ERROR - Error in LSTM prediction: at least one array or dtype is required
+2025-06-26 10:16:11,397 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 10:16:11] "POST /predict HTTP/1.1" 200 -
+2025-06-26 10:16:11,978 - werkzeug - INFO -  * Detected change in 'C:\\Users\\THAMEEM\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\sklearn\\utils\\validation.py', reloading
+2025-06-26 10:16:14,088 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-06-26 10:16:19,472 - __main__ - INFO - Loading models and scalers...
+2025-06-26 10:16:19,478 - __main__ - INFO - Feature scaler loaded successfully
+2025-06-26 10:16:19,486 - __main__ - INFO - Target scaler loaded successfully
+2025-06-26 10:16:19,486 - __main__ - ERROR - Failed to load feature list: [Errno 2] No such file or directory: 'models/feature_list.pkl'
+2025-06-26 10:16:19,660 - __main__ - INFO - Random Forest model loaded successfully
+2025-06-26 10:16:19,660 - __main__ - INFO - Gradient Boosting model loaded successfully
+2025-06-26 10:16:19,689 - __main__ - INFO - Extra Trees model loaded successfully
+2025-06-26 10:16:19,850 - __main__ - INFO - Xgboost model loaded successfully
+2025-06-26 10:16:19,853 - __main__ - INFO - Hist Gradient Boosting model loaded successfully
+2025-06-26 10:16:19,853 - __main__ - WARNING - Failed to load linear regression model: [Errno 2] No such file or directory: 'models/linear_regression_model.pkl'
+2025-06-26 10:16:19,853 - __main__ - WARNING - Failed to load Linear Regression model: [Errno 2] No such file or directory: 'models/linear_regression_model.pkl'
+2025-06-26 10:16:20,153 - __main__ - INFO - LSTM model loaded successfully
+2025-06-26 10:16:20,166 - __main__ - INFO - Loaded historical data ending at 2025-05-22 00:00:00
+2025-06-26 10:16:20,183 - __main__ - INFO - Seasonal patterns extracted successfully
+2025-06-26 10:16:20,183 - __main__ - INFO - ==================================================
+2025-06-26 10:16:20,192 - __main__ - INFO - AQI PREDICTION SERVICE STARTING
+2025-06-26 10:16:20,192 - __main__ - INFO - ==================================================
+2025-06-26 10:16:20,192 - __main__ - INFO - Available models: ['random_forest', 'gradient_boosting', 'extra_trees', 'xgboost', 'hist_gradient_boosting', 'lstm']
+2025-06-26 10:16:20,192 - __main__ - INFO - Best model: lstm
+2025-06-26 10:16:20,192 - __main__ - INFO - Feature scaler loaded: True
+2025-06-26 10:16:20,192 - __main__ - INFO - Target scaler loaded: True
+2025-06-26 10:16:20,192 - __main__ - INFO - Historical data loaded: True
+2025-06-26 10:16:20,192 - __main__ - INFO - Feature columns: 0
+2025-06-26 10:16:20,192 - __main__ - INFO - ==================================================
+2025-06-26 10:16:20,205 - werkzeug - WARNING -  * Debugger is active!
+2025-06-26 10:16:20,208 - werkzeug - INFO -  * Debugger PIN: 495-110-166
+2025-06-26 10:16:20,254 - __main__ - ERROR - Error in LSTM prediction: at least one array or dtype is required
+2025-06-26 10:16:20,254 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 10:16:20] "POST /predict HTTP/1.1" 200 -
+2025-06-26 10:16:27,191 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 10:16:27] "[36mGET /static/images/asthma.png HTTP/1.1[0m" 304 -
+2025-06-26 10:16:29,465 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 10:16:29] "[36mGET /static/images/heart.png HTTP/1.1[0m" 304 -
+2025-06-26 10:16:30,462 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 10:16:30] "[36mGET /static/images/allergies.png HTTP/1.1[0m" 304 -
+2025-06-26 10:16:31,454 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 10:16:31] "[36mGET /static/images/sinus.png HTTP/1.1[0m" 304 -
+2025-06-26 10:16:33,201 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 10:16:33] "[36mGET /static/images/copd.png HTTP/1.1[0m" 304 -
+2025-06-26 10:16:34,256 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 10:16:34] "[36mGET /static/images/coldflu.png HTTP/1.1[0m" 304 -
+2025-06-26 10:20:21,729 - werkzeug - INFO -  * Detected change in 'c:\\Users\\THAMEEM\\Desktop\\AQI PROJECT\\train_aqi_models.py', reloading
+2025-06-26 10:20:21,757 - werkzeug - INFO -  * Detected change in 'c:\\Users\\THAMEEM\\Desktop\\AQI PROJECT\\train_aqi_models.py', reloading
+2025-06-26 10:20:21,757 - werkzeug - INFO -  * Detected change in 'c:\\Users\\THAMEEM\\Desktop\\AQI PROJECT\\train_aqi_models.py', reloading
+2025-06-26 10:23:20,827 - __main__ - INFO - Loading models and scalers...
+2025-06-26 10:23:20,846 - __main__ - INFO - Feature scaler loaded successfully
+2025-06-26 10:23:20,846 - __main__ - INFO - Target scaler loaded successfully
+2025-06-26 10:23:20,846 - __main__ - INFO - Feature list loaded: 146 features
+2025-06-26 10:23:21,027 - __main__ - INFO - Random Forest model loaded successfully
+2025-06-26 10:23:21,037 - __main__ - INFO - Gradient Boosting model loaded successfully
+2025-06-26 10:23:21,059 - __main__ - INFO - Extra Trees model loaded successfully
+2025-06-26 10:23:21,199 - __main__ - INFO - Xgboost model loaded successfully
+2025-06-26 10:23:21,199 - __main__ - INFO - Hist Gradient Boosting model loaded successfully
+2025-06-26 10:23:21,199 - __main__ - WARNING - Failed to load linear regression model: [Errno 2] No such file or directory: 'models/linear_regression_model.pkl'
+2025-06-26 10:23:21,199 - __main__ - WARNING - Failed to load Linear Regression model: [Errno 2] No such file or directory: 'models/linear_regression_model.pkl'
+2025-06-26 10:23:21,482 - __main__ - INFO - LSTM model loaded successfully
+2025-06-26 10:23:21,482 - __main__ - INFO - Loaded historical data ending at 2025-05-22 00:00:00
+2025-06-26 10:23:21,513 - __main__ - INFO - Seasonal patterns extracted successfully
+2025-06-26 10:23:21,513 - __main__ - INFO - ==================================================
+2025-06-26 10:23:21,515 - __main__ - INFO - AQI PREDICTION SERVICE STARTING
+2025-06-26 10:23:21,515 - __main__ - INFO - ==================================================
+2025-06-26 10:23:21,515 - __main__ - INFO - Available models: ['random_forest', 'gradient_boosting', 'extra_trees', 'xgboost', 'hist_gradient_boosting', 'lstm']
+2025-06-26 10:23:21,515 - __main__ - INFO - Best model: lstm
+2025-06-26 10:23:21,515 - __main__ - INFO - Feature scaler loaded: True
+2025-06-26 10:23:21,515 - __main__ - INFO - Target scaler loaded: True
+2025-06-26 10:23:21,515 - __main__ - INFO - Historical data loaded: True
+2025-06-26 10:23:21,516 - __main__ - INFO - Feature columns: 146
+2025-06-26 10:23:21,516 - __main__ - INFO - ==================================================
+2025-06-26 10:23:21,532 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-06-26 10:23:21,532 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-06-26 10:23:21,546 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-06-26 10:23:26,792 - __main__ - INFO - Loading models and scalers...
+2025-06-26 10:23:26,810 - __main__ - INFO - Feature scaler loaded successfully
+2025-06-26 10:23:26,810 - __main__ - INFO - Target scaler loaded successfully
+2025-06-26 10:23:26,811 - __main__ - INFO - Feature list loaded: 146 features
+2025-06-26 10:23:26,969 - __main__ - INFO - Random Forest model loaded successfully
+2025-06-26 10:23:26,969 - __main__ - INFO - Gradient Boosting model loaded successfully
+2025-06-26 10:23:27,000 - __main__ - INFO - Extra Trees model loaded successfully
+2025-06-26 10:23:27,154 - __main__ - INFO - Xgboost model loaded successfully
+2025-06-26 10:23:27,160 - __main__ - INFO - Hist Gradient Boosting model loaded successfully
+2025-06-26 10:23:27,160 - __main__ - WARNING - Failed to load linear regression model: [Errno 2] No such file or directory: 'models/linear_regression_model.pkl'
+2025-06-26 10:23:27,160 - __main__ - WARNING - Failed to load Linear Regression model: [Errno 2] No such file or directory: 'models/linear_regression_model.pkl'
+2025-06-26 10:23:27,463 - __main__ - INFO - LSTM model loaded successfully
+2025-06-26 10:23:27,472 - __main__ - INFO - Loaded historical data ending at 2025-05-22 00:00:00
+2025-06-26 10:23:27,494 - __main__ - INFO - Seasonal patterns extracted successfully
+2025-06-26 10:23:27,497 - __main__ - INFO - ==================================================
+2025-06-26 10:23:27,497 - __main__ - INFO - AQI PREDICTION SERVICE STARTING
+2025-06-26 10:23:27,497 - __main__ - INFO - ==================================================
+2025-06-26 10:23:27,497 - __main__ - INFO - Available models: ['random_forest', 'gradient_boosting', 'extra_trees', 'xgboost', 'hist_gradient_boosting', 'lstm']
+2025-06-26 10:23:27,497 - __main__ - INFO - Best model: lstm
+2025-06-26 10:23:27,498 - __main__ - INFO - Feature scaler loaded: True
+2025-06-26 10:23:27,498 - __main__ - INFO - Target scaler loaded: True
+2025-06-26 10:23:27,498 - __main__ - INFO - Historical data loaded: True
+2025-06-26 10:23:27,498 - __main__ - INFO - Feature columns: 146
+2025-06-26 10:23:27,498 - __main__ - INFO - ==================================================
+2025-06-26 10:23:27,511 - werkzeug - WARNING -  * Debugger is active!
+2025-06-26 10:23:27,514 - werkzeug - INFO -  * Debugger PIN: 495-110-166
+2025-06-26 10:25:24,946 - werkzeug - INFO -  * Detected change in 'c:\\Users\\THAMEEM\\Desktop\\AQI PROJECT\\app.py', reloading
+2025-06-26 10:25:24,946 - werkzeug - INFO -  * Detected change in 'c:\\Users\\THAMEEM\\Desktop\\AQI PROJECT\\app.py', reloading
+2025-06-26 10:25:24,946 - werkzeug - INFO -  * Detected change in 'c:\\Users\\THAMEEM\\Desktop\\AQI PROJECT\\app.py', reloading
+2025-06-26 10:25:36,392 - __main__ - INFO - Loading models and scalers...
+2025-06-26 10:25:36,408 - __main__ - INFO - Feature scaler loaded successfully
+2025-06-26 10:25:36,408 - __main__ - INFO - Target scaler loaded successfully
+2025-06-26 10:25:36,408 - __main__ - INFO - Feature list loaded: 146 features
+2025-06-26 10:25:36,566 - __main__ - INFO - Random Forest model loaded successfully
+2025-06-26 10:25:36,576 - __main__ - INFO - Gradient Boosting model loaded successfully
+2025-06-26 10:25:36,593 - __main__ - INFO - Extra Trees model loaded successfully
+2025-06-26 10:25:36,740 - __main__ - INFO - Xgboost model loaded successfully
+2025-06-26 10:25:36,749 - __main__ - INFO - Hist Gradient Boosting model loaded successfully
+2025-06-26 10:25:36,750 - __main__ - WARNING - Failed to load linear regression model: [Errno 2] No such file or directory: 'models/linear_regression_model.pkl'
+2025-06-26 10:25:36,750 - __main__ - WARNING - Failed to load Linear Regression model: [Errno 2] No such file or directory: 'models/linear_regression_model.pkl'
+2025-06-26 10:25:37,035 - __main__ - INFO - LSTM model loaded successfully
+2025-06-26 10:25:37,043 - __main__ - INFO - Loaded historical data ending at 2025-05-22 00:00:00
+2025-06-26 10:25:37,069 - __main__ - INFO - Seasonal patterns extracted successfully
+2025-06-26 10:25:37,069 - __main__ - INFO - ==================================================
+2025-06-26 10:25:37,071 - __main__ - INFO - AQI PREDICTION SERVICE STARTING
+2025-06-26 10:25:37,071 - __main__ - INFO - ==================================================
+2025-06-26 10:25:37,071 - __main__ - INFO - Available models: ['random_forest', 'gradient_boosting', 'extra_trees', 'xgboost', 'hist_gradient_boosting', 'lstm']
+2025-06-26 10:25:37,071 - __main__ - INFO - Best model: extra_trees
+2025-06-26 10:25:37,071 - __main__ - INFO - Feature scaler loaded: True
+2025-06-26 10:25:37,071 - __main__ - INFO - Target scaler loaded: True
+2025-06-26 10:25:37,073 - __main__ - INFO - Historical data loaded: True
+2025-06-26 10:25:37,073 - __main__ - INFO - Feature columns: 146
+2025-06-26 10:25:37,073 - __main__ - INFO - ==================================================
+2025-06-26 10:25:37,093 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-06-26 10:25:37,093 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-06-26 10:25:37,100 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-06-26 10:25:42,340 - __main__ - INFO - Loading models and scalers...
+2025-06-26 10:25:42,361 - __main__ - INFO - Feature scaler loaded successfully
+2025-06-26 10:25:42,362 - __main__ - INFO - Target scaler loaded successfully
+2025-06-26 10:25:42,362 - __main__ - INFO - Feature list loaded: 146 features
+2025-06-26 10:25:42,596 - __main__ - INFO - Random Forest model loaded successfully
+2025-06-26 10:25:42,604 - __main__ - INFO - Gradient Boosting model loaded successfully
+2025-06-26 10:25:42,621 - __main__ - INFO - Extra Trees model loaded successfully
+2025-06-26 10:25:42,779 - __main__ - INFO - Xgboost model loaded successfully
+2025-06-26 10:25:42,783 - __main__ - INFO - Hist Gradient Boosting model loaded successfully
+2025-06-26 10:25:42,783 - __main__ - WARNING - Failed to load linear regression model: [Errno 2] No such file or directory: 'models/linear_regression_model.pkl'
+2025-06-26 10:25:42,784 - __main__ - WARNING - Failed to load Linear Regression model: [Errno 2] No such file or directory: 'models/linear_regression_model.pkl'
+2025-06-26 10:25:43,093 - __main__ - INFO - LSTM model loaded successfully
+2025-06-26 10:25:43,102 - __main__ - INFO - Loaded historical data ending at 2025-05-22 00:00:00
+2025-06-26 10:25:43,122 - __main__ - INFO - Seasonal patterns extracted successfully
+2025-06-26 10:25:43,123 - __main__ - INFO - ==================================================
+2025-06-26 10:25:43,123 - __main__ - INFO - AQI PREDICTION SERVICE STARTING
+2025-06-26 10:25:43,123 - __main__ - INFO - ==================================================
+2025-06-26 10:25:43,123 - __main__ - INFO - Available models: ['random_forest', 'gradient_boosting', 'extra_trees', 'xgboost', 'hist_gradient_boosting', 'lstm']
+2025-06-26 10:25:43,123 - __main__ - INFO - Best model: extra_trees
+2025-06-26 10:25:43,123 - __main__ - INFO - Feature scaler loaded: True
+2025-06-26 10:25:43,123 - __main__ - INFO - Target scaler loaded: True
+2025-06-26 10:25:43,123 - __main__ - INFO - Historical data loaded: True
+2025-06-26 10:25:43,123 - __main__ - INFO - Feature columns: 146
+2025-06-26 10:25:43,125 - __main__ - INFO - ==================================================
+2025-06-26 10:25:43,136 - werkzeug - WARNING -  * Debugger is active!
+2025-06-26 10:25:43,138 - werkzeug - INFO -  * Debugger PIN: 495-110-166
+2025-06-26 10:25:53,486 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 10:25:53] "GET / HTTP/1.1" 200 -
+2025-06-26 10:25:54,060 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 10:25:54] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-06-26 10:25:58,031 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 10:25:58] "POST /predict HTTP/1.1" 200 -
+2025-06-26 10:26:03,475 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 10:26:03] "POST /predict HTTP/1.1" 200 -
+2025-06-26 10:26:05,302 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 10:26:05] "POST /predict HTTP/1.1" 200 -
+2025-06-26 10:26:06,264 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 10:26:06] "POST /predict HTTP/1.1" 200 -
+2025-06-26 10:26:07,253 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 10:26:07] "POST /predict HTTP/1.1" 200 -
+2025-06-26 10:26:08,090 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 10:26:08] "POST /predict HTTP/1.1" 200 -
+2025-06-26 10:26:08,909 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 10:26:08] "POST /predict HTTP/1.1" 200 -
+2025-06-26 10:26:10,207 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 10:26:10] "POST /predict HTTP/1.1" 200 -
+2025-06-26 10:26:11,078 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 10:26:11] "POST /predict HTTP/1.1" 200 -
+2025-06-26 10:26:16,939 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 10:26:16] "POST /predict HTTP/1.1" 200 -
+2025-06-26 10:26:17,790 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 10:26:17] "POST /predict HTTP/1.1" 200 -
+2025-06-26 10:26:28,772 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 10:26:28] "POST /predict HTTP/1.1" 200 -
+2025-06-26 10:26:42,579 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 10:26:42] "POST /predict HTTP/1.1" 200 -
+2025-06-26 10:26:54,401 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 10:26:54] "POST /predict HTTP/1.1" 200 -
+2025-06-26 10:35:29,192 - werkzeug - INFO -  * Detected change in 'C:\\Users\\THAMEEM\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\scipy\\_lib\\_util.py', reloading
+2025-06-26 10:35:29,449 - werkzeug - INFO -  * Detected change in 'C:\\Users\\THAMEEM\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\scipy\\stats\\_kde.py', reloading
+2025-06-26 10:35:29,484 - werkzeug - INFO -  * Detected change in 'C:\\Users\\THAMEEM\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\numpy\\_typing\\_char_codes.py', reloading
+2025-06-26 10:35:30,897 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-06-26 10:35:36,940 - __main__ - INFO - Loading models and scalers...
+2025-06-26 10:35:36,942 - __main__ - INFO - Feature scaler loaded successfully
+2025-06-26 10:35:36,942 - __main__ - INFO - Target scaler loaded successfully
+2025-06-26 10:35:36,954 - __main__ - INFO - Feature list loaded: 146 features
+2025-06-26 10:35:37,131 - __main__ - INFO - Random Forest model loaded successfully
+2025-06-26 10:35:37,134 - __main__ - INFO - Gradient Boosting model loaded successfully
+2025-06-26 10:35:37,217 - __main__ - INFO - Extra Trees model loaded successfully
+2025-06-26 10:35:37,362 - __main__ - INFO - Xgboost model loaded successfully
+2025-06-26 10:35:37,369 - __main__ - INFO - Hist Gradient Boosting model loaded successfully
+2025-06-26 10:35:37,369 - __main__ - WARNING - Failed to load linear regression model: [Errno 2] No such file or directory: 'models/linear_regression_model.pkl'
+2025-06-26 10:35:37,369 - __main__ - WARNING - Failed to load Linear Regression model: [Errno 2] No such file or directory: 'models/linear_regression_model.pkl'
+2025-06-26 10:35:37,670 - __main__ - INFO - LSTM model loaded successfully
+2025-06-26 10:35:37,680 - __main__ - INFO - Loaded historical data ending at 2025-05-22 00:00:00
+2025-06-26 10:35:37,698 - __main__ - INFO - Seasonal patterns extracted successfully
+2025-06-26 10:35:37,698 - __main__ - INFO - ==================================================
+2025-06-26 10:35:37,703 - __main__ - INFO - AQI PREDICTION SERVICE STARTING
+2025-06-26 10:35:37,703 - __main__ - INFO - ==================================================
+2025-06-26 10:35:37,703 - __main__ - INFO - Available models: ['random_forest', 'gradient_boosting', 'extra_trees', 'xgboost', 'hist_gradient_boosting', 'lstm']
+2025-06-26 10:35:37,703 - __main__ - INFO - Best model: extra_trees
+2025-06-26 10:35:37,703 - __main__ - INFO - Feature scaler loaded: True
+2025-06-26 10:35:37,705 - __main__ - INFO - Target scaler loaded: True
+2025-06-26 10:35:37,705 - __main__ - INFO - Historical data loaded: True
+2025-06-26 10:35:37,705 - __main__ - INFO - Feature columns: 146
+2025-06-26 10:35:37,706 - __main__ - INFO - ==================================================
+2025-06-26 10:35:37,712 - werkzeug - WARNING -  * Debugger is active!
+2025-06-26 10:35:37,720 - werkzeug - INFO -  * Debugger PIN: 495-110-166
+2025-06-26 10:36:00,430 - werkzeug - INFO -  * Detected change in 'C:\\Users\\THAMEEM\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\pandas\\core\\frame.py', reloading
+2025-06-26 10:36:02,369 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-06-26 10:36:08,758 - __main__ - INFO - Loading models and scalers...
+2025-06-26 10:36:08,773 - __main__ - INFO - Feature scaler loaded successfully
+2025-06-26 10:36:08,774 - __main__ - INFO - Target scaler loaded successfully
+2025-06-26 10:36:08,774 - __main__ - INFO - Feature list loaded: 146 features
+2025-06-26 10:36:08,950 - __main__ - INFO - Random Forest model loaded successfully
+2025-06-26 10:36:08,950 - __main__ - INFO - Gradient Boosting model loaded successfully
+2025-06-26 10:36:08,989 - __main__ - INFO - Extra Trees model loaded successfully
+2025-06-26 10:36:09,255 - __main__ - INFO - Xgboost model loaded successfully
+2025-06-26 10:36:09,263 - __main__ - INFO - Hist Gradient Boosting model loaded successfully
+2025-06-26 10:36:09,265 - __main__ - WARNING - Failed to load linear regression model: [Errno 2] No such file or directory: 'models/linear_regression_model.pkl'
+2025-06-26 10:36:09,266 - __main__ - WARNING - Failed to load Linear Regression model: [Errno 2] No such file or directory: 'models/linear_regression_model.pkl'
+2025-06-26 10:36:09,621 - __main__ - INFO - LSTM model loaded successfully
+2025-06-26 10:36:09,634 - __main__ - INFO - Loaded historical data ending at 2025-05-22 00:00:00
+2025-06-26 10:36:09,657 - __main__ - INFO - Seasonal patterns extracted successfully
+2025-06-26 10:36:09,658 - __main__ - INFO - ==================================================
+2025-06-26 10:36:09,658 - __main__ - INFO - AQI PREDICTION SERVICE STARTING
+2025-06-26 10:36:09,658 - __main__ - INFO - ==================================================
+2025-06-26 10:36:09,658 - __main__ - INFO - Available models: ['random_forest', 'gradient_boosting', 'extra_trees', 'xgboost', 'hist_gradient_boosting', 'lstm']
+2025-06-26 10:36:09,660 - __main__ - INFO - Best model: extra_trees
+2025-06-26 10:36:09,660 - __main__ - INFO - Feature scaler loaded: True
+2025-06-26 10:36:09,660 - __main__ - INFO - Target scaler loaded: True
+2025-06-26 10:36:09,660 - __main__ - INFO - Historical data loaded: True
+2025-06-26 10:36:09,660 - __main__ - INFO - Feature columns: 146
+2025-06-26 10:36:09,660 - __main__ - INFO - ==================================================
+2025-06-26 10:36:09,672 - werkzeug - WARNING -  * Debugger is active!
+2025-06-26 10:36:09,675 - werkzeug - INFO -  * Debugger PIN: 495-110-166
+2025-06-26 10:44:48,330 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 10:44:48] "[36mGET /static/images/asthma.png HTTP/1.1[0m" 304 -
+2025-06-26 10:46:40,326 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 10:46:40] "POST /predict HTTP/1.1" 200 -
+2025-06-26 10:46:42,765 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 10:46:42] "POST /predict HTTP/1.1" 200 -
+2025-06-26 10:52:25,799 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 10:52:25] "POST /predict HTTP/1.1" 200 -
+2025-06-26 10:53:44,845 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 10:53:44] "POST /predict HTTP/1.1" 200 -
+2025-06-26 10:54:38,374 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 10:54:38] "[36mGET /static/images/heart.png HTTP/1.1[0m" 304 -
+2025-06-26 10:54:42,431 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 10:54:42] "[36mGET /static/images/allergies.png HTTP/1.1[0m" 304 -
+2025-06-26 10:54:43,567 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 10:54:43] "[36mGET /static/images/sinus.png HTTP/1.1[0m" 304 -
+2025-06-26 10:54:44,692 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 10:54:44] "[36mGET /static/images/coldflu.png HTTP/1.1[0m" 304 -
+2025-06-26 10:54:45,699 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 10:54:45] "[36mGET /static/images/copd.png HTTP/1.1[0m" 304 -
+2025-06-26 11:06:14,047 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 11:06:14] "POST /predict HTTP/1.1" 200 -
+2025-06-26 11:06:15,015 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 11:06:15] "POST /predict HTTP/1.1" 200 -
+2025-06-26 11:06:15,592 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 11:06:15] "POST /predict HTTP/1.1" 200 -
+2025-06-26 11:06:16,296 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 11:06:16] "POST /predict HTTP/1.1" 200 -
+2025-06-26 11:06:16,910 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 11:06:16] "POST /predict HTTP/1.1" 200 -
+2025-06-26 11:06:17,625 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 11:06:17] "POST /predict HTTP/1.1" 200 -
+2025-06-26 11:06:18,269 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 11:06:18] "POST /predict HTTP/1.1" 200 -
+2025-06-26 11:06:18,923 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 11:06:18] "POST /predict HTTP/1.1" 200 -
+2025-06-26 11:06:19,683 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 11:06:19] "POST /predict HTTP/1.1" 200 -
+2025-06-26 11:06:20,627 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 11:06:20] "POST /predict HTTP/1.1" 200 -
+2025-06-26 11:06:21,433 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 11:06:21] "POST /predict HTTP/1.1" 200 -
+2025-06-26 11:06:22,247 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 11:06:22] "POST /predict HTTP/1.1" 200 -
+2025-06-26 11:06:23,281 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 11:06:23] "POST /predict HTTP/1.1" 200 -
+2025-06-26 11:06:24,262 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 11:06:24] "POST /predict HTTP/1.1" 200 -
+2025-06-26 11:06:26,161 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 11:06:26] "POST /predict HTTP/1.1" 200 -
+2025-06-26 11:21:09,844 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 11:21:09] "[36mGET /static/images/heart.png HTTP/1.1[0m" 304 -
+2025-06-26 11:21:10,812 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 11:21:10] "[36mGET /static/images/allergies.png HTTP/1.1[0m" 304 -
+2025-06-26 11:24:07,656 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 11:24:07] "[36mGET /static/images/heart.png HTTP/1.1[0m" 304 -
+2025-06-26 11:24:44,410 - werkzeug - INFO -  * Detected change in 'C:\\Users\\THAMEEM\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\pandas\\__init__.py', reloading
+2025-06-26 11:24:47,532 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-06-26 11:24:58,244 - __main__ - INFO - Loading models and scalers...
+2025-06-26 11:24:58,291 - __main__ - INFO - Feature scaler loaded successfully
+2025-06-26 11:24:58,291 - __main__ - INFO - Target scaler loaded successfully
+2025-06-26 11:24:58,291 - __main__ - INFO - Feature list loaded: 146 features
+2025-06-26 11:24:58,653 - __main__ - INFO - Random Forest model loaded successfully
+2025-06-26 11:24:58,668 - __main__ - INFO - Gradient Boosting model loaded successfully
+2025-06-26 11:24:58,715 - __main__ - INFO - Extra Trees model loaded successfully
+2025-06-26 11:24:59,072 - __main__ - INFO - Xgboost model loaded successfully
+2025-06-26 11:24:59,072 - __main__ - INFO - Hist Gradient Boosting model loaded successfully
+2025-06-26 11:24:59,072 - __main__ - WARNING - Failed to load linear regression model: [Errno 2] No such file or directory: 'models/linear_regression_model.pkl'
+2025-06-26 11:24:59,072 - __main__ - WARNING - Failed to load Linear Regression model: [Errno 2] No such file or directory: 'models/linear_regression_model.pkl'
+2025-06-26 11:24:59,550 - __main__ - INFO - LSTM model loaded successfully
+2025-06-26 11:24:59,564 - __main__ - INFO - Loaded historical data ending at 2025-05-22 00:00:00
+2025-06-26 11:24:59,605 - __main__ - INFO - Seasonal patterns extracted successfully
+2025-06-26 11:24:59,605 - __main__ - INFO - ==================================================
+2025-06-26 11:24:59,605 - __main__ - INFO - AQI PREDICTION SERVICE STARTING
+2025-06-26 11:24:59,605 - __main__ - INFO - ==================================================
+2025-06-26 11:24:59,605 - __main__ - INFO - Available models: ['random_forest', 'gradient_boosting', 'extra_trees', 'xgboost', 'hist_gradient_boosting', 'lstm']
+2025-06-26 11:24:59,605 - __main__ - INFO - Best model: extra_trees
+2025-06-26 11:24:59,605 - __main__ - INFO - Feature scaler loaded: True
+2025-06-26 11:24:59,605 - __main__ - INFO - Target scaler loaded: True
+2025-06-26 11:24:59,605 - __main__ - INFO - Historical data loaded: True
+2025-06-26 11:24:59,605 - __main__ - INFO - Feature columns: 146
+2025-06-26 11:24:59,605 - __main__ - INFO - ==================================================
+2025-06-26 11:24:59,655 - werkzeug - WARNING -  * Debugger is active!
+2025-06-26 11:24:59,655 - werkzeug - INFO -  * Debugger PIN: 495-110-166
+2025-06-26 11:25:04,053 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 11:25:04] "GET / HTTP/1.1" 200 -
+2025-06-26 11:25:04,107 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 11:25:04] "GET / HTTP/1.1" 200 -
+2025-06-26 11:25:04,270 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 11:25:04] "GET / HTTP/1.1" 200 -
+2025-06-26 11:41:42,819 - werkzeug - INFO -  * Detected change in 'c:\\Users\\THAMEEM\\Desktop\\AQI PROJECT\\app.py', reloading
+2025-06-26 11:41:44,673 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-06-26 11:41:53,373 - __main__ - INFO - Loading models and scalers...
+2025-06-26 11:41:53,391 - __main__ - INFO - Feature scaler loaded successfully
+2025-06-26 11:41:53,391 - __main__ - INFO - Target scaler loaded successfully
+2025-06-26 11:41:53,391 - __main__ - INFO - Feature list loaded: 146 features
+2025-06-26 11:41:53,631 - __main__ - INFO - Random Forest model loaded successfully
+2025-06-26 11:41:53,641 - __main__ - INFO - Gradient Boosting model loaded successfully
+2025-06-26 11:41:53,671 - __main__ - INFO - Extra Trees model loaded successfully
+2025-06-26 11:41:53,852 - __main__ - INFO - Xgboost model loaded successfully
+2025-06-26 11:41:53,852 - __main__ - INFO - Hist Gradient Boosting model loaded successfully
+2025-06-26 11:41:53,862 - __main__ - WARNING - Failed to load linear regression model: [Errno 2] No such file or directory: 'models/linear_regression_model.pkl'
+2025-06-26 11:41:53,862 - __main__ - WARNING - Failed to load Linear Regression model: [Errno 2] No such file or directory: 'models/linear_regression_model.pkl'
+2025-06-26 11:42:08,807 - __main__ - INFO - Loading models and scalers...
+2025-06-26 11:42:08,822 - __main__ - INFO - Feature scaler loaded successfully
+2025-06-26 11:42:08,822 - __main__ - INFO - Target scaler loaded successfully
+2025-06-26 11:42:08,822 - __main__ - INFO - Feature list loaded: 146 features
+2025-06-26 11:42:09,092 - __main__ - INFO - Random Forest model loaded successfully
+2025-06-26 11:42:09,092 - __main__ - INFO - Gradient Boosting model loaded successfully
+2025-06-26 11:42:09,134 - __main__ - INFO - Extra Trees model loaded successfully
+2025-06-26 11:42:09,336 - __main__ - INFO - Xgboost model loaded successfully
+2025-06-26 11:42:09,336 - __main__ - INFO - Hist Gradient Boosting model loaded successfully
+2025-06-26 11:42:09,336 - __main__ - WARNING - Failed to load linear regression model: [Errno 2] No such file or directory: 'models/linear_regression_model.pkl'
+2025-06-26 11:42:09,336 - __main__ - WARNING - Failed to load Linear Regression model: [Errno 2] No such file or directory: 'models/linear_regression_model.pkl'
+2025-06-26 11:42:09,751 - __main__ - INFO - LSTM model loaded successfully
+2025-06-26 11:42:09,766 - __main__ - INFO - Loaded historical data ending at 2025-05-22 00:00:00
+2025-06-26 11:42:09,841 - __main__ - INFO - Seasonal patterns extracted successfully
+2025-06-26 11:42:09,841 - __main__ - INFO - ==================================================
+2025-06-26 11:42:09,841 - __main__ - INFO - AQI PREDICTION SERVICE STARTING
+2025-06-26 11:42:09,841 - __main__ - INFO - ==================================================
+2025-06-26 11:42:09,841 - __main__ - INFO - Available models: ['random_forest', 'gradient_boosting', 'extra_trees', 'xgboost', 'hist_gradient_boosting', 'lstm']
+2025-06-26 11:42:09,841 - __main__ - INFO - Best model: extra_trees
+2025-06-26 11:42:09,841 - __main__ - INFO - Feature scaler loaded: True
+2025-06-26 11:42:09,841 - __main__ - INFO - Target scaler loaded: True
+2025-06-26 11:42:09,841 - __main__ - INFO - Historical data loaded: True
+2025-06-26 11:42:09,841 - __main__ - INFO - Feature columns: 146
+2025-06-26 11:42:09,841 - __main__ - INFO - ==================================================
+2025-06-26 11:42:09,906 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-06-26 11:42:09,906 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-06-26 11:42:09,915 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-06-26 11:42:19,023 - __main__ - INFO - Loading models and scalers...
+2025-06-26 11:42:19,050 - __main__ - INFO - Feature scaler loaded successfully
+2025-06-26 11:42:19,050 - __main__ - INFO - Target scaler loaded successfully
+2025-06-26 11:42:19,050 - __main__ - INFO - Feature list loaded: 146 features
+2025-06-26 11:42:19,319 - __main__ - INFO - Random Forest model loaded successfully
+2025-06-26 11:42:19,341 - __main__ - INFO - Gradient Boosting model loaded successfully
+2025-06-26 11:42:19,382 - __main__ - INFO - Extra Trees model loaded successfully
+2025-06-26 11:42:19,679 - __main__ - INFO - Xgboost model loaded successfully
+2025-06-26 11:42:19,679 - __main__ - INFO - Hist Gradient Boosting model loaded successfully
+2025-06-26 11:42:19,679 - __main__ - WARNING - Failed to load linear regression model: [Errno 2] No such file or directory: 'models/linear_regression_model.pkl'
+2025-06-26 11:42:19,679 - __main__ - WARNING - Failed to load Linear Regression model: [Errno 2] No such file or directory: 'models/linear_regression_model.pkl'
+2025-06-26 11:42:20,203 - __main__ - INFO - LSTM model loaded successfully
+2025-06-26 11:42:20,222 - __main__ - INFO - Loaded historical data ending at 2025-05-22 00:00:00
+2025-06-26 11:42:20,259 - __main__ - INFO - Seasonal patterns extracted successfully
+2025-06-26 11:42:20,259 - __main__ - INFO - ==================================================
+2025-06-26 11:42:20,259 - __main__ - INFO - AQI PREDICTION SERVICE STARTING
+2025-06-26 11:42:20,259 - __main__ - INFO - ==================================================
+2025-06-26 11:42:20,259 - __main__ - INFO - Available models: ['random_forest', 'gradient_boosting', 'extra_trees', 'xgboost', 'hist_gradient_boosting', 'lstm']
+2025-06-26 11:42:20,259 - __main__ - INFO - Best model: extra_trees
+2025-06-26 11:42:20,259 - __main__ - INFO - Feature scaler loaded: True
+2025-06-26 11:42:20,265 - __main__ - INFO - Target scaler loaded: True
+2025-06-26 11:42:20,265 - __main__ - INFO - Historical data loaded: True
+2025-06-26 11:42:20,265 - __main__ - INFO - Feature columns: 146
+2025-06-26 11:42:20,265 - __main__ - INFO - ==================================================
+2025-06-26 11:42:20,285 - werkzeug - WARNING -  * Debugger is active!
+2025-06-26 11:42:20,288 - werkzeug - INFO -  * Debugger PIN: 495-110-166
+2025-06-26 11:42:20,330 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 11:42:20] "GET / HTTP/1.1" 200 -
+2025-06-26 11:42:20,529 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 11:42:20] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-06-26 11:42:22,877 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 11:42:22] "POST /predict HTTP/1.1" 200 -
+2025-06-26 11:49:27,193 - werkzeug - INFO -  * Detected change in 'C:\\Users\\THAMEEM\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\sklearn\\linear_model\\__init__.py', reloading
+2025-06-26 11:49:29,038 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-06-26 11:49:37,606 - __main__ - INFO - Loading models and scalers...
+2025-06-26 11:49:37,639 - __main__ - INFO - Feature scaler loaded successfully
+2025-06-26 11:49:37,648 - __main__ - INFO - Target scaler loaded successfully
+2025-06-26 11:49:37,650 - __main__ - INFO - Feature list loaded: 146 features
+2025-06-26 11:49:37,919 - __main__ - INFO - Random Forest model loaded successfully
+2025-06-26 11:49:37,919 - __main__ - INFO - Gradient Boosting model loaded successfully
+2025-06-26 11:49:37,984 - __main__ - INFO - Extra Trees model loaded successfully
+2025-06-26 11:49:38,296 - __main__ - INFO - Xgboost model loaded successfully
+2025-06-26 11:49:38,312 - __main__ - INFO - Hist Gradient Boosting model loaded successfully
+2025-06-26 11:49:38,312 - __main__ - WARNING - Failed to load linear regression model: [Errno 2] No such file or directory: 'models/linear_regression_model.pkl'
+2025-06-26 11:49:38,312 - __main__ - WARNING - Failed to load Linear Regression model: [Errno 2] No such file or directory: 'models/linear_regression_model.pkl'
+2025-06-26 11:49:38,768 - __main__ - INFO - LSTM model loaded successfully
+2025-06-26 11:49:38,785 - __main__ - INFO - Loaded historical data ending at 2025-05-22 00:00:00
+2025-06-26 11:49:38,830 - __main__ - INFO - Seasonal patterns extracted successfully
+2025-06-26 11:49:38,830 - __main__ - INFO - ==================================================
+2025-06-26 11:49:38,830 - __main__ - INFO - AQI PREDICTION SERVICE STARTING
+2025-06-26 11:49:38,830 - __main__ - INFO - ==================================================
+2025-06-26 11:49:38,830 - __main__ - INFO - Available models: ['random_forest', 'gradient_boosting', 'extra_trees', 'xgboost', 'hist_gradient_boosting', 'lstm']
+2025-06-26 11:49:38,830 - __main__ - INFO - Best model: extra_trees
+2025-06-26 11:49:38,830 - __main__ - INFO - Feature scaler loaded: True
+2025-06-26 11:49:38,830 - __main__ - INFO - Target scaler loaded: True
+2025-06-26 11:49:38,830 - __main__ - INFO - Historical data loaded: True
+2025-06-26 11:49:38,830 - __main__ - INFO - Feature columns: 146
+2025-06-26 11:49:38,830 - __main__ - INFO - ==================================================
+2025-06-26 11:49:38,852 - werkzeug - WARNING -  * Debugger is active!
+2025-06-26 11:49:38,852 - werkzeug - INFO -  * Debugger PIN: 495-110-166
+2025-06-26 12:03:38,433 - werkzeug - INFO -  * Detected change in 'c:\\Users\\THAMEEM\\Desktop\\AQI PROJECT\\process_data_original.py', reloading
+2025-06-26 12:03:38,438 - werkzeug - INFO -  * Detected change in 'c:\\Users\\THAMEEM\\Desktop\\AQI PROJECT\\train_aqi_models.py', reloading
+2025-06-26 12:03:40,507 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-06-26 12:03:48,833 - __main__ - INFO - Loading models and scalers...
+2025-06-26 12:03:48,850 - __main__ - INFO - Feature scaler loaded successfully
+2025-06-26 12:03:48,850 - __main__ - INFO - Target scaler loaded successfully
+2025-06-26 12:03:48,856 - __main__ - INFO - Feature list loaded: 146 features
+2025-06-26 12:03:49,125 - __main__ - INFO - Random Forest model loaded successfully
+2025-06-26 12:03:49,142 - __main__ - INFO - Gradient Boosting model loaded successfully
+2025-06-26 12:03:49,183 - __main__ - INFO - Extra Trees model loaded successfully
+2025-06-26 12:03:49,389 - __main__ - INFO - Xgboost model loaded successfully
+2025-06-26 12:03:49,399 - __main__ - INFO - Hist Gradient Boosting model loaded successfully
+2025-06-26 12:03:49,399 - __main__ - WARNING - Failed to load linear regression model: [Errno 2] No such file or directory: 'models/linear_regression_model.pkl'
+2025-06-26 12:03:49,401 - __main__ - WARNING - Failed to load Linear Regression model: [Errno 2] No such file or directory: 'models/linear_regression_model.pkl'
+2025-06-26 12:03:49,881 - __main__ - INFO - LSTM model loaded successfully
+2025-06-26 12:03:49,894 - __main__ - INFO - Loaded historical data ending at 2025-05-22 00:00:00
+2025-06-26 12:03:49,931 - __main__ - INFO - Seasonal patterns extracted successfully
+2025-06-26 12:03:49,931 - __main__ - INFO - ==================================================
+2025-06-26 12:03:49,931 - __main__ - INFO - AQI PREDICTION SERVICE STARTING
+2025-06-26 12:03:49,931 - __main__ - INFO - ==================================================
+2025-06-26 12:03:49,931 - __main__ - INFO - Available models: ['random_forest', 'gradient_boosting', 'extra_trees', 'xgboost', 'hist_gradient_boosting', 'lstm']
+2025-06-26 12:03:49,931 - __main__ - INFO - Best model: extra_trees
+2025-06-26 12:03:49,931 - __main__ - INFO - Feature scaler loaded: True
+2025-06-26 12:03:49,931 - __main__ - INFO - Target scaler loaded: True
+2025-06-26 12:03:49,931 - __main__ - INFO - Historical data loaded: True
+2025-06-26 12:03:49,931 - __main__ - INFO - Feature columns: 146
+2025-06-26 12:03:49,931 - __main__ - INFO - ==================================================
+2025-06-26 12:03:49,950 - werkzeug - WARNING -  * Debugger is active!
+2025-06-26 12:03:49,950 - werkzeug - INFO -  * Debugger PIN: 495-110-166
+2025-06-26 12:07:10,065 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 12:07:10] "[36mGET /static/images/asthma.png HTTP/1.1[0m" 304 -
+2025-06-26 12:07:24,963 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 12:07:24] "POST /predict HTTP/1.1" 200 -
+2025-06-26 12:07:36,615 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 12:07:36] "POST /predict HTTP/1.1" 200 -
+2025-06-26 12:08:19,330 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 12:08:19] "POST /predict HTTP/1.1" 200 -
+2025-06-26 12:08:20,295 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 12:08:20] "POST /predict HTTP/1.1" 200 -
+2025-06-26 12:08:21,191 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 12:08:21] "POST /predict HTTP/1.1" 200 -
+2025-06-26 12:08:22,167 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 12:08:22] "POST /predict HTTP/1.1" 200 -
+2025-06-26 12:08:23,169 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 12:08:23] "POST /predict HTTP/1.1" 200 -
+2025-06-26 12:08:24,219 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 12:08:24] "POST /predict HTTP/1.1" 200 -
+2025-06-26 12:08:25,159 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 12:08:25] "POST /predict HTTP/1.1" 200 -
+2025-06-26 12:08:35,913 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 12:08:35] "GET / HTTP/1.1" 200 -
+2025-06-26 12:08:37,827 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 12:08:37] "POST /predict HTTP/1.1" 200 -
+2025-06-26 12:08:41,989 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 12:08:41] "POST /predict HTTP/1.1" 200 -
+2025-06-26 12:08:46,462 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 12:08:46] "POST /predict HTTP/1.1" 200 -
+2025-06-26 12:08:50,007 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 12:08:50] "POST /predict HTTP/1.1" 200 -
+2025-06-26 12:08:53,291 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 12:08:53] "POST /predict HTTP/1.1" 200 -
+2025-06-26 12:08:56,496 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 12:08:56] "POST /predict HTTP/1.1" 200 -
+2025-06-26 12:09:01,711 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 12:09:01] "POST /predict HTTP/1.1" 200 -
+2025-06-26 12:09:06,247 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 12:09:06] "POST /predict HTTP/1.1" 200 -
+2025-06-26 12:09:10,513 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 12:09:10] "POST /predict HTTP/1.1" 200 -
+2025-06-26 12:09:12,923 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 12:09:12] "POST /predict HTTP/1.1" 200 -
+2025-06-26 12:09:16,239 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 12:09:16] "POST /predict HTTP/1.1" 200 -
+2025-06-26 12:09:18,356 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 12:09:18] "POST /predict HTTP/1.1" 200 -
+2025-06-26 12:09:21,077 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 12:09:21] "POST /predict HTTP/1.1" 200 -
+2025-06-26 12:09:23,576 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 12:09:23] "POST /predict HTTP/1.1" 200 -
+2025-06-26 12:09:24,676 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 12:09:24] "POST /predict HTTP/1.1" 200 -
+2025-06-26 12:09:27,188 - werkzeug - INFO - 127.0.0.1 - - [26/Jun/2025 12:09:27] "POST /predict HTTP/1.1" 200 -
