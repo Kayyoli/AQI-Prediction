@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Bangalore AQI Predictor</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #3498db;
+            --secondary-color: #2ecc71;
+            --warning-color: #e74c3c;
+            --dark-color: #2c3e50;
+            --light-color: #ecf0f1;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f5f7fa;
+            margin: 0;
+            padding: 0;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            background: linear-gradient(135deg, var(--primary-color), var(--dark-color));
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        
+        h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            font-weight: 600;
+        }
+        
+        .subtitle {
+            font-weight: 300;
+            margin-top: 0.5rem;
+            opacity: 0.9;
+        }
+        
+        .card {
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            margin-bottom: 2rem;
+            overflow: hidden;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .card-header {
+            background: var(--dark-color);
+            color: white;
+            padding: 1.2rem;
+            font-size: 1.2rem;
+            font-weight: 500;
+        }
+        
+        .card-body {
+            padding: 1.5rem;
+        }
+        
+        label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 500;
+        }
+        
+        input[type="date"] {
+            width: 100%;
+            padding: 0.8rem;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            margin-bottom: 1rem;
+            font-size: 1rem;
+        }
+        
+        button {
+            background-color: var(--primary-color);
+            color: white;
+            border: none;
+            padding: 0.8rem 1.5rem;
+            font-size: 1rem;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        button i {
+            margin-right: 0.5rem;
+        }
+        
+        button:hover {
+            background-color: #2980b9;
+        }
+        
+        #result {
+            display: none;
+            margin-top: 2rem;
+        }
+        
+        .result-card {
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 20px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+        
+        .result-header {
+            padding: 1.5rem;
+            text-align: center;
+        }
+        
+        .aqi-value {
+            font-size: 4rem;
+            font-weight: bold;
+            margin: 1rem 0;
+        }
+        
+        .aqi-category {
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .aqi-date {
+            font-size: 1.2rem;
+            opacity: 0.8;
+        }
+        
+        .pollutant-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 1rem;
+            padding: 1.5rem;
+            background: #f5f7fa;
+        }
+        
+        .pollutant-item {
+            background: white;
+            padding: 1rem;
+            border-radius: 6px;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+        
+        .pollutant-name {
+            font-weight: bold;
+            margin-bottom: 0.3rem;
+        }
+        
+        .pollutant-value {
+            font-size: 1.5rem;
+        }
+        
+        .error-message {
+            color: var(--warning-color);
+            background-color: rgba(231, 76, 60, 0.1);
+            padding: 1rem;
+            border-radius: 4px;
+            margin-top: 1rem;
+            display: none;
+        }
+        
+        .loading {
+            display: none;
+            text-align: center;
+            padding: 2rem;
+        }
+        
+        .spinner {
+            border: 4px solid rgba(0, 0, 0, 0.1);
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            border-left-color: var(--primary-color);
+            animation: spin 1s linear infinite;
+            margin: 0 auto;
+        }
+        
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        
+        .aqi-info {
+            margin-top: 2rem;
+            padding: 1.5rem;
+            background: #f8f9fa;
+            border-radius: 8px;
+        }
+        
+        .aqi-info h3 {
+            margin-top: 0;
+            margin-bottom: 1rem;
+        }
+        
+        .aqi-levels {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+        }
+        
+        .aqi-level {
+            padding: 1rem;
+            border-radius: 6px;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .aqi-level-title {
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+        }
+        
+        .aqi-level-range {
+            opacity: 0.7;
+            font-size: 0.9rem;
+        }
+        
+        .good { background-color: rgba(0, 228, 0, 0.2); }
+        .moderate { background-color: rgba(255, 255, 0, 0.2); }
+        .unhealthy-sensitive { background-color: rgba(255, 126, 0, 0.2); }
+        .unhealthy { background-color: rgba(255, 0, 0, 0.2); }
+        .very-unhealthy { background-color: rgba(143, 63, 151, 0.2); }
+        .hazardous { background-color: rgba(126, 0, 35, 0.2); }
+        .project-credits {
+    background: linear-gradient(135deg, var(--primary-color), var(--dark-color));
+    color: white;
+    font-weight: 400;
+    letter-spacing: 0.5px;
+    text-align: center;
+    padding: 1rem 2rem;
+    margin-top: 3rem;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    opacity: 0.85;
+    font-size: 1rem;
+}
+
+        @media (max-width: 768px) {
+            .container {
+                width: 95%;
+            }
+            h1 {
+                font-size: 2rem;
+            }
+            .aqi-value {
+                font-size: 3rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Bangalore AQI Predictor</h1>
+            <p class="subtitle">Forecast air quality for future dates using Deep Learning</p>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="card">
+            <div class="card-header">
+                <i class="fas fa-calendar-alt"></i> Select Date for AQI Prediction
+            </div>
+            <div class="card-body">
+                <form id="prediction-form">
+                    <label for="prediction-date">Select a future date:</label>
+                    <input type="date" id="prediction-date" name="prediction_date" required>
+                    <button type="submit">
+                        <i class="fas fa-chart-line"></i> Predict AQI
+                    </button>
+                </form>
+                <div class="error-message" id="error-message"></div>
+                <div class="loading" id="loading">
+                    <div class="spinner"></div>
+                    <p>Calculating prediction...</p>
+                </div>
+            </div>
+        </div>
+
+        <div id="result">
+            <div class="result-card">
+                <div class="result-header">
+                    <div class="aqi-date" id="result-date"></div>
+                    <div class="aqi-value" id="result-aqi"></div>
+                    <div class="aqi-category" id="result-category"></div>
+                </div>
+                <div class="pollutant-grid">
+                    <div class="pollutant-item">
+                        <div class="pollutant-name">PM2.5</div>
+                        <div class="pollutant-value" id="result-pm25"></div>
+                    </div>
+                    <div class="pollutant-item">
+                        <div class="pollutant-name">PM10</div>
+                        <div class="pollutant-value" id="result-pm10"></div>
+                    </div>
+                    <div class="pollutant-item">
+                        <div class="pollutant-name">NO2</div>
+                        <div class="pollutant-value" id="result-no2"></div>
+                    </div>
+                    <div class="pollutant-item">
+                        <div class="pollutant-name">SO2</div>
+                        <div class="pollutant-value" id="result-so2"></div>
+                    </div>
+                    <div class="pollutant-item">
+                        <div class="pollutant-name">CO</div>
+                        <div class="pollutant-value" id="result-co"></div>
+                    </div>
+                    <div class="pollutant-item">
+                        <div class="pollutant-name">O3</div>
+                        <div class="pollutant-value" id="result-o3"></div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="aqi-info">
+            <h3>AQI Categories and Health Implications</h3>
+            <div class="aqi-levels">
+                <div class="aqi-level good">
+                    <div class="aqi-level-title">Good</div>
+                    <div class="aqi-level-range">0-50</div>
+                </div>
+                <div class="aqi-level moderate">
+                    <div class="aqi-level-title">Moderate</div>
+                    <div class="aqi-level-range">51-100</div>
+                </div>
+                <div class="aqi-level unhealthy-sensitive">
+                    <div class="aqi-level-title">Unhealthy for Sensitive Groups</div>
+                    <div class="aqi-level-range">101-150</div>
+                </div>
+                <div class="aqi-level unhealthy">
+                    <div class="aqi-level-title">Unhealthy</div>
+                    <div class="aqi-level-range">151-200</div>
+                </div>
+                <div class="aqi-level very-unhealthy">
+                    <div class="aqi-level-title">Very Unhealthy</div>
+                    <div class="aqi-level-range">201-300</div>
+                </div>
+                <div class="aqi-level hazardous">
+                    <div class="aqi-level-title">Hazardous</div>
+                    <div class="aqi-level-range">301+</div>
+                </div>
+            </div>
+        </div>
+                </div>
+
+               </div>
+        <!-- Health Risk Information Section -->
+<!-- Health Risk Information Section -->
+<div class="health-risks container">
+  <h2>Prevent Health Problems: Understand Your Risks</h2>
+  <p class="location">Bangalore</p>
+
+  <div class="risk-tabs">
+    <button class="tab active" onclick="showRisk('asthma')">Asthma</button>
+    <button class="tab" onclick="showRisk('heart')">Heart Issues</button>
+    <button class="tab" onclick="showRisk('allergies')">Allergies</button>
+    <button class="tab" onclick="showRisk('sinus')">Sinus</button>
+    <button class="tab" onclick="showRisk('coldflu')">Cold/Flu</button>
+    <button class="tab" onclick="showRisk('copd')">Chronic (COPD)</button>
+  </div>
+
+  <div id="risk-content"></div>
+</div>
+
+<style>
+  .health-risks {
+    margin-top: 3rem;
+    padding: 2rem;
+    background: linear-gradient( rgb(255, 255, 255));
+    backdrop-filter: blur(12px);
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+    color: var(--dark-color);
+    max-width: 1200px;
+    width: 90%;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .health-risks h2 {
+    font-size: 1.8rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+  }
+  .location {
+    color: var(--primary-color);
+    font-weight: 500;
+    margin-bottom: 1.5rem;
+  }
+  .risk-tabs {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin-bottom: 1.5rem;
+  }
+  .tab {
+    border: none;
+    padding: 0.6rem 1.2rem;
+    border-radius: 25px;
+    background: linear-gradient(135deg, #28629b, #2790e6);
+    cursor: pointer;
+    font-weight: 500;
+    transition: all 0.3s ease;
+  }
+  .tab:hover {
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transform: scale(1.05);
+  }
+  .tab.active {
+    background: var(--primary-color);
+    color: #333;
+  }
+  .risk-card {
+    display: flex;
+    gap: 2rem;
+    padding: 1.8rem;
+    border-radius: 16px;
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+    transition: box-shadow 0.3s ease;
+  }
+  .risk-card .image {
+    flex: 0 0 180px;
+    background: rgba(255,255,255,0.3);
+    border-radius: 12px;
+    padding: 1rem;
+    text-align: center;
+  }
+  .risk-card .info {
+    flex: 1;
+  }
+  .risk-card .info h3 {
+    margin-top: 0;
+    font-size: 1.4rem;
+    font-weight: 600;
+  }
+  .do-dont {
+    display: flex;
+    gap: 2rem;
+    margin-top: 1rem;
+  }
+  .do-dont ul {
+    padding-left: 1.2rem;
+    line-height: 1.6;
+  }
+  .do-dont li {
+    margin-bottom: 0.5rem;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    .health-risks {
+      background: rgb(255, 255, 255);
+      color: #333;
+    }
+    .tab {
+      background: #3b489d;
+      color: #eeeeee;
+    }
+    .tab.active {
+      background: var(--secondary-color);
+      color: #fff;
+    }
+    .risk-card {
+      background: rgb(255, 255, 255);
+    }
+    .risk-card .image {
+      background: rgb(255, 255, 255);
+    }
+  }
+</style>
+
+<script>
+  const risks = {
+    asthma: {
+      title: 'Asthma',
+      risk: 'Mid. when AQI is Moderate (50-150)',
+      symptoms: 'Frequent wheezing, shortness of breath, chest tightness, and cough.',
+      dos: [
+        'Limit outdoor activities when AQI is poor.',
+        'Clean indoor air with an air purifier.',
+        'Use herbal teas or warm water to relieve symptoms.'
+      ],
+      donts: [
+        'Exercise outdoors without a mask.',
+        'Stay in smoky areas with fumes.'
+      ]
+    },
+    heart: {
+      title: 'Heart Issues',
+      risk: 'Mid. when AQI is Moderate (50-150)',
+      symptoms: 'Palpitations, fatigue, shortness of breath.',
+      dos: [
+        'Limit outdoor time during high pollution.',
+        'Use air purifiers in bedrooms.',
+        'Follow a low sodium, heart-healthy diet.'
+      ],
+      donts: [
+        'Skip prescribed medications.',
+        'Ignore signs like chest pain or dizziness.',
+        'Drink alcohol in excess.'
+      ]
+    },
+    allergies: {
+      title: 'Allergies',
+      risk: 'Mid. when AQI is Moderate (50-150)',
+      symptoms: 'Sneezing, coughing, nasal congestion, chest tightness.',
+      dos: [
+        'Use HEPA filters to reduce allergens.',
+        'Drink herbal teas to soothe throat.',
+        'Wear a mask outdoors.'
+      ],
+      donts: [
+        'Ignore allergens like pet dander and mold.',
+        'Exercise without protection.',
+        'Burn candles or use fireplaces indoors.'
+      ]
+    },
+    sinus: {
+      title: 'Sinus',
+      risk: 'Mid. when AQI is Moderate (50-150)',
+      symptoms: 'Runny nose, facial pressure, headache, fatigue.',
+      dos: [
+        'Check air quality regularly.',
+        'Avoid allergy triggers.',
+        'Stay indoors during pollution.'
+      ],
+      donts: [
+        'Smoke or expose to outdoor smoke.',
+        'Avoid exercising during high AQI.'
+      ]
+    },
+    coldflu: {
+      title: 'Cold/Flu',
+      risk: 'Mid. when AQI is Moderate (50-150)',
+      symptoms: 'Sneezing, cough, fever, body aches.',
+      dos: [
+        'Avoid outdoor activities in poor air.',
+        'Use air purifiers indoors.',
+        'Wear a mask outside.'
+      ],
+      donts: [
+        'Stay outside without protection.',
+        'Skip meals or poor nutrition.',
+        'Share utensils or towels.'
+      ]
+    },
+    copd: {
+      title: 'Chronic (COPD)',
+      risk: 'Mid. when AQI is Moderate (50-150)',
+      symptoms: 'Cough, wheezing, chest tightness, fatigue.',
+      dos: [
+        'Use humidifiers to moisten air.',
+        'Drink herbal teas.',
+        'Follow medication routines.'
+      ],
+      donts: [
+        'Smoke or inhale cooking fumes.',
+        'Skip medications.',
+        'Exercise outdoors in high AQI.'
+      ]
+    }
+  };
+
+  function showRisk(key) {
+    document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+    event.target.classList.add('active');
+    const r = risks[key];
+    const imageMap = {
+      asthma: '/static/images/asthma.png',
+      heart: '/static/images/heart.png',
+      allergies: '/static/images/allergies.png',
+      sinus: '/static/images/sinus.png',
+      coldflu: '/static/images/coldflu.png',
+      copd: '/static/images/copd.png'
+    };
+    const imgSrc = imageMap[key];
+    document.getElementById('risk-content').innerHTML = `
+      <div class="risk-card">
+        <div class="image">
+            <img src="${imgSrc}" alt="${r.title}" style="width:100%; height:auto; border-radius:8px; margin-bottom:1rem;" />
+            <div style="background:#FFFDF4; padding:0.5rem; border-radius:5px;">Mid. Chances of ${r.title}</div>
+        </div>
+
+        <div class="info">
+          <h3>${r.title}</h3>
+          <p><strong>Risk:</strong> ${r.risk}</p>
+          <p><strong>Symptoms:</strong> ${r.symptoms}</p>
+          <div class="do-dont">
+            <div>
+              <strong>Do's:</strong>
+              <ul>${r.dos.map(d => `<li>✔️ ${d}</li>`).join('')}</ul>
+            </div>
+            <div>
+              <strong>Don'ts:</strong>
+              <ul>${r.donts.map(d => `<li>❌ ${d}</li>`).join('')}</ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    `;
+  }
+
+  document.addEventListener('DOMContentLoaded', () => showRisk('asthma'));
+</script>
+
+
+
+        <!-- Project Credits -->
+        <div class="project-credits">
+            A project by Abdulla Mohammad , Mohammed Thameem , KM Hussain Ziyan, Syed Zain.   © 2025 AQI
+        </div>
+    </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Set min date to tomorrow
+            const tomorrow = new Date();
+            tomorrow.setDate(tomorrow.getDate() + 1);
+            const tomorrowFormatted = tomorrow.toISOString().split('T')[0];
+            document.getElementById('prediction-date').min = tomorrowFormatted;
+            
+            // Set default date to tomorrow
+            document.getElementById('prediction-date').value = tomorrowFormatted;
+            
+            // Form submission
+            document.getElementById('prediction-form').addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                const predictionDate = document.getElementById('prediction-date').value;
+                const errorMessage = document.getElementById('error-message');
+                const loading = document.getElementById('loading');
+                const result = document.getElementById('result');
+                
+                // Reset UI
+                errorMessage.style.display = 'none';
+                result.style.display = 'none';
+                loading.style.display = 'block';
+                
+                // Create form data
+                const formData = new FormData();
+                formData.append('prediction_date', predictionDate);
+                
+                // Send request
+                fetch('/predict', {
+                    method: 'POST',
+                    body: formData
+                })
+                .then(response => response.json())
+                .then(data => {
+                    loading.style.display = 'none';
+                    
+                    if (data.error) {
+                        // Show error
+                        errorMessage.textContent = data.error;
+                        errorMessage.style.display = 'block';
+                    } else {
+                        // Show result
+                        document.getElementById('result-date').textContent = `Prediction for ${new Date(data.date).toLocaleDateString()}`;
+                        document.getElementById('result-aqi').textContent = data.aqi;
+                        document.getElementById('result-category').textContent = data.category;
+                        
+                        // Set result color
+                        document.getElementById('result-aqi').style.color = data.color;
+                        document.getElementById('result-category').style.color = data.color;
+                        
+                        // Pollutants
+                        document.getElementById('result-pm25').textContent = data.pollutants['PM2.5'];
+                        document.getElementById('result-pm10').textContent = data.pollutants['PM10'];
+                        document.getElementById('result-no2').textContent = data.pollutants['NO2'];
+                        document.getElementById('result-so2').textContent = data.pollutants['SO2'];
+                        document.getElementById('result-co').textContent = data.pollutants['CO'];
+                        document.getElementById('result-o3').textContent = data.pollutants['O3'];
+                        
+                        result.style.display = 'block';
+                    }
+                })
+                .catch(error => {
+                    loading.style.display = 'none';
+                    errorMessage.textContent = "An error occurred while processing your request. Please try again.";
+                    errorMessage.style.display = 'block';
+                    console.error('Error:', error);
+                });
+            });
+        });
+    </script>
+    
+</body>
+</html>

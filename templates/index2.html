@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Bangalore AQI Predictor</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #3498db;
+            --secondary-color: #2ecc71;
+            --warning-color: #e74c3c;
+            --dark-color: #2c3e50;
+            --light-color: #ecf0f1;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f5f7fa;
+            margin: 0;
+            padding: 0;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            background: linear-gradient(135deg, var(--primary-color), var(--dark-color));
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        
+        h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            font-weight: 600;
+        }
+        
+        .subtitle {
+            font-weight: 300;
+            margin-top: 0.5rem;
+            opacity: 0.9;
+        }
+        
+        .card {
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            margin-bottom: 2rem;
+            overflow: hidden;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .card-header {
+            background: var(--dark-color);
+            color: white;
+            padding: 1.2rem;
+            font-size: 1.2rem;
+            font-weight: 500;
+        }
+        
+        .card-body {
+            padding: 1.5rem;
+        }
+        
+        label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 500;
+        }
+        
+        input[type="date"] {
+            width: 100%;
+            padding: 0.8rem;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            margin-bottom: 1rem;
+            font-size: 1rem;
+        }
+        
+        button {
+            background-color: var(--primary-color);
+            color: white;
+            border: none;
+            padding: 0.8rem 1.5rem;
+            font-size: 1rem;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        button i {
+            margin-right: 0.5rem;
+        }
+        
+        button:hover {
+            background-color: #2980b9;
+        }
+        
+        #result {
+            display: none;
+            margin-top: 2rem;
+        }
+        
+        .result-card {
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 20px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+        
+        .result-header {
+            padding: 1.5rem;
+            text-align: center;
+        }
+        
+        .aqi-value {
+            font-size: 4rem;
+            font-weight: bold;
+            margin: 1rem 0;
+        }
+        
+        .aqi-category {
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .aqi-date {
+            font-size: 1.2rem;
+            opacity: 0.8;
+        }
+        
+        .pollutant-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 1rem;
+            padding: 1.5rem;
+            background: #f5f7fa;
+        }
+        
+        .pollutant-item {
+            background: white;
+            padding: 1rem;
+            border-radius: 6px;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+        
+        .pollutant-name {
+            font-weight: bold;
+            margin-bottom: 0.3rem;
+        }
+        
+        .pollutant-value {
+            font-size: 1.5rem;
+        }
+        
+        .error-message {
+            color: var(--warning-color);
+            background-color: rgba(231, 76, 60, 0.1);
+            padding: 1rem;
+            border-radius: 4px;
+            margin-top: 1rem;
+            display: none;
+        }
+        
+        .loading {
+            display: none;
+            text-align: center;
+            padding: 2rem;
+        }
+        
+        .spinner {
+            border: 4px solid rgba(0, 0, 0, 0.1);
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            border-left-color: var(--primary-color);
+            animation: spin 1s linear infinite;
+            margin: 0 auto;
+        }
+        
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        
+        .aqi-info {
+            margin-top: 2rem;
+            padding: 1.5rem;
+            background: #f8f9fa;
+            border-radius: 8px;
+        }
+        
+        .aqi-info h3 {
+            margin-top: 0;
+            margin-bottom: 1rem;
+        }
+        
+        .aqi-levels {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+        }
+        
+        .aqi-level {
+            padding: 1rem;
+            border-radius: 6px;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .aqi-level-title {
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+        }
+        
+        .aqi-level-range {
+            opacity: 0.7;
+            font-size: 0.9rem;
+        }
+        
+        .good { background-color: rgba(0, 228, 0, 0.2); }
+        .moderate { background-color: rgba(255, 255, 0, 0.2); }
+        .unhealthy-sensitive { background-color: rgba(255, 126, 0, 0.2); }
+        .unhealthy { background-color: rgba(255, 0, 0, 0.2); }
+        .very-unhealthy { background-color: rgba(143, 63, 151, 0.2); }
+        .hazardous { background-color: rgba(126, 0, 35, 0.2); }
+        
+        @media (max-width: 768px) {
+            .container {
+                width: 95%;
+            }
+            h1 {
+                font-size: 2rem;
+            }
+            .aqi-value {
+                font-size: 3rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Bangalore AQI Predictor</h1>
+            <p class="subtitle">Forecast air quality for future dates using machine learning</p>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="card">
+            <div class="card-header">
+                <i class="fas fa-calendar-alt"></i> Select Date for AQI Prediction
+            </div>
+            <div class="card-body">
+                <form id="prediction-form">
+                    <label for="prediction-date">Select a future date:</label>
+                    <input type="date" id="prediction-date" name="prediction_date" required>
+                    <button type="submit">
+                        <i class="fas fa-chart-line"></i> Predict AQI
+                    </button>
+                </form>
+                <div class="error-message" id="error-message"></div>
+                <div class="loading" id="loading">
+                    <div class="spinner"></div>
+                    <p>Calculating prediction...</p>
+                </div>
+            </div>
+        </div>
+
+        <div id="result">
+            <div class="result-card">
+                <div class="result-header">
+                    <div class="aqi-date" id="result-date"></div>
+                    <div class="aqi-value" id="result-aqi"></div>
+                    <div class="aqi-category" id="result-category"></div>
+                </div>
+                <div class="pollutant-grid">
+                    <div class="pollutant-item">
+                        <div class="pollutant-name">PM2.5</div>
+                        <div class="pollutant-value" id="result-pm25"></div>
+                    </div>
+                    <div class="pollutant-item">
+                        <div class="pollutant-name">PM10</div>
+                        <div class="pollutant-value" id="result-pm10"></div>
+                    </div>
+                    <div class="pollutant-item">
+                        <div class="pollutant-name">NO2</div>
+                        <div class="pollutant-value" id="result-no2"></div>
+                    </div>
+                    <div class="pollutant-item">
+                        <div class="pollutant-name">SO2</div>
+                        <div class="pollutant-value" id="result-so2"></div>
+                    </div>
+                    <div class="pollutant-item">
+                        <div class="pollutant-name">CO</div>
+                        <div class="pollutant-value" id="result-co"></div>
+                    </div>
+                    <div class="pollutant-item">
+                        <div class="pollutant-name">O3</div>
+                        <div class="pollutant-value" id="result-o3"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="aqi-info">
+            <h3>AQI Categories and Health Implications</h3>
+            <div class="aqi-levels">
+                <div class="aqi-level good">
+                    <div class="aqi-level-title">Good</div>
+                    <div class="aqi-level-range">0-50</div>
+                </div>
+                <div class="aqi-level moderate">
+                    <div class="aqi-level-title">Moderate</div>
+                    <div class="aqi-level-range">51-100</div>
+                </div>
+                <div class="aqi-level unhealthy-sensitive">
+                    <div class="aqi-level-title">Unhealthy for Sensitive Groups</div>
+                    <div class="aqi-level-range">101-150</div>
+                </div>
+                <div class="aqi-level unhealthy">
+                    <div class="aqi-level-title">Unhealthy</div>
+                    <div class="aqi-level-range">151-200</div>
+                </div>
+                <div class="aqi-level very-unhealthy">
+                    <div class="aqi-level-title">Very Unhealthy</div>
+                    <div class="aqi-level-range">201-300</div>
+                </div>
+                <div class="aqi-level hazardous">
+                    <div class="aqi-level-title">Hazardous</div>
+                    <div class="aqi-level-range">301+</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Set min date to tomorrow
+            const tomorrow = new Date();
+            tomorrow.setDate(tomorrow.getDate() + 1);
+            const tomorrowFormatted = tomorrow.toISOString().split('T')[0];
+            document.getElementById('prediction-date').min = tomorrowFormatted;
+            
+            // Set default date to tomorrow
+            document.getElementById('prediction-date').value = tomorrowFormatted;
+            
+            // Form submission
+            document.getElementById('prediction-form').addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                const predictionDate = document.getElementById('prediction-date').value;
+                const errorMessage = document.getElementById('error-message');
+                const loading = document.getElementById('loading');
+                const result = document.getElementById('result');
+                
+                // Reset UI
+                errorMessage.style.display = 'none';
+                result.style.display = 'none';
+                loading.style.display = 'block';
+                
+                // Create form data
+                const formData = new FormData();
+                formData.append('prediction_date', predictionDate);
+                
+                // Send request
+                fetch('/predict', {
+                    method: 'POST',
+                    body: formData
+                })
+                .then(response => response.json())
+                .then(data => {
+                    loading.style.display = 'none';
+                    
+                    if (data.error) {
+                        // Show error
+                        errorMessage.textContent = data.error;
+                        errorMessage.style.display = 'block';
+                    } else {
+                        // Show result
+                        document.getElementById('result-date').textContent = `Prediction for ${new Date(data.date).toLocaleDateString()}`;
+                        document.getElementById('result-aqi').textContent = data.aqi;
+                        document.getElementById('result-category').textContent = data.category;
+                        
+                        // Set result color
+                        document.getElementById('result-aqi').style.color = data.color;
+                        document.getElementById('result-category').style.color = data.color;
+                        
+                        // Pollutants
+                        document.getElementById('result-pm25').textContent = data.pollutants['PM2.5'];
+                        document.getElementById('result-pm10').textContent = data.pollutants['PM10'];
+                        document.getElementById('result-no2').textContent = data.pollutants['NO2'];
+                        document.getElementById('result-so2').textContent = data.pollutants['SO2'];
+                        document.getElementById('result-co').textContent = data.pollutants['CO'];
+                        document.getElementById('result-o3').textContent = data.pollutants['O3'];
+                        
+                        result.style.display = 'block';
+                    }
+                })
+                .catch(error => {
+                    loading.style.display = 'none';
+                    errorMessage.textContent = "An error occurred while processing your request. Please try again.";
+                    errorMessage.style.display = 'block';
+                    console.error('Error:', error);
+                });
+            });
+        });
+    </script>
+    
+</body>
+</html>
