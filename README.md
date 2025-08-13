@@ -68,9 +68,35 @@ By analyzing pollutant levels and meteorological parameters, the model provides 
 ## 🧮 How AQI is Calculated
 The AQI for a pollutant is calculated using the following formula:
 
-\[
-I_p = \frac{I_{high} - I_{low}}{C_{high} - C_{low}} \times (C_p - C_{low}) + I_{low}
-\]
+I 
+p
+​
+ = 
+C 
+high
+​
+ −C 
+low
+​
+ 
+I 
+high
+​
+ −I 
+low
+​
+ 
+​
+ ×(C 
+p
+​
+ −C 
+low
+​
+ )+I 
+low
+​
+
 
 Where:
 - \(I_p\) = AQI for pollutant \(p\)  
