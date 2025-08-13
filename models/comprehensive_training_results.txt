@@ -1,0 +1,91 @@
+COMPREHENSIVE AQI PREDICTION MODEL TRAINING RESULTS
+======================================================================
+
+Dataset: processed_aqi_data.csv
+Total samples: 1959
+Features used: 146
+Target variable: AQI
+Training samples: 1567
+Test samples: 392
+
+FEATURE ENGINEERING SUMMARY:
+----------------------------------------
+✓ Cyclical encoding for temporal features
+✓ Multiple lag features (1, 2, 3, 7, 14, 30 days)
+✓ Rolling statistics (mean, std, min, max)
+✓ Interaction features between pollutants
+✓ Rate of change features
+✓ Seasonal indicators
+✓ Outlier handling with IQR capping
+✓ Feature selection based on correlation
+
+MODEL PERFORMANCE SUMMARY:
+----------------------------------------
+
+EXTRA TREES:
+  Train R²: 0.9888
+  Test R²:  0.6317
+  Train MAE: 1.93
+  Test MAE:  13.77
+  Test RMSE: 17.70
+
+RANDOM FOREST:
+  Train R²: 0.9614
+  Test R²:  0.5830
+  Train MAE: 4.35
+  Test MAE:  14.89
+  Test RMSE: 18.83
+
+IMPROVED LSTM:
+  Train R²: 0.8440
+  Test R²:  0.5311
+  Train MAE: 8.06
+  Test MAE:  15.93
+  Test RMSE: 20.12
+
+STACKED ENSEMBLE:
+  Train R²: 0.9992
+  Test R²:  0.5262
+  Train MAE: 0.65
+  Test MAE:  16.11
+  Test RMSE: 20.07
+
+XGBOOST:
+  Train R²: 0.9983
+  Test R²:  0.5152
+  Train MAE: 0.92
+  Test MAE:  16.17
+  Test RMSE: 20.30
+
+GRADIENT BOOSTING:
+  Train R²: 0.9982
+  Test R²:  0.5065
+  Train MAE: 1.01
+  Test MAE:  16.50
+  Test RMSE: 20.48
+
+HIST GRADIENT BOOSTING:
+  Train R²: 0.9872
+  Test R²:  0.4816
+  Train MAE: 2.42
+  Test MAE:  16.86
+  Test RMSE: 20.99
+
+RIDGE:
+  Train R²: 0.6556
+  Test R²:  0.4633
+  Train MAE: 13.37
+  Test MAE:  16.43
+  Test RMSE: 21.36
+
+BEST MODEL: EXTRA TREES
+Best Test R²: 0.6317
+Best Test MAE: 13.77
+
+RECOMMENDATIONS FOR DEPLOYMENT:
+----------------------------------------
+1. Use the best performing model for production
+2. Implement ensemble prediction for better stability
+3. Retrain models monthly with new data
+4. Monitor prediction accuracy in production
+5. Set up alerts for unusual prediction patterns
